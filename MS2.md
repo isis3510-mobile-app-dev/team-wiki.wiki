@@ -4,7 +4,7 @@
 
 ### Selected problems
 
-1. lorem
-2. lorem
-3. lorem
-4. lorem
+1. Pet's Medical Records and Health Information App
+2. Campus Interactive Map Application
+3. Student Housing Trust Bridge
+4. Clothes in Bogota
