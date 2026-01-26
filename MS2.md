@@ -45,9 +45,13 @@ Finally, one of the purposes of this solution is to know easily if a stray anima
 ### Pet's Medical Records and Health Information App
 #### Interview #1: Lina Muñoz
 **Due to the fact that the interviewee only speaks Spanish, it was not possible to conduct the interview in English.**
+
 [Interview summary]()
+
 [Interview transcript in English](https://github.com/user-attachments/files/24870467/Interview.1.Transcript.pdf)
+
 [Complete interview audio](https://github.com/user-attachments/files/24870473/interview.1.mp3)
+
 ### Campus Interactive Map Application
 ### Student Housing Trust Bridge
 ### Clothes in Bogota
