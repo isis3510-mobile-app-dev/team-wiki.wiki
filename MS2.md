@@ -3,10 +3,10 @@
 
 ## Selected problems
 
-1. Pet's Medical Records and Health Information App: This problem involves the fragmentation in the information related to a pet's health. Given that an animal's medical history, vaccinations, treatments and routine care can be spread across different information channels, it is important to have a centralized platform that helps store and manage everything in one single place. 
-2. Campus Interactive Map Application
-3. Student Housing Trust Bridge
-4. Clothes in Bogota
+**1. Pet's Medical Records and Health Information App** This problem involves the fragmentation in the information related to a pet's health. Given that an animal's medical history, vaccinations, treatments and routine care can be spread across different information channels, it is important to have a centralized platform that helps store and manage everything in one single place. 
+**2. Campus Interactive Map Application**
+**3. Student Housing Trust Bridge**
+**4. Clothes in Bogota**
 
 ## Interview Structure
 
