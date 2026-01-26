@@ -46,7 +46,7 @@ Finally, one of the purposes of this solution is to know easily if a stray anima
 #### Interview #1: Lina Muñoz
 - Due to the fact that the interviewee only speaks Spanish, it was not possible to conduct the interview in English.
 
-[Interview summary]()
+[Interview summary](https://github.com/user-attachments/files/24870564/SummaryInterview.1.mp3)
 
 [Interview transcript in English](https://github.com/user-attachments/files/24870467/Interview.1.Transcript.pdf)
 
