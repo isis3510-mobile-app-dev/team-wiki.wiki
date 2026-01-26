@@ -12,6 +12,7 @@
 
 ### Pet's Medical Records and Health Information App
 The structure for this interview consists of 5 open questions to get information regarding the way pet owners store and manage the information of their pets. Given that the questions should allow the interviewees to share their experience freely and without bias, the proposed structure is the following: 
+
 **1. How do you usually store the important information about your pet? (vaccines, veterinary appointments, diet, allegies, etc.)**
 
 The purpose of this question is to gain general information about how the process of storing pet realted information is currently handled. With the information gathered from this question, the solution can be fine-tuned and it can help analyse if this is really a problem worth exploring. 
@@ -24,11 +25,11 @@ This question intends to make the user reflect on how they handle emergencies. T
 
 This question is important because it gives more foundation to the problem. If the answers indicate that losing the important documents is uncommon, then the problem may not be as prevalent. However, if losing documents is really common, this problem may be worth exploring. 
 
-**4. If your pet got lost, how easy would it be for someone to contact you quickly? **
+**4. If your pet got lost, how easy would it be for someone to contact you quickly?**
 
 As the solution to this problem also involves the use of different mechanisms to arrange a way to quickly contact the pet owner, it is important to know how difficult it normally is, and if the current solutions offer the needed efectiveness. 
 
-**5. Have you ever encountered a stray or lost animal and wondered if it was vaccinated or if it was safe to give it help? What did you do in that moment? **
+**5. Have you ever encountered a stray or lost animal and wondered if it was vaccinated or if it was safe to give it help? What did you do in that moment?**
 
 Finally, one of the purposes of this solution is to know easily if a stray animal has been vaccinated. This is important due to the challenges in public health issues that arise from possible encounters with animals on the street. This question allows to gain some inside in the mechanisms that can be taken when this situations arise. 
 
