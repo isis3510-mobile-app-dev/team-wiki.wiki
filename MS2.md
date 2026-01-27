@@ -9,7 +9,7 @@
 
 **3. Student Housing Trust Bridge**
 
-**4. Clothes in Bogota**
+**4. Clothes in Bogota** This problem involves the growing amount of fast fashion in Bogotá. At the moment, there is an increasing amount of clothes being disposed, that are in great conditions which are getting into dumpsters and increasing the amount of trash and consumption in the city. This platform desires to connect people that wish to donate or interchange their clothes in order to decrease their footprint regarding fashion. 
 
 ## Interview Structure
 
@@ -39,6 +39,20 @@ Finally, one of the purposes of this solution is to know easily if a stray anima
 ### Campus Interactive Map Application
 ### Student Housing Trust Bridge
 ### Clothes in Bogota
+
+To obtain information regarding how people manage their clothing, we follow the next interview structure.
+
+** 1. When was the last time you bought clothes? **
+This question allows us to know how involved they are with fashion and fashion consumption 
+** 2. How often do you buy clothes? **
+** 3. Where do you get your clothes? **
+** 4. Do you wear secondhand clothes? **
+Depending on whether they answer yes or no (the follow-up):
+** 5. How do you find out about these places? **
+** 6. What are the difficulties you face when buying secondhand clothes? **
+** 7. Are you interested in selling or exchanging your own clothes? **
+** 8. What prevents you from doing so? If the answer is that they want to exchange their clothes**
+
 
 ## Interview Summary
 
