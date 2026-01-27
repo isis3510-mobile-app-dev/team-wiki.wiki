@@ -7,4 +7,4 @@
 | Lina Marcela Muñoz | David Tobón Molina |
 
 # [Sprint 1](Sprint1)
-[MS2](MS2)
+[Micro Sprint 2](MS2)
