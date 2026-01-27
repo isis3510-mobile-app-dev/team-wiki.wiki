@@ -5,7 +5,7 @@
 
 **1. Pet's Medical Records and Health Information App** This problem involves the fragmentation in the information related to a pet's health. Given that an animal's medical history, vaccinations, treatments and routine care can be spread across different information channels, it is important to have a centralized platform that helps store and manage everything in one single place. 
 
-**2. Campus Interactive Map Application**
+**2. Campus Interactive Map Application** This problem focuses on the difficulties that students, visitors, and newcomers face when navigating a large university campus. Finding buildings, classrooms, food options, or good places to study can be confusing, especially for those unfamiliar with the campus layout. Current solutions like static maps or general navigation apps often lack campus specific information and real time guidance. As a result, users may waste time, feel stressed, arrive late, or avoid exploring campus spaces. There is a need for an interactive and centralized tool that helps users navigate the campus more easily and find places that match their needs.
 
 **3. Student Housing Trust Bridge**
 
@@ -37,6 +37,40 @@ As the solution to this problem also involves the use of different mechanisms to
 Finally, one of the purposes of this solution is to know easily if a stray animal has been vaccinated. This is important due to the challenges in public health issues that arise from possible encounters with animals on the street. This question allows to gain some inside in the mechanisms that can be taken when this situations arise. 
 
 ### Campus Interactive Map Application
+
+The structure for this interview consists of 8 open questions aimed at understanding how students, visitors, and new members of the university community navigate the campus and find relevant places such as buildings, food options, and study spaces. The questions are designed to encourage interviewees to share their experiences freely and without bias, allowing us to better understand the challenges they face and evaluate whether this problem is worth exploring further. The proposed interview structure is the following:
+
+**1. Can you tell me about the last time you had trouble finding a place on campus?**
+
+The purpose of this question is to introduce the topic and encourage the interviewee to share a real and recent experience. This helps identify common situations in which navigation becomes problematic and provides context for understanding the user’s perspective.
+
+**2. What kind of place were you trying to find?**
+
+This question aims to identify the most frequent types of destinations that cause confusion. Understanding what users are usually looking for helps determine which campus spaces are most relevant to focus on.
+
+**3. What was the first thing you did to try to find that place?**
+
+The purpose of this question is to understand the user's natural behavior when facing navigation issues. This allows us to identify the tools or strategies users rely on before considering alternative solutions.
+
+**4. What tools or resources did you use?**
+
+This question helps identify existing solutions and workarounds that users currently use. The answers can reveal limitations in these tools and highlight gaps that a new solution could address.
+
+**5. What was the most difficult or frustrating part of that experience?**
+
+The goal of this question is to pinpoint the main pain points in the navigation process. This helps determine whether the problem is related to orientation, lack of information, poor signage, or inefficient routes.
+
+**6. How did this situation affect you?**
+
+This question intends to understand the impact of navigation difficulties on the user's daily life. Identifying emotional and practical consequences helps evaluate the severity of the problem.
+
+**7. If there were an app to help you navigate campus, what is the main thing you would want it to help you with?**
+
+The purpose of this question is to explore user needs without imposing a specific solution. This allows interviewees to express what they personally find most valuable in a potential tool.
+
+**8. Is there anything you wish existed to make moving around campus easier?**
+
+This final question is intended to capture additional insights or ideas that may not have been covered by previous questions. It helps uncover unexpected needs or opportunities related to campus navigation.
 ### Student Housing Trust Bridge
 ### Clothes in Bogota
 
