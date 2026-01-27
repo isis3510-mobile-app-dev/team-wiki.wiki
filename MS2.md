@@ -40,27 +40,41 @@ Finally, one of the purposes of this solution is to know easily if a stray anima
 ### Student Housing Trust Bridge
 ### Clothes in Bogota
 
-To obtain information regarding how people manage their clothing, we follow the next interview structure.
+To obtain information about how people manage their clothing, we follow the interview structure below.
 
 **1. When was the last time you bought clothes?**
 
-This question allows us to know how involved they are with fashion and fashion consumption 
+This question allows us to understand how involved participants are with fashion and clothing consumption, as well as to determine whether they are familiar with the problem or not.
 
 **2. How often do you buy clothes?**
 
+This is a complementary question, as it helps us measure whether participants are highly involved with fashion and therefore have a greater impact on the problem, or if they are more indifferent.
+
 **3. Where do you get your clothes?**
 
+This question allows us to understand where participants buy their clothes from, whether they purchase fast fashion, shop locally, or use other sources. This helps us determine whether the follow-up questions are relevant and whether they might be interested in a potential solution.
+
 **4. Do you wear secondhand clothes?**
-Depending on whether they answer yes or no (the follow-up):
+
+This is a curiosity-focused question, as the answer helps us identify whether the participant belongs to the target audience we intend to help or if they are not interested in a possible solution.
+
+_Depending on whether they answer yes or no, we ask the following questions:_
 
 **5. How do you find out about these places?**
 
-**6. What are the difficulties you face when buying secondhand clothes?**
+This question allows us to understand how participants learn about trading or thrifting secondhand clothes and helps us explore whether the digital space is a viable alternative or if it is irrelevant.
+
+**6. What difficulties do you face when buying secondhand clothes?**
+
+This question helps us understand why people may be reluctant to enter the secondhand market or what causes friction in the process. It also allows us to reflect on whether creating an app would be a viable solution.
 
 **7. Are you interested in selling or exchanging your own clothes?**
 
-**8. What prevents you from doing so? If the answer is that they want to exchange their clothes**
+This question helps us determine whether there is an audience interested in using a solution and whether they find value in addressing this issue. It also helps validate the hypothesis that this is a problem people are actively seeking solutions for.
 
+**8. What prevents you from doing so?** (If the answer to the previous question is yes)
+
+This is a complementary question to question 6, as it allows us to identify whether the reasons people do not sell or exchange their clothes are related to a lack of platforms or opportunities, or simply a lack of interest.
 
 ## Interview Summary
 
@@ -74,6 +88,23 @@ Depending on whether they answer yes or no (the follow-up):
 
 [Complete interview audio](https://github.com/user-attachments/files/24870473/interview.1.mp3)
 
+#### Interview #2: Laura Murcia 
+
+### Campus Interactive Map Application
+### Student Housing Trust Bridge
+### Clothes in Bogota
+
+#### Interview #5: Maria Alejandra Angulo Mejia
+
+[Complete interview audio](https://github.com/user-attachments/files/24894078/Clothes-in-Bogota-Interview.mp3)
+
+
+
+
+
+## Interview Situations
+### Pet's Medical Records and Health Information App
+
 
 Problem Number | What? | Why? | How? | Who? | Insight
 -- | -- | -- | -- | -- | --
@@ -83,18 +114,11 @@ Problem Number | What? | Why? | How? | Who? | Insight
 4 | People avoid approaching stray or lost animals due to uncertainty about their health or vaccination status. | They fear potential health risks, often influenced by past negative experiences or general safety concerns. | They behave cautiously, keeping distance and avoiding interaction with unknown animals. | Community members, stray or lost animals, and healthcare professionals. | Lack of accessible animal health information increases perceived risk and discourages safe intervention.
 
 
-
-
 ### Campus Interactive Map Application
 ### Student Housing Trust Bridge
 ### Clothes in Bogota
 
-## Interview Situations
 
-### Pet's Medical Records and Health Information App
-### Campus Interactive Map Application
-### Student Housing Trust Bridge
-### Clothes in Bogota
 
 ## Journey Maps
 
