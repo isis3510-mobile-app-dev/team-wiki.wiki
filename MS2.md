@@ -45,6 +45,7 @@ To obtain information regarding how people manage their clothing, we follow the 
 **1. When was the last time you bought clothes?**
 
 This question allows us to know how involved they are with fashion and fashion consumption 
+
 **2. How often do you buy clothes?**
 
 **3. Where do you get your clothes?**
