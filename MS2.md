@@ -89,6 +89,8 @@ Problem Number | What? | Why? | How? | Who? | Insight
 ### Clothes in Bogota
 #### Interview #1: Sergio Ferreira
 
+Complete interview audio
+
 [Complete interview audio](https://github.com/user-attachments/assets/3e1c3ce2-fdd5-4b5c-be03-c43a6bb49525)
 
 Problem Number | What? | Why? | How? | Who? | Insight
