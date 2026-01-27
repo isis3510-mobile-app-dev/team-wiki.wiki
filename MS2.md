@@ -91,6 +91,15 @@ This is a complementary question to question 6, as it allows us to identify whet
 #### Interview #2: Laura Murcia 
 
 ### Campus Interactive Map Application
+#### Interview #3: Yair Andrade 
+- Due to the fact that the interview was conducted in Spanish, the original audio was recorded in Spanish and later translated into English.
+
+
+[Interview Transcript in English](https://github.com/user-attachments/files/24895436/Interview_Transcript__Campus_Interactive_Map_Application.pdf)
+
+[Complete Interview Audio](https://github.com/user-attachments/files/24895424/Interactive.Campus.Interview.mp3)
+
+
 ### Student Housing Trust Bridge
 ### Clothes in Bogota
 
@@ -115,6 +124,14 @@ Problem Number | What? | Why? | How? | Who? | Insight
 
 
 ### Campus Interactive Map Application
+
+Problem Number | What? | Why? | How? | Who? | Insight
+-- | -- | -- | -- | -- | --
+1 | Campus visitors try to locate basic facilities such as bathrooms and restaurants. | They are unfamiliar with the campus layout and need to meet basic needs during the day. | They ask other students or staff for directions and follow verbal instructions. | Visiting students and campus community members. | New or visiting users lack intuitive ways to locate essential facilities quickly.
+2 | Users attempt to move between different campus locations within a limited time. | They want to avoid arriving late or missing planned activities. | They walk through multiple paths without clear signage, often taking longer routes. | Students with tight schedules and visitors. | Inefficient navigation increases stress and causes time-related issues.
+3 | Users search for specific services such as printing facilities. | They need to complete academic or personal tasks while on campus. | They wander around campus due to unclear or missing information about service locations. | Students, visitors, and academic staff. | Lack of centralized information about campus services leads to wasted time and frustration.
+4 | Users struggle to orient themselves within a large and unfamiliar campus. | The campus size and multiple routes make spatial orientation difficult. | They rely on memory, trial-and-error, or assistance from others to navigate. | First-time visitors and new students. | Absence of clear orientation tools negatively affects the overall campus experience.
+
 ### Student Housing Trust Bridge
 ### Clothes in Bogota
 
