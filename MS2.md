@@ -7,11 +7,11 @@
 
 **2. Campus Interactive Map Application**
 
-**3. Student Housing Trust Bridge**
+**3. Student Housing Trust Bridge**: Bogotá students and landlords lack a secure, verified marketplace, leading to housing scams and unreliable tenancies. To tackle this problem, a university-exclusive app with identity verification and two-way reviews would solve these safety and trust issues.
 
 **4. Clothes in Bogota** This problem involves the growing amount of fast fashion in Bogotá. At the moment, there is an increasing amount of clothes being disposed, that are in great conditions which are getting into dumpsters and increasing the amount of trash and consumption in the city. This platform desires to connect people that wish to donate or interchange their clothes in order to decrease their footprint regarding fashion. 
 
-## Interview Structure
+## Interview Structures
 
 ### Pet's Medical Records and Health Information App
 The structure for this interview consists of 5 open questions to get information regarding the way pet owners store and manage the information of their pets. Given that the questions should allow the interviewees to share their experience freely and without bias, the proposed structure is the following: 
@@ -73,6 +73,43 @@ The goal of this question is to understand the impact of navigation issues on th
 This question explores user needs and expectations without imposing a specific solution. It allows the interviewee to express what they would personally find most valuable in a campus navigation tool.
 
 ### Student Housing Trust Bridge
+
+[*Problem description*](https://padlet.com/uniandes/problems-202610-wq8afakyavg40457/wish/do3MQJPvpLPkW15w)
+
+*Interviews can be made for either landlords or students, here we present the structure for a student interview*
+
+**1. Can you describe your process for finding a place to live when you first moved to Bogotá?**
+
+The question's purpose is to understand the user's starting point and the tools they initially prioritized (social media, referrals, websites).
+
+**2. What were the main things you looked for or prioritized during that search?**
+
+To understand their criteria (price, safety, proximity) and see if "trust" or "verification" is even on their radar yet.
+
+**3. What were your biggest concerns or fears while searching for housing in a different city?**
+
+In the provided answer, the user will give insights about their pain points, if there were any in the previous question, such as fear of scams, neighborhood safety, and misleading descriptions.
+
+**4. When you were looking at different options, how did you decide which ones were worth visiting or pursuing? **
+
+The user explains and reveals their internal filter for what felt legitimate and trustworthy versus what didn't.
+
+**5. Once you moved in, were there any "surprises" about the landlord or the property that you wish you had known beforehand? How did it compare to what you expected, for better or for worse?**
+
+The negative "surprises" we encounter in the answers to these questions will provide valuable information on the most common misconceptions and problems students find when they start living at their new accommodation.
+
+**6. Do you know of any case where a friend or acquaintance of yours had a negative experience when loaning their accommodation? Think of cases where they were misled, disappointed or scammed.** 
+
+The interviewee may not have had negative experiences, but may provide information from second-hand experiences where their friends or acquaintances had experiences that shed light on the most common problems when selecting housing.
+
+**7. If there were an app or tool that made your housing selection process easier, what features would be most important for you?**
+
+The user provides specific features that they would appreciate to solve the problems faced by themselves or their friends.
+
+**If you had to help a friend from your hometown move to Bogotá tomorrow, what are the three things you would tell them to be most careful about?**
+
+The answer helps to summarize the pain points and the aspects that are missing from the market. By asking for a limited number of issues, we can uncover their deepest frustrations and the things they are most afraid and cautious about.
+
 ### Clothes in Bogota
 
 To obtain information about how people manage their clothing, we follow the interview structure below.
@@ -137,6 +174,15 @@ This is a complementary question to question 6, as it allows us to identify whet
 
 
 ### Student Housing Trust Bridge
+
+#### Interview #4: David Tobón Molina
+
+[Interview Summary]()
+
+[Interview Transcript]()
+
+[Complete Interview Audio]()
+
 ### Clothes in Bogota
 
 #### Interview #5: Maria Alejandra Angulo Mejia
