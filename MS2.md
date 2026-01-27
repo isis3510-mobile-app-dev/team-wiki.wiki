@@ -5,7 +5,7 @@
 
 **1. Pet's Medical Records and Health Information App** This problem involves the fragmentation in the information related to a pet's health. Given that an animal's medical history, vaccinations, treatments and routine care can be spread across different information channels, it is important to have a centralized platform that helps store and manage everything in one single place. 
 
-**2. Campus Interactive Map Application** This problem focuses on the difficulties that students, visitors, and newcomers face when navigating a large university campus. Finding buildings, classrooms, food options, or good places to study can be confusing, especially for those unfamiliar with the campus layout. Current solutions like static maps or general navigation apps often lack campus specific information and real time guidance. As a result, users may waste time, feel stressed, arrive late, or avoid exploring campus spaces. There is a need for an interactive and centralized tool that helps users navigate the campus more easily and find places that match their needs.
+**2. Campus Interactive Map Application**
 
 **3. Student Housing Trust Bridge**
 
@@ -87,6 +87,16 @@ Problem Number | What? | Why? | How? | Who? | Insight
 ### Campus Interactive Map Application
 ### Student Housing Trust Bridge
 ### Clothes in Bogota
+#### Interview #1: Sergio Ferreira
+
+[Complete interview audio](https://github.com/user-attachments/assets/3e1c3ce2-fdd5-4b5c-be03-c43a6bb49525)
+
+Problem Number | What? | Why? | How? | Who? | Insight
+-- | -- | -- | -- | -- | --
+1 | People often look for traditional places to get their clothes | It is easier to find these places wich are well known by most people  | Fast fashion stores can be found on popular malls or commercial areas | People over 16 years old, especially young adults | Fast fashion industry is accesible to everyone
+2 | People can't rely on second-hand clothes' quality | As they don't know the origin of these pieces of clothing they can't assume their quality | They can claim previous owners didn't take full care of their clothes | People who decide to buy new clothes | Quality is a key aspect when deciding whether to buy new clothes or second-hand ones
+3 | Consumers don't know places or services where they can buy and sell second-hand clothes | People don't consider the importance of reusing clothes instead of disposing them | Organizations that are in charge of intermediate second-hand clothing commerce are not common and doesn't communicate their purpose correctly | Second-hand clothing organizations members | Effective communication is crucial for getting the consumer's attention
+4 | People are more willing to sell their clothes rather than buying second-hand clothes | They are solving a problem by selling their clothes, but can't see direct benefits by buying second-hand clothes | They donate or contact organizations that stores clothing but hardly ever get into a consumer | Final consumers | There is a market imbalanced where the amount of produced clothing is way bigger than the demand of second-hand clothes
 
 ## Interview Situations
 
