@@ -37,6 +37,41 @@ As the solution to this problem also involves the use of different mechanisms to
 Finally, one of the purposes of this solution is to know easily if a stray animal has been vaccinated. This is important due to the challenges in public health issues that arise from possible encounters with animals on the street. This question allows to gain some inside in the mechanisms that can be taken when this situations arise. 
 
 ### Campus Interactive Map Application
+
+The structure of this interview consists of 8 open questions designed to understand how visitors and students experience navigation within a large university campus. This structure allows interviewees to freely share their experiences while providing relevant insights for identifying navigation related problems, the structure is the following:
+
+**1. Can you tell me a bit about yourself and what you are doing at Universidad de los Andes?**
+
+The purpose of this question is to get to know the interviewee and understand their background and relationship with the campus. This helps contextualize their experience and identify whether they are a student, visitor, or newcomer.
+
+**2. Have you experience any difficulties moving around or finding places?**
+
+This question introduces the main problem space and encourages the interviewee to reflect on their initial experience navigating the campus. It helps identify whether navigation is perceived as a challenge.
+
+**3. What kind of places were you usually trying to find while you were on campus?**
+
+The goal of this question is to identify the most common destinations that caused difficulties, such as bathrooms, restaurants, or study-related services. This helps prioritize the types of locations users struggle with the most.
+
+**4. What was the first thing you usually did when you wanted to find one of these places?**
+
+This question seeks to understand the user’s natural behavior when facing navigation problems. It helps reveal current strategies and habits used to locate places on campus.
+
+**5. Did you use any digital tools, applications, or virtual maps provided by the university?**
+
+The purpose of this question is to identify whether existing digital solutions are being used or are even known by users. This helps evaluate the visibility and effectiveness of current tools.
+
+**6. What was the most difficult or frustrating part of trying to find places on campus?**
+
+This question aims to uncover the main pain points in the navigation experience. Understanding what users find frustrating helps identify opportunities for improvement.
+
+**7. How did these navigation difficulties affect your daily activities or plans?**
+
+The goal of this question is to understand the impact of navigation issues on the user’s experience, including stress, time loss, or inability to complete planned activities.
+
+**8. If there were an application to help navigate the campus, what would be the main thing you would want it to help you with?**
+
+This question explores user needs and expectations without imposing a specific solution. It allows the interviewee to express what they would personally find most valuable in a campus navigation tool.
+
 ### Student Housing Trust Bridge
 ### Clothes in Bogota
 
