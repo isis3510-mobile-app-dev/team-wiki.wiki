@@ -14,8 +14,11 @@
 ## Interview Structures
 
 [Pet's Medical Records and Health Information App](### Pet's Medical Records and Health Information App)
+
 [Campus Interactive Map Application]
+
 [Student Housing Trust Bridge]
+
 [Clothes in Bogota]
 
 ### Pet's Medical Records and Health Information App
