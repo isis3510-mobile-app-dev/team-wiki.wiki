@@ -13,13 +13,10 @@
 
 ## Interview Structures
 
-### [Pet's Medical Records and Health Information App](Pet's Medical Records and Health Information App)
-
-### [Campus Interactive Map Application]
-
-### [Student Housing Trust Bridge]
-
-### [Clothes in Bogota]
+- [Pet's Medical Records and Health Information App](#pets-medical-records-and-health-information-app)
+- [Campus Interactive Map Application](#campus-interactive-map-application)
+- [Student Housing Trust Bridge](#student-housing-trust-bridge)
+- [Clothes in Bogota](#clothes-in-bogota)
 
 ### Pet's Medical Records and Health Information App
 The structure for this interview consists of 5 open questions to get information regarding the way pet owners store and manage the information of their pets. Given that the questions should allow the interviewees to share their experience freely and without bias, the proposed structure is the following: 
