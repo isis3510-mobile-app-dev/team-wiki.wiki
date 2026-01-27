@@ -52,6 +52,17 @@ Finally, one of the purposes of this solution is to know easily if a stray anima
 
 [Complete interview audio](https://github.com/user-attachments/files/24870473/interview.1.mp3)
 
+
+Problem Number | What? | Why? | How? | Who? | Insight
+-- | -- | -- | -- | -- | --
+1 | Pet owners store their pets’ medical and vaccination information in physical paper documents kept at home. | They rely on paper records because this is the format commonly provided by veterinarians and is perceived as official and reliable. | They organize documents in folders, but information becomes fragmented and only accessible when the folder is physically present. | Adult pet owners, veterinarians, and pets. | Dependence on physical records creates limited accessibility to critical pet information.
+2 | Pet owners attempt to access pet health information during veterinary visits or urgent situations. | They want to ensure proper care and avoid complications during medical appointments. | They must remember to bring physical documents or manually write down important data, which increases stress and cognitive effort. | Pet owners and veterinary staff. | Urgent contexts reveal inefficiencies and stress caused by non-immediate access to information.
+3 | Pet owners search through multiple documents to find specific pet-related information. | Over time, documents accumulate without a structured organization system. | They spend time looking through scattered papers, which slows decision-making and causes frustration. | Pet owners and, indirectly, veterinarians or caregivers. | Poor information organization reduces usability even when data is not lost.
+4 | People avoid approaching stray or lost animals due to uncertainty about their health or vaccination status. | They fear potential health risks, often influenced by past negative experiences or general safety concerns. | They behave cautiously, keeping distance and avoiding interaction with unknown animals. | Community members, stray or lost animals, and healthcare professionals. | Lack of accessible animal health information increases perceived risk and discourages safe intervention.
+
+
+
+
 ### Campus Interactive Map Application
 ### Student Housing Trust Bridge
 ### Clothes in Bogota
