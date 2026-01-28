@@ -178,7 +178,7 @@ Complete Interview Audio
 #### Interview #3: Yair Andrade 
 - Due to the fact that the interviewee only speaks Spanish, it was not possible to conduct the interview in English.
 
-[Interview Summary]()
+[Interview Summary](https://github.com/user-attachments/files/24921591/Campus.Interview.Summary.mp3)
 
 [Interview Transcript in English](https://github.com/user-attachments/files/24895436/Interview_Transcript__Campus_Interactive_Map_Application.pdf)
 
@@ -232,6 +232,8 @@ Problem Number | What? | Why? | How? | Who? | Insight
 4 | Someone encounters a stray animal and requires knowing their medical information to know how to act. | If someone encounters a stray animal they may not know how to act, so if they want to take care of it having their medical record can be really useful. | Right now there is no way to knwo, so the way to go is taking he animal to a veterinary for a check-up. However, a lot of information is lost which could endanger both the person and the animal. | The stray animal lacks the way to keep a record of the procedures which it has been exposed to. | This poses a problem as it difficults giving attention and care to a stray animal. Also, it presents a public health concern as it is impossible to know is the animal has been vaccinated or if it has any kind of diseases. 
 
 ### Campus Interactive Map Application
+
+**Yair Andrade**
 
 Problem Number | What? | Why? | How? | Who? | Insight
 -- | -- | -- | -- | -- | --
