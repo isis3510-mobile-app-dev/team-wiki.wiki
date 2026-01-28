@@ -208,8 +208,9 @@ Complete Interview Audio
 
 #### Interview #6: Sergio Ferreira
 
-[Complete interview audio](https://github.com/user-attachments/assets/3e1c3ce2-fdd5-4b5c-be03-c43a6bb49525)
+[Interview Summary]()
 
+[Complete interview audio](https://github.com/user-attachments/assets/3e1c3ce2-fdd5-4b5c-be03-c43a6bb49525).
 ## Interview Situations
 ### Pet's Medical Records and Health Information App
 
