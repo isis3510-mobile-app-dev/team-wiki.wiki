@@ -155,10 +155,10 @@ This is a complementary question to question 6, as it allows us to identify whet
 
 ## Interview Summary
 
-- [Pet's Medical Records and Health Information App](#pets-medical-records-and-health-information-app)
-- [Campus Interactive Map Application](#campus-interactive-map-application)
-- [Student Housing Trust Bridge](#student-housing-trust-bridge)
-- [Clothes in Bogota](#clothes-in-bogota)
+- [Pet's Medical Records and Health Information App](#pets-medical-records-and-health-information-app-summary)
+- [Campus Interactive Map Application](#campus-interactive-map-application-summary)
+- [Student Housing Trust Bridge](#student-housing-trust-bridge-summary)
+- [Clothes in Bogota](#clothes-in-bogota-summary)
 
 ### Pet's Medical Records and Health Information App
 #### Interview #1: Lina Muñoz
