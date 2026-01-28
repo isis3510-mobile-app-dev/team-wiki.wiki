@@ -257,6 +257,8 @@ Problem Number | What? | How? | Why? | Who? | Insight
 
 ### Clothes in Bogota
 
+#### Interview #5: Maria Alejandra Angulo
+
 Problem Number | What? | Why? | How? | Who? | Insight
 -- | -- | -- | -- | -- | --
 1 | People interested in reducing their fast fashion consumption | They are aware of the damage fast-fashion is doing to the planet and they wish to reduce their impact | Buying less clothes, and when they do buy be aware of the shop and how they opperate. | Young woman in her 20s. She is eager to try and help the planet | There is an interest to make extra effort to help the planet.
@@ -264,7 +266,7 @@ Problem Number | What? | Why? | How? | Who? | Insight
 3 | People who want to exchange their clothes | They want to change their style but don't want to spend extra money because the clothes are in good conditions| They look for friends who might be interested in exchanging | Students, young people who have big social circles. | Restrictions on how to exchange clothes, as it depends on how many people you know in real life. 
 4 | Small business who want to know where to sell | Small business who thrift and sell second-hand clothing and do not have a physical site to sell. | They rely on social media and word of mouth to sell the products | Young adults | Absence of a centralized space to offer second-hand clothing to the people who are interested. 
 
-### Interview #6: Sergio Ferreira
+#### Interview #6: Sergio Ferreira
 Problem Number | What? | Why? | How? | Who? | Insight
 -- | -- | -- | -- | -- | --
 1 | People often look for traditional places to get their clothes | It is easier to find these places wich are well known by most people  | Fast fashion stores can be found on popular malls or commercial areas | People over 16 years old, especially young adults | Fast fashion industry is accesible to everyone
