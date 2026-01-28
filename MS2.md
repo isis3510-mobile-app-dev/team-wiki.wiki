@@ -155,6 +155,11 @@ This is a complementary question to question 6, as it allows us to identify whet
 
 ## Interview Summary
 
+- [Pet's Medical Records and Health Information App](#pets-medical-records-and-health-information-app)
+- [Campus Interactive Map Application](#campus-interactive-map-application)
+- [Student Housing Trust Bridge](#student-housing-trust-bridge)
+- [Clothes in Bogota](#clothes-in-bogota)
+
 ### Pet's Medical Records and Health Information App
 #### Interview #1: Lina Muñoz
 - Due to the fact that the interviewee only speaks Spanish, it was not possible to conduct the interview in English.
@@ -192,10 +197,14 @@ This is a complementary question to question 6, as it allows us to identify whet
 
 #### Interview #5: Maria Alejandra Angulo Mejia
 
-[Complete interview audio](https://github.com/user-attachments/files/24894078/Clothes-in-Bogota-Interview.mp3)
+[Interview Summary](https://github.com/user-attachments/files/24896940/Interview_summary.mp3)
+
+[Interview Transcript](https://github.com/user-attachments/files/24896929/Clothes-in-Bogota-Interview.pdf)
+
+[Complete Interview Audio](https://github.com/user-attachments/files/24894078/Clothes-in-Bogota-Interview.mp3)
 
 
-
+#### Interview #6: Sergio Ferreira
 
 
 ## Interview Situations
