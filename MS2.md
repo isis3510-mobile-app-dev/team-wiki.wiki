@@ -166,10 +166,12 @@ This is a complementary question to question 6, as it allows us to identify whet
 [Complete interview audio](https://github.com/user-attachments/files/24870473/interview.1.mp3)
 
 #### Interview #2: Laura Murcia 
+Interview Summary 
 [Interview summary](https://github.com/user-attachments/assets/9860a936-c9d9-4445-a856-f17625aead6e)
 
 [Interview Transcript](https://github.com/user-attachments/files/24898443/Interview.Transcript.-.Laura.Murcia.pdf)
 
+Complete Interview Audio
 [Complete Interview Audio](https://github.com/user-attachments/assets/53893431-7bac-415c-91b3-c4869de49c2e)
 
 ### Campus Interactive Map Application
@@ -210,7 +212,7 @@ This is a complementary question to question 6, as it allows us to identify whet
 ## Interview Situations
 ### Pet's Medical Records and Health Information App
 
-
+#### Interview 1 - Lina Muñoz
 Problem Number | What? | Why? | How? | Who? | Insight
 -- | -- | -- | -- | -- | --
 1 | Pet owners store their pets’ medical and vaccination information in physical paper documents kept at home. | They rely on paper records because this is the format commonly provided by veterinarians and is perceived as official and reliable. | They organize documents in folders, but information becomes fragmented and only accessible when the folder is physically present. | Adult pet owners, veterinarians, and pets. | Dependence on physical records creates limited accessibility to critical pet information.
@@ -218,6 +220,14 @@ Problem Number | What? | Why? | How? | Who? | Insight
 3 | Pet owners search through multiple documents to find specific pet-related information. | Over time, documents accumulate without a structured organization system. | They spend time looking through scattered papers, which slows decision-making and causes frustration. | Pet owners and, indirectly, veterinarians or caregivers. | Poor information organization reduces usability even when data is not lost.
 4 | People avoid approaching stray or lost animals due to uncertainty about their health or vaccination status. | They fear potential health risks, often influenced by past negative experiences or general safety concerns. | They behave cautiously, keeping distance and avoiding interaction with unknown animals. | Community members, stray or lost animals, and healthcare professionals. | Lack of accessible animal health information increases perceived risk and discourages safe intervention.
 
+#### Interview 2 - Laura Murcia
+
+Problem Number | What? | Why? | How? | Who? | Insight
+-- | -- | -- | -- | -- | --
+1 |The owner stores their pets information and documentation to keep track of all the important details of each pet.  | The owner does this because it is important to keep a record of everything that involves their pets. This can help for future situations like recurring sickness, follow up appointements, and regular care. |To store all the information the owner uses folders with the name of each pet. This allows to keep the files separately and organized. |The responsible for doing this is the owner of the pet. | Some of the files may get lost if they are little or get confused between the different folders. This is not ideal as important information can be missed which could be critical depending the situation. 
+2 | The owner .| . | . | . | .
+3 | . | . | . | . | .
+4 | . | . | . | . | .
 
 ### Campus Interactive Map Application
 
