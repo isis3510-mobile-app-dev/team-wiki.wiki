@@ -224,8 +224,15 @@ Problem Number | What? | Why? | How? | Who? | Insight
 4 | Users struggle to orient themselves within a large and unfamiliar campus. | The campus size and multiple routes make spatial orientation difficult. | They rely on memory, trial and error, or assistance from others to navigate. | First time visitors and new students. | Absence of clear orientation tools negatively affects the overall campus experience.
 
 ### Student Housing Trust Bridge
+
 ### Clothes in Bogota
 
+Problem Number | What? | Why? | How? | Who? | Insight
+-- | -- | -- | -- | -- | --
+1 | People interested in reducing their fast fashion consumption | They are aware of the damage fast-fashion is doing to the planet and they wish to reduce their impact | Buying less clothes, and when they do buy be aware of the shop and how they opperate. | Young woman in her 20s. She is eager to try and help the planet | There is an interest to make extra effort to help the planet.
+2 | People who sell their clothes | They are looking for a way to make extra income with the clothes they don't wear any longer | They look for people in Instagram or in persona who will buy their clothes if they are in good condition | Students, people with time to spare and look.  | There is not a centralized platform to connect people who want to sell clothes and people who want to buy it. 
+3 | People who want to exchange their clothes | They want to change their style but don't want to spend extra money because the clothes are in good conditions| They look for friends who might be interested in exchanging | Students, young people who have big social circles. | Restrictions on how to exchange clothes, as it depends on how many people you know in real life. 
+4 | Small business who want to know where to sell | Small business who thrift and sell second-hand clothing and do not have a physical site to sell. | They rely on social media and word of mouth to sell the products | Young adults | Absence of a centralized space to offer second-hand clothing to the people who are interested. 
 
 
 ## Journey Maps
