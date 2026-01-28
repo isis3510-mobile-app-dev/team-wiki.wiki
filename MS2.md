@@ -225,9 +225,9 @@ Problem Number | What? | Why? | How? | Who? | Insight
 Problem Number | What? | Why? | How? | Who? | Insight
 -- | -- | -- | -- | -- | --
 1 |The owner stores their pets information and documentation to keep track of all the important details of each pet.  | The owner does this because it is important to keep a record of everything that involves their pets. This can help for future situations like recurring sickness, follow up appointements, and regular care. |To store all the information the owner uses folders with the name of each pet. This allows to keep the files separately and organized. |The responsible for doing this is the owner of the pet. | Some of the files may get lost if they are little or get confused between the different folders. This is not ideal as important information can be missed which could be critical depending the situation. 
-2 | The owner .| . | . | . | .
-3 | . | . | . | . | .
-4 | . | . | . | . | .
+2 | The owner tries to find the information of their pet when scheduling grooming or related services.| To schedule appointments the owner needs to know the previous record of their pet. Grooming or related services are time based appointments which usually happen every certain time. To properly schedule this appointments, the owner needs to know the record of their pet so the services provided are addecuate. | . | The pet's owner . | .
+3 | A pet gets lost. | . | . | . | .
+4 | Someone encounters a stray animal . | . | . | . | .
 
 ### Campus Interactive Map Application
 
