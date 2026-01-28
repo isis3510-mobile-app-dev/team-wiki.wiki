@@ -289,4 +289,14 @@ Problem Number | What? | Why? | How? | Who? | Insight
 
 ## Brainstorming Process
 
+**First Step**
+
+<img width="1600" height="728" alt="image" src="https://github.com/user-attachments/assets/18d098fe-6bf8-41cc-9148-68b1a0df9754" />
+
+**Second Step**
+
+<img width="1157" height="689" alt="image" src="https://github.com/user-attachments/assets/317ccdc5-a331-43f6-b922-65a3d219d39d" />
+
+
+
 ## Solution Prototype
