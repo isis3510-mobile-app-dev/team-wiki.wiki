@@ -1,5 +1,13 @@
 # Micro Sprint 2 (Week 2)
 
+- [Selected Problems](#selected-problems)
+- [Interview Structures](#interview-structures)
+- [Interview Summary](#interview-summary)
+- [Interview Situations](#interview-situations)
+- [Journey Maps](#journey-maps)
+- [Brainstorming Process](#brainstorming-process)
+- [Solution Prototype](#solution-prototype)
+
 
 ## Selected problems
 
