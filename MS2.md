@@ -164,7 +164,7 @@ This is a complementary question to question 6, as it allows us to identify whet
 ## Interview Summary
 
 ### Pet's Medical Records and Health Information App
-#### Interview #1: Lina Muñoz
+#### Interview 1: Lina Muñoz
 - Due to the fact that the interviewee only speaks Spanish, it was not possible to conduct the interview in English.
 
 [Interview summary](https://github.com/user-attachments/files/24870564/SummaryInterview.1.mp3)
@@ -173,7 +173,7 @@ This is a complementary question to question 6, as it allows us to identify whet
 
 [Complete interview audio](https://github.com/user-attachments/files/24870473/interview.1.mp3)
 
-#### Interview #2: Laura Murcia 
+#### Interview 2: Laura Murcia 
 Interview Summary 
 [Interview summary](https://github.com/user-attachments/assets/9860a936-c9d9-4445-a856-f17625aead6e)
 
@@ -183,7 +183,7 @@ Complete Interview Audio
 [Complete Interview Audio](https://github.com/user-attachments/assets/53893431-7bac-415c-91b3-c4869de49c2e)
 
 ### Campus Interactive Map Application
-#### Interview #3: Yair Andrade 
+#### Interview 3: Yair Andrade 
 - Due to the fact that the interviewee only speaks Spanish, it was not possible to conduct the interview in English.
 
 [Interview Summary](https://github.com/user-attachments/files/24921591/Campus.Interview.Summary.mp3)
@@ -195,7 +195,7 @@ Complete Interview Audio
 
 ### Student Housing Trust Bridge
 
-#### Interview #4: David Tobón Molina
+#### Interview 4: David Tobón Molina
 
 [Interview Summary](https://drive.google.com/file/d/1Dp5RMOYIkIxZazDsEJ7V2SsxGrXzXW59/view?usp=sharing)
 
@@ -205,7 +205,7 @@ Complete Interview Audio
 
 ### Clothes in Bogota
 
-#### Interview #5: Maria Alejandra Angulo Mejia
+#### Interview 5: Maria Alejandra Angulo Mejia
 
 [Interview Summary](https://github.com/user-attachments/files/24896940/Interview_summary.mp3)
 
@@ -214,7 +214,7 @@ Complete Interview Audio
 [Complete Interview Audio](https://github.com/user-attachments/files/24894078/Clothes-in-Bogota-Interview.mp3)
 
 
-#### Interview #6: Sergio Ferreira
+#### Interview 6: Sergio Ferreira
 
 [Interview Summary]()
 
@@ -241,7 +241,7 @@ Problem Number | What? | Why? | How? | Who? | Insight
 
 ### Campus Interactive Map Application
 
-#### Interview 4: Yair Andrade
+#### Interview 3: Yair Andrade
 
 Problem Number | What? | Why? | How? | Who? | Insight
 -- | -- | -- | -- | -- | --
