@@ -166,6 +166,11 @@ This is a complementary question to question 6, as it allows us to identify whet
 [Complete interview audio](https://github.com/user-attachments/files/24870473/interview.1.mp3)
 
 #### Interview #2: Laura Murcia 
+[Interview summary](https://github.com/user-attachments/assets/9860a936-c9d9-4445-a856-f17625aead6e)
+
+[Interview Transcript](https://github.com/user-attachments/files/24898443/Interview.Transcript.-.Laura.Murcia.pdf)
+
+[Complete Interview Audio](https://github.com/user-attachments/assets/53893431-7bac-415c-91b3-c4869de49c2e)
 
 ### Campus Interactive Map Application
 #### Interview #3: Yair Andrade 
