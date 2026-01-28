@@ -186,7 +186,7 @@ This is a complementary question to question 6, as it allows us to identify whet
 
 [Interview Transcript]()
 
-[Complete Interview Audio]()
+[Complete Interview Audio](https://drive.google.com/file/d/1rvihMJh5u3iDr8dP31MpJaXPc34CnbvF/view?usp=sharing)
 
 ### Clothes in Bogota
 
