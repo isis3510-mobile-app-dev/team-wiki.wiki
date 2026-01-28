@@ -95,7 +95,7 @@ To understand their criteria (price, safety, proximity) and see if "trust" or "v
 
 In the provided answer, the user will give insights about their pain points, if there were any in the previous question, such as fear of scams, neighborhood safety, and misleading descriptions.
 
-**4. When you were looking at different options, how did you decide which ones were worth visiting or pursuing? **
+**4. When you were looking at different options, how did you decide which ones were worth visiting or pursuing?**
 
 The user explains and reveals their internal filter for what felt legitimate and trustworthy versus what didn't.
 
