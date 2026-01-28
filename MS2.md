@@ -189,9 +189,9 @@ Complete Interview Audio
 
 #### Interview #4: David Tobón Molina
 
-[Interview Summary]()
+[Interview Summary](https://drive.google.com/file/d/1Dp5RMOYIkIxZazDsEJ7V2SsxGrXzXW59/view?usp=sharing)
 
-[Interview Transcript]()
+[Interview Transcript](https://docs.google.com/document/d/1JxpqjYIOShUaX-xfc1LVED57Q26zfYECpCphMpyp_GE/edit?usp=sharing)
 
 [Complete Interview Audio](https://drive.google.com/file/d/1rvihMJh5u3iDr8dP31MpJaXPc34CnbvF/view?usp=sharing)
 
@@ -239,6 +239,17 @@ Problem Number | What? | Why? | How? | Who? | Insight
 4 | Users struggle to orient themselves within a large and unfamiliar campus. | The campus size and multiple routes make spatial orientation difficult. | They rely on memory, trial and error, or assistance from others to navigate. | First time visitors and new students. | Absence of clear orientation tools negatively affects the overall campus experience.
 
 ### Student Housing Trust Bridge
+
+#### David Tobón Molina
+
+Problem Number | What? | How? | Why? | Who? | Insight
+-- | -- | -- | -- | -- | --
+1 | She rented the first and only place she visited based solely on a family recommendation. | Passive & Trusting. She skipped market research and felt relieved rather than anxious about missing options. | The fear of a chaotic new city (Bogotá) made her value a trusted referral (cousin) over finding the best deal. | First-time mover from a smaller city (Ibagué) prioritizing safety. | People limit themselves to single option searches because of trust.
+2 | She observes disorder and lack of responsibility in common zones (kitchen/living room). | Resigned & Shocked. She finds it difficult and retreats to her private room rather than confronting the issue. | Culture Shock. She assumed her standards of cleanliness were universal; she realized responsibility varies by culture/region. | An organized student valuing privacy and individual space. | Privacy and individual space is valued and must be assured.
+3 | She demands video or VR tours for housing apps, rejecting photos as insufficient. | Skeptical & Critical. She explicitly notes "photos can be edited" and refuses to trust static images. | Fear of Deception. She views online listings as potential scams. She needs to verify reality without traveling. | Tech-savvy remote searcher aware of digital manipulation. | Listing validation may not be enough with photos only, and may require use of videos or virtual tours.
+4 | She restricts her housing search strictly to the immediate vicinity of the university. | Defensive & Pragmatic. She views commuting not just as travel, but as a huge problem to be eliminated. | Time anxiety, she fears traffic will destroy her quality of life and academic performance. | Academic-focused student who views time as a scarce resource. | Students have places of interest where universities may be interested in validating their landlords.
+
+
 
 ### Clothes in Bogota
 
