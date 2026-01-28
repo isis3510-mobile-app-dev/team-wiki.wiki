@@ -5,7 +5,7 @@
 
 **1. Pet's Medical Records and Health Information App** This problem involves the fragmentation in the information related to a pet's health. Given that an animal's medical history, vaccinations, treatments and routine care can be spread across different information channels, it is important to have a centralized platform that helps store and manage everything in one single place. 
 
-**2. Campus Interactive Map Application**
+**2. Campus Interactive Map Application**  This problem focuses on the difficulties that students, visitors, and newcomers face when navigating a large university campus. Finding buildings, classrooms, food options, or good places to study can be confusing, especially for those unfamiliar with the campus layout. Current solutions like static maps or general navigation apps often lack campus specific information and real time guidance. As a result, users may waste time, feel stressed, arrive late, or avoid exploring campus spaces. There is a need for an interactive and centralized tool that helps users navigate the campus more easily and find places that match their needs.
 
 **3. Student Housing Trust Bridge**: Bogotá students and landlords lack a secure, verified marketplace, leading to housing scams and unreliable tenancies. To tackle this problem, a university-exclusive app with identity verification and two-way reviews would solve these safety and trust issues.
 
