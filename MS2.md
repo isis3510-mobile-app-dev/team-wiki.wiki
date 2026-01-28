@@ -241,7 +241,7 @@ Problem Number | What? | Why? | How? | Who? | Insight
 
 ### Campus Interactive Map Application
 
-**Yair Andrade**
+#### Interview 4: Yair Andrade
 
 Problem Number | What? | Why? | How? | Who? | Insight
 -- | -- | -- | -- | -- | --
@@ -252,7 +252,7 @@ Problem Number | What? | Why? | How? | Who? | Insight
 
 ### Student Housing Trust Bridge
 
-#### David Tobón Molina
+#### Interview 4: David Tobón Molina
 
 Problem Number | What? | How? | Why? | Who? | Insight
 -- | -- | -- | -- | -- | --
@@ -265,7 +265,7 @@ Problem Number | What? | How? | Why? | Who? | Insight
 
 ### Clothes in Bogota
 
-#### Interview #5: Maria Alejandra Angulo
+#### Interview 5: Maria Alejandra Angulo
 
 Problem Number | What? | Why? | How? | Who? | Insight
 -- | -- | -- | -- | -- | --
@@ -274,7 +274,7 @@ Problem Number | What? | Why? | How? | Who? | Insight
 3 | People who want to exchange their clothes | They want to change their style but don't want to spend extra money because the clothes are in good conditions| They look for friends who might be interested in exchanging | Students, young people who have big social circles. | Restrictions on how to exchange clothes, as it depends on how many people you know in real life. 
 4 | Small business who want to know where to sell | Small business who thrift and sell second-hand clothing and do not have a physical site to sell. | They rely on social media and word of mouth to sell the products | Young adults | Absence of a centralized space to offer second-hand clothing to the people who are interested. 
 
-#### Interview #6: Sergio Ferreira
+#### Interview 6: Sergio Ferreira
 Problem Number | What? | Why? | How? | Who? | Insight
 -- | -- | -- | -- | -- | --
 1 | People often look for traditional places to get their clothes | It is easier to find these places wich are well known by most people  | Fast fashion stores can be found on popular malls or commercial areas | People over 16 years old, especially young adults | Fast fashion industry is accesible to everyone
