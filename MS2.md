@@ -293,7 +293,7 @@ The journey map for the problem of pet's medical records and health information 
 
 ## Brainstorming Process
 
-For the brainstorming process the team first used the previews steps to define the problem to evaluate. Given this, the team decided the problem to target would be pet's medical records and health information. Due to the fact that nowadays a lot of people have pets, this problem 
+For the brainstorming process the team first used the previous steps to choose the problem to work with. Given this, the team decided the problem to target would be pet's medical records and health information. Due to the fact that nowadays a lot of people have pets, this problem was considered interesting. Additionally, as the information gathered in the interviews showcased a need for a tool like this, this problem was considered appropiate. 
 used a Miro board to center the ideas in 4 categories: must have, should have, could have and won't have. 
 
 **First Step**
