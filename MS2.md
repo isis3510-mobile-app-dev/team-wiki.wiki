@@ -294,14 +294,17 @@ The journey map for the problem of pet's medical records and health information 
 ## Brainstorming Process
 
 For the brainstorming process the team first used the previous steps to choose the problem to work with. Given this, the team decided the problem to target would be pet's medical records and health information. Due to the fact that nowadays a lot of people have pets, this problem was considered interesting. Additionally, as the information gathered in the interviews showcased a need for a tool like this, this problem was considered appropiate. 
-used a Miro board to center the ideas in 4 categories: must have, should have, could have and won't have. 
+
+Now that the problem was chosen, the team used a Miro board to center the ideas in 4 categories: must have, should have, could have and won't have. This board centers the different requirements that need to be tackled with the development of the solution. Given the time constraints of the project, the 4 categories help organize the priorities and non-negotiable aspects of the app. This process was divided in 2 steps. 
 
 **First Step**
 
+During the first step of this process the team used only the section of must have to throw all the ideas of what the app could include. As can be seen in the image, we used sticky notes to capture each idea.  
 <img width="1600" height="728" alt="image" src="https://github.com/user-attachments/assets/18d098fe-6bf8-41cc-9148-68b1a0df9754" />
 
 **Second Step**
 
+During the second step, the team centered those ideas and classified them in the 4 categories previously mentioned. This brings clarity to the solution and helps prioritize the functionalities that will be implemented. The following image shows the final board after the brainstorming session. 
 <img width="1157" height="689" alt="image" src="https://github.com/user-attachments/assets/317ccdc5-a331-43f6-b922-65a3d219d39d" />
 
 
