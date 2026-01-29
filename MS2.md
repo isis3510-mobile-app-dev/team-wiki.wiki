@@ -307,7 +307,8 @@ During the first step of this process the team used only the section of must hav
 **Second Step**
 
 During the second step, the team centered those ideas and classified them in the 4 categories previously mentioned. This brings clarity to the solution and helps prioritize the functionalities that will be implemented. The following image shows the final board after the brainstorming session. 
-<img width="1157" height="689" alt="image" src="https://github.com/user-attachments/assets/317ccdc5-a331-43f6-b922-65a3d219d39d" />
+
+<img width="1393" height="804" alt="image" src="https://github.com/user-attachments/assets/1d1acc22-31b3-4bdf-bb3b-a841dc501234" />
 
 
 
