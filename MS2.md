@@ -176,13 +176,12 @@ This is a complementary question to question 6, as it allows us to identify whet
 [Complete interview audio](https://github.com/user-attachments/files/24870473/interview.1.mp3)
 
 #### Interview 2: Laura Murcia 
-Interview Summary 
-[Interview summary](https://github.com/user-attachments/assets/9860a936-c9d9-4445-a856-f17625aead6e)
+
+I[nterview summary](https://github.com/user-attachments/assets/9860a936-c9d9-4445-a856-f17625aead6e)
 
 [Interview Transcript](https://github.com/user-attachments/files/24898443/Interview.Transcript.-.Laura.Murcia.pdf)
 
-Complete Interview Audio
-[Complete Interview Audio](https://github.com/user-attachments/assets/53893431-7bac-415c-91b3-c4869de49c2e)
+C[omplete Interview Audio](https://github.com/user-attachments/assets/53893431-7bac-415c-91b3-c4869de49c2e)
 
 ### Campus Interactive Map Application
 #### Interview 3: Yair Andrade 
@@ -287,9 +286,15 @@ Problem Number | What? | Why? | How? | Who? | Insight
 ## Journey Maps
 
 ### Pet's Medical Records and Health Information App
+The journey map for the problem of pet's medical records and health information is shown in the image. In this journey map, the story of a pet owner who requires to store their pet's medical records and attend veterinary appointments is visited. As can be seen some of the situations explored can cause distress for the person, especially when the situation at hand is trying to look up information quickly during and emergency.  
+<img width="913" height="768" alt="Journey Map Pets" src="https://github.com/user-attachments/assets/b5411c17-f774-40f2-96d7-643eace11eb7" />
+
 ### Clothes in Bogota
 
 ## Brainstorming Process
+
+For the brainstorming process the team first used the previews steps to define the problem to evaluate. Given this, the team decided the problem to target would be pet's medical records and health information. Due to the fact that nowadays a lot of people have pets, this problem 
+used a Miro board to center the ideas in 4 categories: must have, should have, could have and won't have. 
 
 **First Step**
 
