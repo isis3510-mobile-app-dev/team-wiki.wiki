@@ -49,6 +49,8 @@ As the solution to this problem also involves the use of different mechanisms to
 
 Finally, one of the purposes of this solution is to know easily if a stray animal has been vaccinated. This is important due to the challenges in public health issues that arise from possible encounters with animals on the street. This question allows to gain some inside in the mechanisms that can be taken when this situations arise. 
 
+Additionally to this questions, during the interviews some general curiosity or probing questions may be used to deepen the connection with the interviewee. 
+
 ### Campus Interactive Map Application
 
 The structure of this interview consists of 8 open questions designed to understand how visitors and students experience navigation within a large university campus. This structure allows interviewees to freely share their experiences while providing relevant insights for identifying navigation related problems, the structure is the following:
