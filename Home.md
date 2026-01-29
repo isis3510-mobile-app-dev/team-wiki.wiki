@@ -6,5 +6,5 @@
 | Sergio David Ferreira Ariza | Laura Sofía Murcia Carreño |
 | Lina Marcela Muñoz | David Tobón Molina |
 
-# [Sprint 1]
+# Sprint 1
 [Micro Sprint 2](MS2)
