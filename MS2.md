@@ -290,6 +290,8 @@ The journey map for the problem of pet's medical records and health information 
 <img width="913" height="768" alt="Journey Map Pets" src="https://github.com/user-attachments/assets/b5411c17-f774-40f2-96d7-643eace11eb7" />
 
 ### Clothes in Bogota
+The journey map for the problem of clothes in Bogota is shown in the image below. In this journey map, we considered the case of Natalia, a clothing enthusiast who is concerned about the environmental impact of her decisions. She is looking for places where to find clothes out of the fast fashion industry, but she encounters multiple obstacles for getting second-handed clothing.
+<img width="3059" height="2407" alt="JourneyMap" src="https://github.com/user-attachments/assets/e2c23f16-71d3-4370-98ab-fa19dc7b1fa4" />
 
 ## Brainstorming Process
 
