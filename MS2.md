@@ -327,4 +327,6 @@ During the second step, the team centered those ideas and classified them in the
 [Miro board](https://miro.com/welcomeonboard/eUh4RStUMXF6TDZabmw4NGU5cWN2ZmtOWjlxUFh4a3pzcVNSV1pCM2JjZHIySDhZdW4ybzRsQjdZM08vZ0c2TGQ1dFRpdHAyRTdrWm5kdXgveVVGVVRtQmF5dC9LZmNLdXg3N2tMQW8xVjZSQWNsdUo3LzBZVVB3ckdQWXVPbUJzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=72684632897)
 
 ## Solution Prototype
+The solution prototype was made using Figma. The link to view the design is right below. 
+
 [Figma Design](https://www.figma.com/design/tVwAHMpDcJKJhRx48Hq8U0/Mockup-GN24?node-id=0-1&t=unwUneSU7RPlC6Fz-1)
