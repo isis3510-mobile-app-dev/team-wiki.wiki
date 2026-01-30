@@ -55,9 +55,10 @@ One of the purposes of this solution is to know easily if a stray animal has bee
 
 **7. Have you ever had difficulties remembering when to schedule veterinary appointments or other pet-related services, or remembering when to give your pet their medication?**
 
-The main purpose of this question is to gather information about the other uses the possible solution could have. 
+The main purpose of this question is to gather information about the other uses the possible solution could have. This is also important cause it helps to expand the current hypothesis about the needs of the possible users regarding this solution. 
 
 **8. If there were a technological solution to store and manage your pet’s information, which features or functionalities would you value the most?**
+This is a crucial question as it gives inside about the possible functions a user may want. It also helps cause it shows if the user would be interested in a technological solution at all. 
 
 Additionally to this questions, during the interviews some general curiosity or probing questions may be used to deepen the connection with the interviewee. 
 
@@ -187,11 +188,14 @@ This is a complementary question to question 6, as it allows us to identify whet
 
 #### Interview 2: Laura Murcia 
 
-[Interview summary](https://github.com/user-attachments/assets/50e7dd2c-e36e-4e8f-9a0b-0efe71b7fc35)
+I[nterview summary](https://github.com/user-attachments/assets/50e7dd2c-e36e-4e8f-9a0b-0efe71b7fc35)
 
 [Interview Transcript](https://github.com/user-attachments/files/24971045/Interview.Transcript.-.Laura.Murcia.Final.pdf)
 
-[Complete Interview Audio](https://uniandes-my.sharepoint.com/personal/l_murciac_uniandes_edu_co/Documents/Archivos%20transcritos/Full%20Pets%20Interview%20-%20Laura%20Murcia.mp4)
+[Complete Interview Audio (On OneDrive)](https://uniandes-my.sharepoint.com/personal/l_murciac_uniandes_edu_co/Documents/Archivos%20transcritos/Full%20Pets%20Interview%20-%20Laura%20Murcia.mp4)
+
+[Complete Interview Audio](https://github.com/user-attachments/files/24971319/Full.Pets.Interview.-.Laura.Murcia.-.copia.mp3)
+
 
 ### Campus Interactive Map Application
 #### Interview 3: Yair Andrade 
