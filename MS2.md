@@ -187,8 +187,7 @@ This is a complementary question to question 6, as it allows us to identify whet
 
 #### Interview 2: Laura Murcia 
 
-I[nterview summary](https://github.com/user-attachments/assets/9860a936-c9d9-4445-a856-f17625aead6e)
-
+[Interview summary](https://github.com/user-attachments/assets/50e7dd2c-e36e-4e8f-9a0b-0efe71b7fc35)
 
 [Interview Transcript](https://github.com/user-attachments/files/24971045/Interview.Transcript.-.Laura.Murcia.Final.pdf)
 
