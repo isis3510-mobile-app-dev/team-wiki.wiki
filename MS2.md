@@ -27,7 +27,7 @@
 - [Clothes in Bogota](#clothes-in-bogota)
 
 ### Pet's Medical Records and Health Information App
-The structure for this interview consists of 6 open questions to get information regarding the way pet owners store and manage the information of their pets. Given that the questions should allow the interviewees to share their experience freely and without bias, the proposed structure is the following:
+The structure for this interview consists of 8 open questions to get information regarding the way pet owners store and manage the information of their pets. Given that the questions should allow the interviewees to share their experience freely and without bias, the proposed structure is the following:
 
 **1. Do you have any pets? How many?**
 
@@ -51,7 +51,13 @@ As the solution to this problem also involves the use of different mechanisms to
 
 **6. Have you ever encountered a stray or lost animal and wondered if it was vaccinated or if it was safe to give it help? What did you do in that moment?**
 
-Finally, one of the purposes of this solution is to know easily if a stray animal has been vaccinated. This is important due to the challenges in public health issues that arise from possible encounters with animals on the street. This question allows to gain some inside in the mechanisms that can be taken when this situations arise. 
+One of the purposes of this solution is to know easily if a stray animal has been vaccinated. This is important due to the challenges in public health issues that arise from possible encounters with animals on the street. This question allows to gain some inside in the mechanisms that can be taken when this situations arise. 
+
+**7. Have you ever had difficulties remembering when to schedule veterinary appointments or other pet-related services, or remembering when to give your pet their medication?**
+
+The main purpose of this question is to gather information about the other uses the possible solution could have. 
+
+**8. If there were a technological solution to store and manage your pet’s information, which features or functionalities would you value the most?**
 
 Additionally to this questions, during the interviews some general curiosity or probing questions may be used to deepen the connection with the interviewee. 
 
@@ -183,9 +189,10 @@ This is a complementary question to question 6, as it allows us to identify whet
 
 I[nterview summary](https://github.com/user-attachments/assets/9860a936-c9d9-4445-a856-f17625aead6e)
 
-[Interview Transcript](https://github.com/user-attachments/files/24898443/Interview.Transcript.-.Laura.Murcia.pdf)
 
-C[omplete Interview Audio](https://github.com/user-attachments/assets/53893431-7bac-415c-91b3-c4869de49c2e)
+[Interview Transcript](https://github.com/user-attachments/files/24971045/Interview.Transcript.-.Laura.Murcia.Final.pdf)
+
+[Complete Interview Audio](https://uniandes-my.sharepoint.com/personal/l_murciac_uniandes_edu_co/Documents/Archivos%20transcritos/Full%20Pets%20Interview%20-%20Laura%20Murcia.mp4)
 
 ### Campus Interactive Map Application
 #### Interview 3: Yair Andrade 
