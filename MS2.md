@@ -330,4 +330,4 @@ During the second step, the team centered those ideas and classified them in the
 
 [Prototype Video](https://uniandes-my.sharepoint.com/:v:/g/personal/ma_angulom1_uniandes_edu_co/IQCj4U5P43VBQZOeu9dzx5EaAfY-_k0w8O05Wo1QRKtjL1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Xi4O7Z)
 
-[Figma Prototype](https://www.figma.com/team_invite/redeem/bFAoY7SrSkndEXWb1xL3uj?t=frg819HkQsU9RCPD-21)
+[Figma Prototype](https://www.figma.com/design/tVwAHMpDcJKJhRx48Hq8U0/Mockup-GN24?node-id=0-1&p=f)
