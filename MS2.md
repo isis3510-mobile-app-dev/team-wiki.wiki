@@ -324,8 +324,10 @@ During the second step, the team centered those ideas and classified them in the
 
 <img width="1393" height="804" alt="image" src="https://github.com/user-attachments/assets/1d1acc22-31b3-4bdf-bb3b-a841dc501234" />
 
-
+[Brainstorm Board](https://miro.com/welcomeonboard/eUh4RStUMXF6TDZabmw4NGU5cWN2ZmtOWjlxUFh4a3pzcVNSV1pCM2JjZHIySDhZdW4ybzRsQjdZM08vZ0c2TGQ1dFRpdHAyRTdrWm5kdXgveVVGVVZ2WUZsaU9saEhpOHZ4ck82aDhpcnY0RE9CNW5MOWtZZXp3UGh4MVJ1OGtQdGo1ZEV3bUdPQWRZUHQzSGl6V2NBPT0hdjE=?share_link_id=512059709217)
 
 ## Solution Prototype
 
 [Prototype Video](https://uniandes-my.sharepoint.com/:v:/g/personal/ma_angulom1_uniandes_edu_co/IQCj4U5P43VBQZOeu9dzx5EaAfY-_k0w8O05Wo1QRKtjL1c?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Xi4O7Z)
+
+[Figma Prototype](https://www.figma.com/team_invite/redeem/bFAoY7SrSkndEXWb1xL3uj?t=frg819HkQsU9RCPD-21)
