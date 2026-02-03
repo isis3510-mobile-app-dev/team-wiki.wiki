@@ -19,6 +19,8 @@
 
 ### Veterinarian
 
+<img width="633" height="836" alt="Empathy map vet" src="https://github.com/user-attachments/assets/29cb71a6-4023-4d06-9728-3b44d04fb8d6" />
+
 ### Worker on a shelter
 
 ### Civilian scared of dogs
