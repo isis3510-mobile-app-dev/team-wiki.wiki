@@ -23,7 +23,10 @@
 <img width="633" height="836" alt="image" src="https://github.com/user-attachments/assets/0925d7cb-888e-41f2-b252-fa21cc82555e" />
 
 
-### Politician worried about public health
+### Employee in Animal Sanity Campaigns
+
+<img width="611" height="830" alt="image" src="https://github.com/user-attachments/assets/ab70191a-8c3c-4e63-9260-681917c1b7f7" />
+
 
 
 
