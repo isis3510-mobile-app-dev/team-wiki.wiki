@@ -23,6 +23,8 @@
 
 ### Worker on a shelter
 
+<img width="633" height="836" alt="Empathy map shelter" src="https://github.com/user-attachments/assets/b1e16a60-b028-4ba2-a71f-c8ced9b43f39" />
+
 ### Civilian scared of dogs
 
 <img width="633" height="836" alt="image" src="https://github.com/user-attachments/assets/0925d7cb-888e-41f2-b252-fa21cc82555e" />
