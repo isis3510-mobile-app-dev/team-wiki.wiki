@@ -13,7 +13,8 @@
 ## Empathy Maps
 
 ### Pet Owner
-<img width="650" height="850" alt="Empathy map Template_2026-02-04_23-00-27" src="https://github.com/user-attachments/assets/b1996906-5d6a-4bc5-9260-49a73a4f30ff" />
+<img width="650" height="850" alt="Empathy map pet owner" src="https://github.com/user-attachments/assets/888765c1-b85f-4854-ae28-7abd115a83e0" />
+
 
 ### Veterinarian
 
