@@ -44,6 +44,8 @@
 ### Responsible Pet Owner
 <img width="1700" height="1636" alt="Persona2" src="https://github.com/user-attachments/assets/93e749e7-43d1-4e4c-a400-ed9bd0e55144" />
 
+### Veterinarian
+![UserPersonaVet](https://github.com/user-attachments/assets/8d2b7996-8aa2-4c67-86c9-f35fa9b76f45)
 
 
 
