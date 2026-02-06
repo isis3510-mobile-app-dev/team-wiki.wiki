@@ -82,7 +82,7 @@ Afterwards, during our discussion in the *converge* phase, we concluded that we 
 
 ## Personas
 ### Healthcare Employee in Animal Sanity Campaigns
-<img width="1700" height="1636" alt="Persona-gn24_1" src="https://github.com/user-attachments/assets/425661b5-5ca1-4975-916f-29acbfbe7e43" />
+![Heathcare Employee](https://github.com/user-attachments/assets/425661b5-5ca1-4975-916f-29acbfbe7e43)
 
 ### Responsible Pet Owner
 <img width="1700" height="1636" alt="Persona2" src="https://github.com/user-attachments/assets/93e749e7-43d1-4e4c-a400-ed9bd0e55144" />
