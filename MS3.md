@@ -44,7 +44,15 @@ These were the main feature ideas selected from the process:
 13. Contact the nearest or preferred veterinary clinic.
 14. Connect the DB with the vet clinic's DB for the pet's EHR record access.
 
+[Brainstorm Board](https://miro.com/app/board/uXjVGJUp8qY=/?share_link_id=79521324721)
+
 ## Decision Process
+
+This process was done with the brainstorming process described in the previous section. The main problem can be divided into various smaller problems, focused on different scenarios; for example, the EHR management inside the veterinary clinic is a problem that can be considered different from the pet's information fragmentation suffered by the pet's owner. Additionally, a different problem is encountered in the scenario where the pet gets lost, and there is no easy way of finding it. During the *diverge* phase, we wrote down features applicable to the solution of any of the specific problems, and we thought about useful ideas for the veterinarians, the owners, or daycare organizations. This way we diverged both on feature ideas but also on the problems faced by the different personas and users (refer to the figures and evidence included in the Brainstorming section).
+
+
+
+
 
 ## Empathy Maps
 
