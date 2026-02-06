@@ -8,13 +8,41 @@
 
 ## Brainstorming Process
 
+**Short problem description for reference:** There is a lot of fragmentation in the information related to a pet's health. Given that an animal's medical history, vaccinations, treatments, and routine care can be spread across different information channels, it is important to have a centralized platform that helps store and manage everything in one single place for the pet owners or veterinarians to use. 
+
 The six members of the group joined a Zoom meeting for the brainstorming process. We used Miro as our tool because it allows for collaborative work on the same board and offers different tools, options, and templates for jotting down ideas and organizing them. Importantly, we worked as a team during the whole brainstorming session, without delegating or dividing tasks between us, as hearing and discussing ideas among all of us enhances idea generation. 
 
-The first part of the session was dedicated to the *diverge* and *converge* phases of the Ideate step of the Design Thinking process. We assigned a space of the board to write all the ideas that came to our minds without judging them.
+The first part of the session was dedicated to the *diverge* and *converge* phases of the Ideate step of the Design Thinking process. We assigned a space on the board to write all the ideas that came to our minds without judging them, to diverge and think about all the possible features and options our solution could have.
 
 <img width="800" height="364" alt="image" src="https://github.com/user-attachments/assets/4cce686d-a0ef-4658-bebb-70104f60ac74" />
 
- 
+After we wrote down all the ideas we could think of, the *converge* phase began, for which we used the help of the MoSCoW method. This method describes a framework to prioritize requirements in agile development. This way, the MoSCoW method divides requirements into four categories: **M**ust have, **S**hould have, **Co**uld have, and **W**on't have:
+
+* Must Have (M): Critical, non-negotiable features. The project fails, or is not viable, without these.
+* Should Have (S): Important, high-value, but not vital for the current time-boxed delivery.
+* Could Have (Co): features that improve user experience but have minimal impact if left out.
+* Won't Have (W): Items agreed to be out of scope for this specific release or timeline, often deferred for future development.
+
+As the team is comprised of 6 members, we need to implement at least 12 features, so we decided that in the Must Have category we would place all the feature ideas that would be the most crucial for the users, and in Should Have, the ideas that we could use as replacements if the course requires us to pivot and change our main features for the deliverable requirements. Using these four categories, we avoid selecting ideas because they sound easy, fun, or challenging, and instead select them based on what the project really needs to succeed, with our potential users in mind.
+
+<img width="700" height="402" alt="image" src="https://github.com/user-attachments/assets/31bf587a-59e4-41e4-af8a-4ac79b5686e9" />
+
+These were the main feature ideas selected from the process:
+
+1. User authentication
+2. Include a vaccination registry
+3. The owner registers their pets.
+4. Upload and index medical records.
+5. NFC Tags for pet identification.
+6. Multiple pets per owner, and multiple owners per pet.
+7. Supports domestic pets (dogs, cats).
+8. Allow the owner to report the pet as lost.
+9. Medicine registry.
+10. Include contact information in NFC tag features to identify the pet and the owner's contact information.
+11. Calendar events for vaccination for vaccine booster or deworming events.
+12. PDF generation for printable information.
+13. Contact the nearest or preferred veterinary clinic.
+14. Connect the DB with the vet clinic's DB for the pet's EHR record access.
 
 ## Decision Process
 
