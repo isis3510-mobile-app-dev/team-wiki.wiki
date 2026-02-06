@@ -85,7 +85,8 @@ Afterwards, during our discussion in the *converge* phase, we concluded that we 
 ![Heathcare Employee](https://github.com/user-attachments/assets/425661b5-5ca1-4975-916f-29acbfbe7e43)
 
 ### Responsible Pet Owner
-<img width="1700" height="1636" alt="Persona2" src="https://github.com/user-attachments/assets/93e749e7-43d1-4e4c-a400-ed9bd0e55144" />
+![Pet Owner](https://github.com/user-attachments/assets/f17be181-3379-4d37-a136-f746fef99545)
+
 
 ### Veterinarian
 ![UserPersonaVet](https://github.com/user-attachments/assets/8d2b7996-8aa2-4c67-86c9-f35fa9b76f45)
