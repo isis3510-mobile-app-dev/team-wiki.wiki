@@ -8,6 +8,14 @@
 
 ## Brainstorming Process
 
+The six members of the group joined a Zoom meeting for the brainstorming process. We used Miro as our tool because it allows for collaborative work on the same board and offers different tools, options, and templates for jotting down ideas and organizing them. Importantly, we worked as a team during the whole brainstorming session, without delegating or dividing tasks between us, as hearing and discussing ideas among all of us enhances idea generation. 
+
+The first part of the session was dedicated to the *diverge* and *converge* phases of the Ideate step of the Design Thinking process. We assigned a space of the board to write all the ideas that came to our minds without judging them.
+
+<img width="800" height="364" alt="image" src="https://github.com/user-attachments/assets/4cce686d-a0ef-4658-bebb-70104f60ac74" />
+
+ 
+
 ## Decision Process
 
 ## Empathy Maps
