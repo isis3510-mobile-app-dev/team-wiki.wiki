@@ -16,6 +16,8 @@ The first part of the session was dedicated to the *diverge* and *converge* phas
 
 <img width="800" height="364" alt="image" src="https://github.com/user-attachments/assets/4cce686d-a0ef-4658-bebb-70104f60ac74" />
 
+## MoSCoW Method
+
 After we wrote down all the ideas we could think of, the *converge* phase began, for which we used the help of the MoSCoW method. This method describes a framework to prioritize requirements in agile development. This way, the MoSCoW method divides requirements into four categories: **M**ust have, **S**hould have, **Co**uld have, and **W**on't have:
 
 * Must Have (M): Critical, non-negotiable features. The project fails, or is not viable, without these.
@@ -48,11 +50,9 @@ These were the main feature ideas selected from the process:
 
 ## Decision Process
 
-This process was done with the brainstorming process described in the previous section. The main problem can be divided into various smaller problems, focused on different scenarios; for example, the EHR management inside the veterinary clinic is a problem that can be considered different from the pet's information fragmentation suffered by the pet's owner. Additionally, a different problem is encountered in the scenario where the pet gets lost, and there is no easy way of finding it. During the *diverge* phase, we wrote down features applicable to the solution of any of the specific problems, and we thought about useful ideas for the veterinarians, the owners, or daycare organizations. This way we diverged both on feature ideas but also on the problems faced by the different personas and users (refer to the figures and evidence included in the Brainstorming section).
+This process was done with the brainstorming process described in the previous section. The main problem can be divided into various smaller problems, focused on different scenarios; for example, the EHR management inside the veterinary clinic is a problem that can be considered different from the pet's information fragmentation suffered by the pet's owner. Additionally, a different problem is encountered in the scenario where the pet gets lost, and there is no easy way of finding it. During the *diverge* phase, we wrote down features applicable to the solution of any of the specific problems, and we thought about useful ideas for the veterinarians, the owners, or daycare organizations. This way we diverged both on feature ideas but also on the problems faced by the different personas and users (refer to the figures and evidence included in the [Brainstorming](#brainstorming-process) section).
 
-
-
-
+Afterwards, during our discussion in the *converge* phase, we concluded that we could reach more users if we focused on an idea with features tailored towards pet owners. When creating our empathy maps, we observed that there could be a bigger impact if pet owners could organize their information, as not only they would benefit, but sometimes veterinarians can also benefit from having a customer base of pet owners with organized medical records of their pets. This was the main driving force that made us prioritize pet-owner-based feature ideas, instead of veterinarian-based feature ideas. Following this conclusion, we used the MoSCoW method to choose the app idea for the semester as described in the [section above](#moscow-method).
 
 ## Empathy Maps
 
