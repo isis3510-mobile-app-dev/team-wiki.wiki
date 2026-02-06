@@ -90,6 +90,22 @@ Afterwards, during our discussion in the *converge* phase, we concluded that we 
 ### Veterinarian
 ![UserPersonaVet](https://github.com/user-attachments/assets/8d2b7996-8aa2-4c67-86c9-f35fa9b76f45)
 
-
-
 ## Solution
+
+The proposed solution is a mobile application designed to consolidate fragmented pet health data into a single, accessible digital ecosystem. By moving away from physical records and scattered digital messages, the app will be used as a single source of truth for a pet's medical history.
+
+The solution addresses the problem through data centralization and automated scheduling. By allowing owners to digitize medical records, register vaccinations, and utilize NFC technology for quick identification, the app ensures that critical information is available instantly, whether during a routine check-up or an emergency.
+
+### Targeted Users
+
+* **Pet Owners and Caregivers**: Individuals managing health schedules for one or more animals.
+* **Pet Parents of debilitated or chronic patients**: Users needing to track long-term health trends, medications, vaccinations, and vet visits.
+
+### Core Features
+* **Pet and Vaccine Registry**: Provides a digital ledger of all pets and their immunization history.
+
+* **Medical & Medicine Registry:** Centralizes surgeries, allergies, and current prescriptions to prevent medication errors.
+
+* **NFC Tag Integration:** Allows for instant access to a pet's profile or contact info via a physical tag, useful if a pet is lost or in an emergency.
+
+* **Multi-User Support:** Ensures all caregivers are synchronized, preventing double-dosing of medicine or missed appointments.
