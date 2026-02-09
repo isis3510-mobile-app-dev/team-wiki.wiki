@@ -47,8 +47,15 @@ The proposed solution is a centralized mobile platform that consolidates fragmen
     - This question allows us to know how friendly the feature is, and if it's taking more than 4 clicks, we should evaluate the flow of the feature. 
 - In the current market, do competitor apps offer 'Telemedicine Integration' as a core feature?
     - If yes, prioritize adding this feature in the next roadmap to stay competitive.
+
 ### Type 4
--
+
+- What are the most prescribed medicines registered by users on the app?
+    - This information can be sold to pet pharmacies so they know what locations need a restock, or they can run promotions addressing those medicines. 
+
 ### Type 5
--
+- What are the screens in which our users spend the most time and are exposed to ads the longest?
+    - The ad zones located in those screens can have a higher fee for advertisers, so our revenue increases, and we can show personalized ads to each user depending on the screens they spend the most time on. We improve our revenue and user experience.
+
+
 ## VD Map
