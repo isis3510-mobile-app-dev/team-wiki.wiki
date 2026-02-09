@@ -24,7 +24,9 @@ The proposed solution is a centralized mobile platform that consolidates fragmen
 
 ## Business Questions
 ### Type 1
-- 
+- Is the average time of retrieving the pet’s information via the NFC functionality greater than the goal of 10ms?
+    - If it is, then we need to change the app’s behavior because it impacts the app's quality as perceived by the users, and a quick retrieval is vital for emergencies.
+    - If the time is less than the goal, then we are accomplishing our goal.
 ### Type 2
 -
 -
