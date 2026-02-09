@@ -21,6 +21,8 @@ The proposed solution is a centralized mobile platform that consolidates fragmen
 ## PAS
 
 ## Context Canvas
+[Context canvas](https://github.com/user-attachments/assets/9608b6f5-e7a7-4ef1-9483-30536742f812)
+
 
 ## Business Questions
 ### Type 1
