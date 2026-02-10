@@ -21,6 +21,15 @@ The proposed solution is a centralized mobile platform that consolidates fragmen
 
 ## PAS
 
+| # | Problem | Current Alternatives | Proposed Solution |
+| --- | --- | --- | --- |
+| 1 | Animal medical records are spread across clinics, shelters, and campaigns | Physical documents, folders and separate spreadsheets | A centralized digital system to store animal health records |
+| 2 | Animal health information is often incomplete or not updated | Manual updates and relying on owner memory | A shared platform where information can be updated in real time | 
+| 3 | It is hard to verify if an animal has already been vaccinated | Asking owners or checking paper vaccination cards | Digital access to each animal’s vaccination history |
+| 4 | Animals may receive the same treatment more than once during campaigns | Manually checking paper records | System alerts that help identify duplicated treatments |
+| 5 | Public health resources are not always used efficiently | Decisions based on estimates and previous experience | Data based insights to prioritize zones and interventions |
+| 6 | There is limited visibility of animal health risks by location | Anecdotal information and fragmented data | Aggregated dashboards showing health risks by area |
+
 ## Context Canvas
 ![Context canvas](https://github.com/user-attachments/assets/9608b6f5-e7a7-4ef1-9483-30536742f812)
 
