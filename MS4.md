@@ -36,8 +36,8 @@ The proposed solution is a centralized mobile platform that consolidates fragmen
     - In case the time is greater than 2 months, there is a need to create systems (such as a notification system) to encourage the user to use the app. 
 - Is the topic currently being discussed by the user in the Chatbot classified as a High Urgency topic?
     - If the answer is yes, the app displays an "Emergency Vet Map" or a "Call Vet" button. This improves the user's experience automatically and provides the user with a way to solve their pet’s current issue.
-- Has the user failed to register a vaccination event within 7 days of receiving the “Booster Required” notification?
-    - If yes (they failed to register): The app triggers a second, different interaction, such as "Would you like to schedule an appointment with your saved Vet?" pushes the notification with a message with greater urgency to remind the user.
+- How many users have registered a vaccination event within 7 days of receiving the “Booster Required” notification?
+    - It allows us to check the effectiveness of the notifications on the app. If the numbers are really low, then alternative methods for alerting the user can be thought of and implemented so the urgency is greater.
 - How many days have passed since the last medicine intake?
     - Depending on the medicine, it allows notifications depending on the type of medicine. For example, a dewormer must be taken every 3 to 6 months to ensure the health of the pet. But a recurrent medicine, such as insulin, must be consumed daily.
 
@@ -52,7 +52,7 @@ The proposed solution is a centralized mobile platform that consolidates fragmen
 
 ### Type 4
 
-- What are the most prescribed medicines registered by users on the app?
+- Given that the revenue model is based on ads, what are the most prescribed medicines registered by users on the app?
     - This information can be sold to pet pharmacies so they know what locations need a restock, or they can run promotions addressing those medicines. 
 
 ### Type 5
