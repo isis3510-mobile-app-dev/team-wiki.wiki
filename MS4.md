@@ -17,6 +17,7 @@ Pet owners often struggle to keep track of their animals’ medical history, vac
 The proposed solution is a centralized mobile platform that consolidates fragmented pet health data into a single, synchronized digital profile. By integrating a vaccination and medicine registry with multi-user support, the app eliminates reliance on physical records and ensures all caregivers have real-time access to a pet's medical history. The system utilizes automated notifications and NFC-enabled identification to streamline preventative care and improve emergency response, transforming scattered information into an actionable health management tool.
 
 ## Analytics Persona
+![AnalyticsPersona](https://github.com/user-attachments/assets/ea277d8e-9e8d-46be-bf29-ad0f421cf853)
 
 ## PAS
 
