@@ -29,6 +29,12 @@ The proposed solution is a centralized mobile platform that consolidates fragmen
 | 4 | Animals may receive the same treatment more than once during campaigns | Manually checking paper records | System alerts that help identify duplicated treatments |
 | 5 | Public health resources are not always used efficiently | Decisions based on estimates and previous experience | Data based insights to prioritize zones and interventions |
 | 6 | There is limited visibility of animal health risks by location | Anecdotal information and fragmented data | Aggregated dashboards showing health risks by area |
+| 7 | Animal shelters have messy documents of medical reports of the animals | Manual classification and storage | Possibility to have multiple animals information shared by different people |
+| 8 | Pet owners usually forget vaccination or medical control dates | Informal reminders on paper or calendar apps | Automatic notification system |
+| 9 | In emergency situations, third parties don't have easy access to animal's information | Difficult research on information based on calling or veterinarian assistance | NFC identification that holds all the information needed |
+| 10 | There is no clear tracking of chronic conditions over time | Isolated observation or unclear follow up | Time based weight, symptoms and treatment tracking |
+| 11 | When multiple caregivers are involved, care coordinations become difficult | Informal communication between caregivers | Shared profiles with automatic update |
+| 12 | New veterinarians requires repeating medical records building and exams | Medical records are recreated from scratch | Portable, standarized medical records |
 
 ## Context Canvas
 ![Context canvas](https://github.com/user-attachments/assets/9608b6f5-e7a7-4ef1-9483-30536742f812)
