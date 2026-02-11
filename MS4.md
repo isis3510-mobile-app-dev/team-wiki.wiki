@@ -63,7 +63,7 @@ The proposed solution is a centralized mobile platform that consolidates fragmen
     - With this, the developers can make decisions about which option to prioritize. If the answer is typing information, complementary functions like voice dictation or improved forms can be added. Else, image to text recognition or similar function can be added. 
 - How many clicks does it take the user to register a new data entry of the medical registry?
     - This question allows us to know how friendly the feature is, and if it's taking more than 4 clicks, we should evaluate the flow of the feature. 
-- In the current market, do competitor apps offer 'Telemedicine Integration' as a core feature?
+- In the current market, do competitor apps offer "Telemedicine Integration" as a core feature?
     - If yes, prioritize adding this feature in the next roadmap to stay competitive.
 
 ### Type 4
