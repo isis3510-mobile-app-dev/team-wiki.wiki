@@ -11,4 +11,4 @@
 
 [MicroSprint 3](MS3)
 
-[Micro Sprint 4](MS4)
+[MicroSprint 4](MS4)
