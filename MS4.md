@@ -52,10 +52,10 @@ The proposed solution is a centralized mobile platform that consolidates fragmen
     - In case the time is greater than 2 months, there is a need to create systems (such as a notification system) to encourage the user to use the app. 
 - Is the topic being discussed by the user with the Chatbot a High Urgency topic?
     - If the answer is yes, the app will display a "Nearby Vet Map" or a "Call Vet" button. This improves the user's experience by showing them a path of action and provides the user with a way to solve their pet’s current issue.
-- How many users have registered a vaccination event within 7 days of receiving the “Booster Required” notification?
-    - It allows us to check the effectiveness of the notifications on the app. If the numbers are really low, then alternative methods for alerting the user can be thought of and implemented so the urgency is greater.
 - How many days have passed since the last medicine intake?
     - Depending on the medicine, it allows notifications depending on the type of medicine. For example, a dewormer must be taken every 3 to 6 months to ensure the health of the pet. But a recurrent medicine, such as insulin, must be consumed daily.
+- Is the current status of essential vaccinations based on the pet's age and species up to date?
+  - If the answer is no, send a notification to remember to take the pet to your pet for a checkup and to get their vaccine booster. 
 
 ### Type 3
 - What is the most used feature for saving a pet’s information? 
@@ -67,6 +67,8 @@ The proposed solution is a centralized mobile platform that consolidates fragmen
     - If yes, prioritize adding this feature in the next roadmap to stay competitive. 
 - For the apps that offer "Telemedicine Integration", how many clicks, on average, are required for the user to access the feature?
     - If we are going to implement the feature, we can consider using as many clicks as the average number, or fewer to stand out from the competition if the users are interested in using the feature.
+- How many users have registered a vaccination event within 7 days of receiving the “Booster Required” notification?
+    - It allows us to check the effectiveness of the notifications on the app. If the numbers are really low, then alternative methods for alerting the user can be thought of and implemented so the urgency is greater.
 
 
 ### Type 4
