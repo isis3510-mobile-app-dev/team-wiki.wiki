@@ -50,9 +50,8 @@ The proposed solution is a centralized mobile platform that consolidates fragmen
 - How much time has passed since the last vet visit reported by the user?
     - It allows us to know if the app is being used regularly, and helps us profile the user and how often they use the app. 
     - In case the time is greater than 2 months, there is a need to create systems (such as a notification system) to encourage the user to use the app. 
-- How many times a month the topic being discussed by the user in the Chatbot is classified as a High Urgency topic?
 - Is the topic being discussed by the user with the Chatbot a High Urgency topic?
-    - If the answer is yes, we can concentrate our development to create preventive solutions such as the app displays an "Emergency Vet Map" or a "Call Vet" button. This improves the user's experience automatically and provides the user with a way to solve their pet’s current issue.
+    - If the answer is yes, the app will display a "Nearby Vet Map" or a "Call Vet" button. This improves the user's experience by showing them a path of action and provides the user with a way to solve their pet’s current issue.
 - How many users have registered a vaccination event within 7 days of receiving the “Booster Required” notification?
     - It allows us to check the effectiveness of the notifications on the app. If the numbers are really low, then alternative methods for alerting the user can be thought of and implemented so the urgency is greater.
 - How many days have passed since the last medicine intake?
