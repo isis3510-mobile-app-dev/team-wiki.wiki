@@ -82,3 +82,7 @@ The proposed solution is a centralized mobile platform that consolidates fragmen
 
 
 ## VD Map
+
+<img width="1831" height="1368" alt="VD Map drawio" src="https://github.com/user-attachments/assets/1f26d653-ae4c-4903-8df6-cfedacc00d03" />
+
+[VD Map in Drawio](https://drive.google.com/file/d/1pAAMDwyZIq5ZUxNEHMvkybS1WNKvQbom/view?usp=sharing)
