@@ -71,7 +71,7 @@ The proposed solution is a mobile app that centralizes fragmented pet health dat
     - Depending on the medicine, it allows notifications depending on the type of medicine. For example, a dewormer must be taken every 3 to 6 months to ensure the health of the pet. But a recurrent medicine, such as insulin, must be consumed daily.
 
 4. Is the current status of essential vaccinations based on the pet's age and species up to date?
-  - If the answer is no, send a notification to remember to take the pet to your vet for a checkup and to get their vaccine booster. 
+   - If the answer is no, send a notification to remember to take the pet to your vet for a checkup and to get their vaccine booster. 
 
 ### Type 3
 
