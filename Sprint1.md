@@ -51,32 +51,43 @@ The proposed solution is a mobile app that centralizes fragmented pet health dat
 ## Business Questions
 
 ### Type 1
+
 1. Is the average time of retrieving the pet’s information via the NFC functionality greater than the goal of 10ms?
     - If it is, then we need to change the app’s behavior because it impacts the app's quality as perceived by the users, and a quick retrieval is vital for emergencies.
     - If the time is less than the goal, then we are accomplishing our goal.
+
 2. TODO
 
 ### Type 2
+
 1. How much time has passed since the last vet visit reported by the user?
     - It allows us to know if the app is being used regularly, and helps us profile the user and how often they use the app. 
-    - In case the time is greater than 2 months, there is a need to create systems (such as a notification system) to encourage the user to use the app. 
+    - In case the time is greater than 2 months, there is a need to create systems (such as a notification system) to encourage the user to use the app.
+ 
 2. Is the topic being discussed by the user with the Chatbot a High Urgency topic?
     - If the answer is yes, the app will display a "Nearby Vet Map" or a "Call Vet" button. This improves the user's experience by showing them a path of action and provides the user with a way to solve their pet’s current issue.
+
 3. How many days have passed since the last medicine intake?
     - Depending on the medicine, it allows notifications depending on the type of medicine. For example, a dewormer must be taken every 3 to 6 months to ensure the health of the pet. But a recurrent medicine, such as insulin, must be consumed daily.
+
 4. Is the current status of essential vaccinations based on the pet's age and species up to date?
   - If the answer is no, send a notification to remember to take the pet to your vet for a checkup and to get their vaccine booster. 
 
 ### Type 3
+
 1. What is the most used feature for saving a pet’s information? 
     - This question tries to find out if the user tends to save their pet’s information more by typing it or by uploading documents. 
-    - With this, the developers can make decisions about which option to prioritize. If the answer is typing information, complementary functions like voice dictation or improved forms can be added. Otherwise, image-to-text recognition or a similar function can be added. 
+    - With this, the developers can make decisions about which option to prioritize. If the answer is typing information, complementary functions like voice dictation or improved forms can be added. Otherwise, image-to-text recognition or a similar function can be added.
+
 2. How many clicks does it take the user to register a new data entry in the medical registry?
-    - This question allows us to know how friendly the feature is, and if it's taking more than 4 clicks, we should evaluate the flow of the feature. 
+    - This question allows us to know how friendly the feature is, and if it's taking more than 4 clicks, we should evaluate the flow of the feature.
+
 3. In the current market, what percentage of competitor apps offer "Telemedicine Integration" as a core feature?
-    - If yes, prioritize adding this feature in the next roadmap to stay competitive. 
+    - If yes, prioritize adding this feature in the next roadmap to stay competitive.
+
 4. For the apps that offer "Telemedicine Integration", how many clicks, on average, are required for the user to access the feature?
     - If we are going to implement the feature, we can consider using as many clicks as the average number, or fewer, to stand out from the competition if the users are interested in using the feature.
+
 5. How many users have registered a vaccination event within 7 days of receiving the “Booster Required” notification?
     - It allows us to check the effectiveness of the notifications on the app. If the numbers are really low, then alternative methods for alerting the user can be thought of and implemented, so the urgency is greater.
 
@@ -84,11 +95,14 @@ The proposed solution is a mobile app that centralizes fragmented pet health dat
 
 1. Given that the revenue model is based on ads, what are the most prescribed medicines registered by users on the app?
     - This information can be sold to pet pharmacies so they know what locations need a restock, or they can run promotions addressing those medicines. 
+
 2. TODO
 
 ### Type 5
+
 1. What are the screens on which our users spend the most time and are exposed to ads the longest?
     - The ad zones located in those screens can have a higher fee for advertisers, so our revenue increases, and we can show personalized ads to each user depending on the screens they spend the most time on. We improve our revenue and user experience.
+
 2. TODO
 
 ## VD Map
