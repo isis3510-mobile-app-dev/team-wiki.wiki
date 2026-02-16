@@ -6,9 +6,10 @@
 | Sergio David Ferreira Ariza | Laura Sofía Murcia Carreño |
 | Lina Marcela Muñoz | David Tobón Molina |
 
-# Sprint 1
-[MicroSprint 2](MS2)
+# [Sprint 1](Sprint1)
 
-[MicroSprint 3](MS3)
+* [MicroSprint 2](MS2)
 
-[MicroSprint 4](MS4)
+* [MicroSprint 3](MS3)
+
+* [MicroSprint 4](MS4)
