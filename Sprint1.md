@@ -6,7 +6,7 @@
     - [Value Proposal](#value-proposal)
 - [PAS](#pas)
 - [Context Canvas](#context-canvas)
-- [Personas]
+- [Personas](#personas)
     - [Prospective Personas](#prospective-personas)
     - [Analytics Persona](#analytics-persona)
 - [Empathy Maps](#empathy-maps)
