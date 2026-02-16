@@ -56,8 +56,8 @@ The proposed solution is a mobile app that centralizes fragmented pet health dat
     - If it is, then we need to change the app’s behavior because it impacts the app's quality as perceived by the users, and a quick retrieval is vital for emergencies.
     - If the time is less than the goal, then we are accomplishing our goal.
 
-2. Does the local database size exceed 1 GB?
-    - If yes, this can cause phone performance degradation and unnecessary disk space occupation
+2. Is the average latency for synchronizing pet profiles with the cloud server greater than 3 seconds on a standard 4G connection?
+    - If it is, the data payload must be compressed or the sync logic changed to an incremental model. If it is less, the network communication is performing as intended.
 
 ### Type 2
 
