@@ -56,7 +56,8 @@ The proposed solution is a mobile app that centralizes fragmented pet health dat
     - If it is, then we need to change the app’s behavior because it impacts the app's quality as perceived by the users, and a quick retrieval is vital for emergencies.
     - If the time is less than the goal, then we are accomplishing our goal.
 
-2. TODO
+2. Does the local database size exceed 1 GB?
+    - If yes, this can cause phone performance degradation and unnecessary disk space occupation
 
 ### Type 2
 
