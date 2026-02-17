@@ -42,18 +42,19 @@ The proposed solution is a mobile app that centralizes fragmented pet health dat
 ![Context canvas](https://github.com/user-attachments/assets/9608b6f5-e7a7-4ef1-9483-30536742f812)
 
 ## Personas
-### Healthcare Employee in Animal Sanity Campaigns
+
+### Analytics Persona
+#### Healthcare Employee in Animal Sanity Campaigns
 ![Heathcare Employee](https://github.com/user-attachments/assets/425661b5-5ca1-4975-916f-29acbfbe7e43)
 
-### Responsible Pet Owner
+#### Responsible Pet Owner
 ![Pet Owner](https://github.com/user-attachments/assets/f17be181-3379-4d37-a136-f746fef99545)
 
 
-### Veterinarian
+#### Veterinarian
 ![UserPersonaVet](https://github.com/user-attachments/assets/8d2b7996-8aa2-4c67-86c9-f35fa9b76f45)
-### Prospective Personas
 
-### Analytics Persona
+### Prospective Personas
 
 ## Empathy Maps
 
