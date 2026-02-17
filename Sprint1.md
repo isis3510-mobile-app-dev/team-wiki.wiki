@@ -34,6 +34,26 @@ The proposed solution is a mobile app that centralizes fragmented pet health dat
 
 ### Revenue Model
 
+The proposed revenue model for this app is freemium. In this model the user can access some basic features but needs to pay a sunscription to access all features and avoid ads. This model is considered for the solution as it gives the user the ability to use the application in a free mode. This could help the application gain traction as it is discovered by the general public while also motivate users to unlock more specialized features. The ads that are going to be used in the free app are oriented to pets and their cares, so this makes the user experience less uncomfortable regarding ads. Finally, to ensure that the users are still atracted to the solution, some key features are maintained in both versions. 
+
+The features that are included in the basic plan are:
+
+* Add 1 pet to the app per profile.
+* Register this pet medical and medicine registry.
+* Use the NFC tag integration feature.
+* Receive notifications about upcoming appointments, medicine intake and vaccines that have been registered. 
+* Upload up to 10 documents. 
+
+While the subscription unlocks the following features:
+
+* Add multiples pets to the app.
+* Associate owner profiles to different pets. 
+* Access the chatbot for more help and tips regarding your pet.
+* Receive notifications and reminders of check-ups, vaccines and more depending on the age and breed of your pet. 
+* No limit on how many documents the user can upload. 
+* Delete all ads. 
+
+
 ### Value Proposal
 
 ## PAS
