@@ -34,27 +34,31 @@ The proposed solution is a mobile app that centralizes fragmented pet health dat
 
 ### Revenue Model
 
-The proposed revenue model for this app is freemium. In this model the user can access some basic features but needs to pay a sunscription to access all features and avoid ads. This model is considered for the solution as it gives the user the ability to use the application in a free mode. This could help the application gain traction as it is discovered by the general public while also motivate users to unlock more specialized features. The ads that are going to be used in the free app are oriented to pets and their cares, so this makes the user experience less uncomfortable regarding ads. Finally, to ensure that the users are still atracted to the solution, some key features are maintained in both versions. 
+The proposed revenue model for this app is freemium. Under this model the user can access some basic features but needs to pay a subscription to access all features and remove ads. This model is considered for the solution as it gives the user the ability to use the application without any initial cost. This could help the application gain traction and visibility as it is discovered by the general public. While this model also motivates users to unlock more specialized features to have an even better experience. 
+
+The ads that are going to be used in the free app are oriented to pets and their cares to make them less intrusive but allows the developers to make contact with different pet related companies. Finally, to ensure that the users are still engaged with the solution, some key features are maintained in both versions. 
 
 The features that are included in the basic plan are:
 
-* Add 1 pet to the app per profile.
-* Register this pet medical and medicine registry.
+* Add 1 pet per profile.
+* Register medical records and medication for that pet.
 * Use the NFC tag integration feature.
-* Receive notifications about upcoming appointments, medicine intake and vaccines that have been registered. 
+* Receive notifications about registered appointments, medicine intake and vaccines. 
 * Upload up to 10 documents. 
 
 While the subscription unlocks the following features:
 
 * Add multiples pets to the app.
-* Associate owner profiles to different pets. 
-* Access the chatbot for more help and tips regarding your pet.
-* Receive notifications and reminders of check-ups, vaccines and more depending on the age and breed of your pet. 
-* No limit on how many documents the user can upload. 
-* Delete all ads. 
+* Associate multiple owner profiles with different pets. 
+* Access the integratred chatbot for personalized help and tips regarding your pet.
+* Receive smart notifications and reminders of check-ups, vaccines and more depending on the age, breed and health needs of your pet. 
+* Upload an unlimited number of documents. 
+* Remove all ads. 
 
 
 ### Value Proposal
+
+This app is the all-in-one solution for managing and storing your pet's information. While other apps focus on just storing information, or reporting a pet as lost, this solution integrates multiple options to give the users the best experience possible. The core functionalities of the app allow it to properly store the information in multiple ways to make it easier for the user, get specialized help by using the chatbot, report your pet as lost and get their data using an NFC tag, and track all appointments, medications and cares the pet has received. With this, the application is perfect for those who need a simple solution that to the daily problem of managing all the information associated with a pet in an orderly, easy to read, and innovative way. 
 
 ## PAS
 
