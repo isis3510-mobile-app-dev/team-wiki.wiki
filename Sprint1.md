@@ -56,7 +56,7 @@ The proposed solution is a mobile app that centralizes fragmented pet health dat
     - If it is, then we need to change the app’s behavior because it impacts the app's quality as perceived by the users, and a quick retrieval is vital for emergencies.
     - If the time is less than the goal, then we are accomplishing our goal.
 
-2. Is the average latency for synchronizing pet profiles with the cloud server greater than 3 seconds on a standard 4G connection?
+2. Is the average latency for synchronizing pet profiles with the cloud server greater than 1.5 seconds on a standard 4G connection?
     - If it is, the data payload must be compressed or the sync logic changed to an incremental model. If it is less, the network communication is performing as intended.
 
 ### Type 2
@@ -94,17 +94,19 @@ The proposed solution is a mobile app that centralizes fragmented pet health dat
 
 ### Type 4
 
-1. Given that the revenue model is based on ads, what are the most prescribed medicines registered by users on the app?
+1. Given that the app collects clinical data from registered pets, what are the most prescribed medicines registered by users on the app?
     - This information can be sold to pet pharmacies so they know what locations need a restock, or they can run promotions addressing those medicines. 
 
-2. TODO
+2. What are the percentages of emergency reports (via chat, logged event, or emergency button clicks) by pet breed?
+    - This information reveals the pet breeds and pet health profiles that suffer the most emergencies, which is information that can be sold to pet insurance companies and veterinary clinics, so they can adjust their insurance pricing or stock proper materials and supplies, respectively. 
 
 ### Type 5
 
 1. What are the screens on which our users spend the most time and are exposed to ads the longest?
     - The ad zones located in those screens can have a higher fee for advertisers, so our revenue increases, and we can show personalized ads to each user depending on the screens they spend the most time on. We improve our revenue and user experience.
 
-2. TODO
+2. Does the high frequency of uploading PDFs (more than 10 per year) correlate with a high user retention rate, and would limiting free storage to 5 documents increase subscription upgrades to the premium tier without increasing the app's churn rate?
+    - The question evaluates the use and value of a feature. If the feature is not being used as much, it can be changed and improved. When the feature has high usage, then the data collected from our users can be used to consider generating value from it within our monetization strategy. 
 
 ## VD Map
 
