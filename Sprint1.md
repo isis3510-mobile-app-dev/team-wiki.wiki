@@ -62,12 +62,29 @@ This app is the all-in-one solution for managing and storing your pet's informat
 
 ## PAS
 
+| # | Problem | Current Alternatives | Proposed Solution |
+| --- | --- | --- | --- |
+| 1 | Animal medical records are spread across clinics, shelters, and campaigns | Physical documents, folders and separate spreadsheets | A centralized digital system to store animal health records |
+| 2 | Animal health information is often incomplete or not updated | Manual updates and relying on owner memory | A shared platform where information can be updated in real time | 
+| 3 | It is hard to verify if an animal has already been vaccinated | Asking owners or checking paper vaccination cards | Digital access to each animal’s vaccination history |
+| 4 | Animals may receive the same treatment more than once during campaigns | Manually checking paper records | System alerts that help identify duplicated treatments |
+| 5 | Public health resources are not always used efficiently | Decisions based on estimates and previous experience | Data based insights to prioritize zones and interventions |
+| 6 | There is limited visibility of animal health risks by location | Anecdotal information and fragmented data | Aggregated dashboards showing health risks by area |
+| 7 | Animal shelters have messy documents of medical reports of the animals | Manual classification and storage | Possibility to have multiple animals information shared by different people |
+| 8 | Pet owners usually forget vaccination or medical control dates | Informal reminders on paper or calendar apps | Automatic notification system |
+| 9 | In emergency situations, third parties don't have easy access to animal's information | Difficult research on information based on calling or veterinarian assistance | NFC identification that holds all the information needed |
+| 10 | There is no clear tracking of chronic conditions over time | Isolated observation or unclear follow up | Time based weight, symptoms and treatment tracking |
+| 11 | When multiple caregivers are involved, care coordinations become difficult | Informal communication between caregivers | Shared profiles with automatic update |
+| 12 | New veterinarians requires repeating medical records building and exams | Medical records are recreated from scratch | Portable, standarized medical records |
+
 ## Context Canvas
 ![Context canvas](https://github.com/user-attachments/assets/9608b6f5-e7a7-4ef1-9483-30536742f812)
 
 ## Personas
 
-### Analytics Persona
+#### Analytics Persona
+![AnalyticsPersona](https://github.com/user-attachments/assets/ea277d8e-9e8d-46be-bf29-ad0f421cf853)
+
 #### Healthcare Employee in Animal Sanity Campaigns
 ![Heathcare Employee](https://github.com/user-attachments/assets/425661b5-5ca1-4975-916f-29acbfbe7e43)
 
