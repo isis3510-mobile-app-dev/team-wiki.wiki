@@ -56,7 +56,7 @@ The proposed solution is a mobile app that centralizes fragmented pet health dat
     - If it is, then we need to change the app’s behavior because it impacts the app's quality as perceived by the users, and a quick retrieval is vital for emergencies.
     - If the time is less than the goal, then we are accomplishing our goal.
 
-2. Is the average latency for synchronizing pet profiles with the cloud server greater than 1.5 seconds on a standard 4G connection?
+2. Is the average latency for synchronizing pet profiles with the cloud server greater than 1.5 seconds on a standard internet connection?
     - If it is, the data payload must be compressed or the sync logic changed to an incremental model. If it is less, the network communication is performing as intended.
 
 ### Type 2
