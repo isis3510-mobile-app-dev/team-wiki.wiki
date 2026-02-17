@@ -143,3 +143,10 @@ FALTA PEGAR LA IMAGEN CON EL VD MAP EXTENDIDO
 ## Functional Scenarios
 
 ## Quality Scenarios
+| Element | Quality Scenario 1 | Quality Scenario 2 |
+|-------|-------------------|-------------------|
+| Scenario name | Loss of internet connection during medical data upload | Offline emergency identification of an unknown pet |
+| Quality attributes | Resilience, availability | Availability, reliability |
+| App status and context | The mobile app is uploading medical records and vaccination data to the remote backend service. | A person finds a pet and scans its NFC tag using the mobile app to access emergency information. |
+| Changes in the context | The user moves to an area with poor network coverage and the internet connection is lost. | The pet does not belong to the user and there is no prior information stored locally. Additionally, there is no internet connection available. |
+| System reaction | The app stores the data locally, notifies the user about the connection issue, and schedules the upload to be retried automatically when connectivity is restored. | The app displays the minimal emergency information stored in the NFC tag (pet name and owner contact) and informs the user that full medical records are unavailable due to connectivity limitations. |
