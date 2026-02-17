@@ -142,6 +142,11 @@ FALTA PEGAR LA IMAGEN CON EL VD MAP EXTENDIDO
 
 ## Functional Scenarios
 
+Scenario | User Action | System Response | Execution Context
+-- | -- | -- | --
+FS1 – Pet owner reviews and updates pet medical history | Maria, a pet owner, opens the app, selects one of her pets, reviews its medical history, and uploads a new vaccination document after a vet visit. | The system displays the pet profile and medical records, validates the uploaded document, stores it securely, and updates the pet’s medical history. | Maria is authenticated as the pet owner; the pet profile already exists; network connectivity is available; internal state is updated with a new medical record.
+FS2 – Health worker registers vaccination during a campaign | Camila, a health worker, scans a pet’s NFC tag during a vaccination campaign and enters new vaccination information. | The system retrieves the pet profile, validates the vaccination data, and stores the new vaccination record in the system. | Camila is authenticated with health-worker permissions; the pet is already registered; connectivity may be limited; internal state updates the pet’s vaccination status.
+
 ## Quality Scenarios
 | Element | Quality Scenario 1 | Quality Scenario 2 |
 |-------|-------------------|-------------------|
