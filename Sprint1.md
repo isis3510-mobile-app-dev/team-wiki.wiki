@@ -149,13 +149,11 @@ This app is the all-in-one solution for managing and storing your pet's informat
 2. How many clicks does it take the user to register a new data entry in the medical registry?
     - This question allows us to know how friendly the feature is, and if it's taking more than 4 clicks, we should evaluate the flow of the feature.
 
-3. In the current market, what percentage of competitor apps offer "Telemedicine Integration" as a core feature?
-    - If yes, prioritize adding this feature in the next roadmap to stay competitive.
+3. What percentage of chatbot sessions are terminated by the user without their request being solved, is it higher than 50%?
+    - This question allows us to know if the chatbot feature is being successful. 
+    - If the majority of chat sessions are being terminated by the users without the chatbot giving a useful definitive answer, then the chatbot feature must be updated or changed to improve the help it brings to users.
 
-4. For the apps that offer "Telemedicine Integration", how many clicks, on average, are required for the user to access the feature?
-    - If we are going to implement the feature, we can consider using as many clicks as the average number, or fewer, to stand out from the competition if the users are interested in using the feature.
-
-5. How many users have registered a vaccination event within 7 days of receiving the “Booster Required” notification?
+4. How many users have registered a vaccination event within 7 days of receiving the “Booster Required” notification?
     - It allows us to check the effectiveness of the notifications on the app. If the numbers are really low, then alternative methods for alerting the user can be thought of and implemented, so the urgency is greater.
 
 ### Type 4
