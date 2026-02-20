@@ -169,8 +169,8 @@ This app is the all-in-one solution for managing and storing your pet's informat
 1. What are the screens on which our users spend the most time and are exposed to ads the longest?
     - The ad zones located in those screens can have a higher fee for advertisers, so our revenue increases, and we can show personalized ads to each user depending on the screens they spend the most time on. We improve our revenue and user experience, this makes this question a Type 2 and Type 4 question.
 
-2. Does the high frequency of uploading PDFs (more than 10 per year) correlate with a high user retention rate, and would limiting free storage to 5 documents increase subscription upgrades to the premium tier without increasing the app's churn rate?
-    - The question evaluates the use and value of a feature. If the feature is not being used as much, it can be changed and improved. When the feature has high usage, then the data collected from our users can be used to consider generating value from it within our monetization strategy. 
+2. Would the app subscription rate increase by adding an exercise tracker feature?
+    - This question evaluates the possibility of adding a new exercise tracker feature, and if this will increase the app revenue. With this, the question combines a type 3 question by reviewing the addition of a new feature and a type 4 question by focusing on the revenue of the app.  
 
 ## VD Map
 
