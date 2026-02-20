@@ -58,7 +58,7 @@ While the subscription unlocks the following features:
 
 ### Value Proposal
 
-This app is the all-in-one solution for managing and storing your pet's information. While other apps focus on just storing information, or reporting a pet as lost, this solution integrates multiple options to give the users the best experience possible. The core functionalities of the app allow it to properly store the information in multiple ways to make it easier for the user, get specialized help by using the chatbot, report your pet as lost and get their data using an NFC tag, and track all appointments, medications and cares the pet has received. With this, the application is perfect for those who need a simple solution that to the daily problem of managing all the information associated with a pet in an orderly, easy to read, and innovative way. 
+This app is the all-in-one solution for managing and storing your pet's information. While other apps focus on just storing information, or reporting a pet as lost, this solution integrates multiple options to give the users the best experience possible. The core functionalities of the app allow it to properly store the information in multiple ways to make it easier for the user, get specialized help by using the chatbot, report your pet as lost and get their data using an NFC tag, and track all appointments, medications and cares the pet has received. With this, the application is perfect for those who need a simple solution to the daily problem of managing all the information associated with a pet in an orderly, easy to read, and innovative way. 
 
 ## PAS
 
