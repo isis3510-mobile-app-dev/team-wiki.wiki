@@ -169,8 +169,8 @@ This app is the all-in-one solution for managing and storing your pet's informat
 1. What are the screens on which our users spend the most time and are exposed to ads the longest?
     - The ad zones located in those screens can have a higher fee for advertisers, so our revenue increases, and we can show personalized ads to each user depending on the screens they spend the most time on. We improve our revenue and user experience, this makes this question a Type 2 and Type 4 question.
 
-2. Would the app subscription rate increase by adding an exercise tracker feature?
-    - This question evaluates the possibility of adding a new exercise tracker feature, and if this will increase the app revenue. With this, the question combines a type 3 question by reviewing the addition of a new feature and a type 4 question by focusing on the revenue of the app.  
+2. Does the average weekly frequency of “Weight Log” entries justify developing a “Exercise Tracker” to increase premium users retention and subscriptions?
+    - This question evaluates the possibility of adding a new exercise tracker feature based on the use of the weight log feature so the app revenue is increased. With this, the question combines a type 3 question by reviewing the addition of a new feature. And a type 4 question by analyzing the data of the weight log entries related to the increase of subscriptions. 
 
 ## VD Map
 
