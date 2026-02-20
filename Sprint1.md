@@ -174,7 +174,7 @@ This app is the all-in-one solution for managing and storing your pet's informat
 
 ## VD Map
 
-FALTA PEGAR LA IMAGEN CON EL VD MAP EXTENDIDO
+![VDmap](https://github.com/user-attachments/assets/f951fdb9-7464-480e-bd30-e8935f801707)
 
 [VD Map in Drawio](https://drive.google.com/file/d/1pAAMDwyZIq5ZUxNEHMvkybS1WNKvQbom/view?usp=sharing)
 
