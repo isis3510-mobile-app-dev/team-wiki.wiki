@@ -14,6 +14,7 @@
 - [VD Map](#vd-map)
 - [Functional Scenarios](#functional-scenarios)
 - [Quality Scenarios](#quality-scenarios)
+- [Ethics Video](#ethics-video)
 
 ## Problem
 
@@ -213,3 +214,6 @@ FS12 - Monitoring long-term weight trends | Maria wants to check if her cat, Mis
 | **QS11** | Malicious code injection via NFC tag | Security, Robustness | The user finds a Lost Pet NFC tag. They open the app to scan it out of curiosity. | The NFC tag does not contain a valid Pet ID but instead contains a malicious script or SQL injection string placed by an attacker to exploit the app’s database. | The app’s input validation layer (using ORM) detects the non-standard format immediately upon scanning. It sanitizes the string, rejects the execution of any code, and displays a generic "Invalid Tag Format" error message to the user without crashing or compromising local data. |
 | **QS12** | Medication safety across time zones | Reliability, Usability, Safety | The user has a diabetic cat with insulin reminders set for every 12 hours (8:00 AM and 8:00 PM). The user travels from Colombia to London (6-hour difference). | The device’s system clock updates automatically to the new local time. | The app detects the time zone change. Instead of sending the notification at 8:00 AM local time (which would be 6 hours early, risking overdose), the system calculates the absolute time interval since the last confirmed dose. It alerts the user that the time zone changed and the next dose's correct time to maintain the 12-hour gap, ensuring the pet's health safety. |
 
+## Ethics Video
+
+[Ethics Video](https://uniandes-my.sharepoint.com/:v:/g/personal/ma_angulom1_uniandes_edu_co/IQDhqEVGSj1CQpHMielcCZsUAS6P9cCL0wP2CDaG5TYLy3E?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=fDOrWP)
