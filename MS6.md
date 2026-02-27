@@ -21,6 +21,8 @@ To make the app easily readable for the user the font Roboto was selected. This 
 
 ### Icons and Images
 
+The main icons used on the application are shown on the following picture. As can be seen, the icons selected are minimalistic and simple using the style of the material 3 design kit by Google.
+
 
 ![Icon](https://github.com/user-attachments/assets/4f4d4384-44a7-40fb-806e-9cb3f37a8c19)
 
