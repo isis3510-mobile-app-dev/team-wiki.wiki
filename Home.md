@@ -13,3 +13,7 @@
 * [MicroSprint 3](MS3)
 
 * [MicroSprint 4](MS4)
+
+# Sprint 2
+
+* [MicroSprint 6](MS6)
