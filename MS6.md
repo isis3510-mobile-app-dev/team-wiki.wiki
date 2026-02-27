@@ -22,7 +22,7 @@ To make the app easily readable for the user the font Roboto was selected. This 
 ### Icons and Images
 
 
-![Icon](https://github.com/user-attachments/assets/01f4c181-0081-4c3e-a858-abcfc6f4210f)
+![Icon](https://github.com/user-attachments/assets/4f4d4384-44a7-40fb-806e-9cb3f37a8c19)
 
 
 ### UI Prototype
