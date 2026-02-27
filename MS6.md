@@ -27,6 +27,8 @@ To make the app easily readable for the user the font Roboto was selected. This 
 
 ### UI Prototype
 
+The UI prototype can be found on the following link:
+https://www.figma.com/proto/EyJVA7mb1xJ7VLZHI3Nfx0/New-Mockup?node-id=0-1&t=uVshKE3N4L8Kgx00-1
 
 
 ### Navigational patterns
