@@ -31,9 +31,14 @@ The main icons used on the application are shown on the following picture. As ca
 
 The UI prototype can be found on the following link:
 
-https://www.figma.com/proto/EyJVA7mb1xJ7VLZHI3Nfx0/New-Mockup?node-id=0-1&t=uVshKE3N4L8Kgx00-1
+![UI Protoype](https://www.figma.com/proto/EyJVA7mb1xJ7VLZHI3Nfx0/New-Mockup?node-id=0-1&t=wSKWhiNlSrNmx10l-1)
 
 The prototype includes the main views to showcase the core functionalities. The design was redefined using Figma Make to adapt it to be more fitting for the concept. With this changes, this iteration presents a intuitive design, nice iconography and a consistent color palette. 
+
+The complete figma design can be found on: 
+
+![Figma Design](https://www.figma.com/design/EyJVA7mb1xJ7VLZHI3Nfx0/New-Mockup?node-id=0-1&t=wSKWhiNlSrNmx10l-1)
+
 
 ### Navigational patterns
 
