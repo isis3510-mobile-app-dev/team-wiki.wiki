@@ -33,7 +33,9 @@ The UI prototype can be found on the following link:
 
 https://www.figma.com/proto/EyJVA7mb1xJ7VLZHI3Nfx0/New-Mockup?node-id=0-1&t=uVshKE3N4L8Kgx00-1
 
+The prototype includes the main views to showcase the core functionalities. The design was redefined using Figma Make to adapt it to be more fitting for the concept. With this changes, this iteration presents a intuitive design, nice iconography and a consistent color palette. 
 
 ### Navigational patterns
 
+The app uses a hierarchical navigation for all the details of the pets, vaccines, medications and more. It also has a tab navigation on the bottom which allows for flat navigation between the different screens. This navigation patterns allow the app to be easily navigated as it includes the main information on the screen and the details and other specific information can be seen when the app is further explored. 
 
