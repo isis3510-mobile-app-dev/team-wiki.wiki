@@ -18,7 +18,7 @@ To convey better our idea we decided to use the following Color Palette.
 
 ![color palette](https://github.com/user-attachments/assets/bff1f0b6-507c-4860-90b2-c08691c17376) 
 
-This color palette follows the essenctial color guidelines, where there are a  maximum of five colors, three of which serve as accents. White (#FFFFFF) serves as the base color, it provides a clean, open background for the entire app. Carbon Black (#191C1C) acts as the contrast color, it makes sure all text and icons are easy to read on any screen. The three accent colors, Pearl Aqua (#9FF2E2), Blue Spruce (#006A60), and Mint Cream (#F6FCFB), form the brand identity.
+This color palette follows the essenctial color guidelines, where there are a  maximum of five colors, three of which serve as accents. Mint Cream (#F6FCFB) serves as the base color, it provides a clean, open background for the entire app, but giving the app identity. Carbon Black (#191C1C) acts as the contrast color, it makes sure all text and icons are easy to read on any screen. The three accent colors, Pearl Aqua (#9FF2E2), Blue Spruce (#006A60), and White (#FFFFFF), form the brand identity.
 
 We chose to use green adjacent colors, based on the color psychology. Green is widely associated with health, balance, and natural wellbeing, the same values our app stands for. This family of colors helps communicate harmony and growth, while also presenting a calm, soothing, and balanced environment that puts pet owners at ease.
 
