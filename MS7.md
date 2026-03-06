@@ -26,6 +26,21 @@ It is worth noting that additional colors appear throughout the interface for sp
 
 ## Fonts
 
+To make the app easily readable for the user the font Roboto was selected. This is a font which is stylish yet simple, giving the app a nice look without making it hard to read. The font can be seen on the following image.
+
+![Roboto](https://github.com/user-attachments/assets/37e18246-8562-4b56-bbeb-fda33d754e47)
+
+The specific styles that are used change depending the intentionality of the text. The uses can be divided into: titles, subtitles, regular text, and small labels. The title font is Roboto Bold with sizes between 22-26px. The purpose of this style is to draw attention and stablish the hierachy of the screens, in which this text denotes important information. This style is used on the on-boarding screens to quickly catch the users eye, on the sign-in screen to showcase the app's name and on the other screen to show the title of the current screen. Some examples are displayed on the following image. In this image the orange squares are used to wrap the examples. It is also important to note that as this font denotes the first hierarchy it is most often used on the top part of the screens. 
+
+![roboto bold](https://github.com/user-attachments/assets/3fef0b93-a579-421a-a630-d0b4545156e1)
+ 
+Moving along, the subtitles use Roboto Semibold in sizes ranging from 12-16px. This style denotes the second level of hierarchy in the application, in doing so it is use for subtitles so the user can easily understand the sections of the application without much though. Some examples of the use of this font can be found on the main page to divide the section of pets and active events, on the screen of health record to delimiter the current section and filter and on the user profile to organize the different functions related to the account in logical modules. On the following image are shown examples of this style surrounded by orange boxes. 
+
+![roboto semibold](https://github.com/user-attachments/assets/9b108eca-57d3-4842-920b-69e117d79aff)
+ 
+
+
+
 ## Icons
 
 ## Images and Illustrations
