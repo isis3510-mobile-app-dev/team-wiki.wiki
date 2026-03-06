@@ -37,6 +37,11 @@ The specific styles that are used change depending the intentionality of the tex
 Moving along, the subtitles use Roboto Semibold in sizes ranging from 12-16px. This style denotes the second level of hierarchy in the application, in doing so it is use for subtitles so the user can easily understand the sections of the application without much though. Some examples of the use of this font can be found on the main page to divide the section of pets and active events, on the screen of health record to delimiter the current section and filter and on the user profile to organize the different functions related to the account in logical modules. On the following image are shown examples of this style surrounded by orange boxes. 
 
 ![roboto semibold](https://github.com/user-attachments/assets/9b108eca-57d3-4842-920b-69e117d79aff)
+
+The button labels are next on the style definition. To gather the user attention and make them easily readable without feeling overbearing the main buttons use Roboto Medium in sizes 14-16px. Some of the screens in which this style can be found include the sing in and sign up screen, in which the buttons of Sign In and Create Account use this font. Other examples include the screens of pet, vaccines and event creation in which the buttons that are used to move between step use this font, and finally, this font is used on the buttons for filtering include in the health records screen. The use of a distintive font for certain important buttons is considered important as it gives relevance to them, makes them more visually pleasing and helps the user understand the distribution of each screen. The next figure presents examples of this font inside the app. 
+
+![roboto medium](https://github.com/user-attachments/assets/cfcb54c8-0414-45a5-be5c-1ed52e592a4e)
+
  
 The final level of hierarchy is for the regular text which uses Roboto Regular with sizes ranging from 12 to 15 px. This font is used for text that doesn't require boldness, includes longer information or requires a smaller size. It can be seen on the information of the multiple pet cards, the label inside the buttons on the forms for adding vaccines, pets and events, and on description inside the profile view. The example of this hierarchy is shown on the following picture. 
 
