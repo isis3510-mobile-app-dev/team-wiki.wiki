@@ -17,3 +17,5 @@
 # Sprint 2
 
 * [MicroSprint 6](MS6)
+
+* [MicroSprint 7](MS7)
