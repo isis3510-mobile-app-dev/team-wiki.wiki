@@ -35,8 +35,6 @@ It is worth noting that additional colors appear throughout the interface for sp
 ## Navigational Patterns
 PetCare follows a modern, highly structured Android navigational framework. It prioritizes quick access to urgent health data while maintaining a flat hierarchy. Here are the primary navigational patterns our app has:
 
-<img width="442" height="66" alt="image" src="https://github.com/user-attachments/assets/37d30bf3-b3c4-4143-bd24-aec757d543d8" />
-
 **1. Primary Navigation: Bottom Navigation Bar**
 
 The app uses a persistent Bottom Navigation Bar as the top-level navigation strategy. This allows users to switch between the five core funtions of the app with a single tap:
@@ -51,7 +49,8 @@ The app uses a persistent Bottom Navigation Bar as the top-level navigation stra
 
 - Profile: Personal settings and account management.
 
-<img width="427" height="237" alt="image" src="https://github.com/user-attachments/assets/3ad0451d-a122-45a1-9821-a2231174e3d6" />
+<img width="442" height="66" alt="image" src="https://github.com/user-attachments/assets/37d30bf3-b3c4-4143-bd24-aec757d543d8" />
+
 
 **2. Hub-and-Spoke Pattern**
 
@@ -61,29 +60,30 @@ Overdue Alerts: Tapping the yellow "Overdue Vaccines" banner navigates the user 
 
 Active Events: Tapping a specific "Vet Check-up" card leads to the Calendar entry with the appointment info.
 
+<img width="427" height="237" alt="image" src="https://github.com/user-attachments/assets/3ad0451d-a122-45a1-9821-a2231174e3d6" />
+
 
 **3. Toggled Segmented Control (Top Tabs)**
 
 Within various screens, the app uses segmented tabs to filter content without changing the global context:
 
-<img width="427" height="136" alt="image" src="https://github.com/user-attachments/assets/f8f81ad1-4f58-4ccb-a057-04febcc8b913" />
-
 **NFC Screen:** Switches between "Read Tag" and "Write Tag."
-
-<img width="425" height="173" alt="image" src="https://github.com/user-attachments/assets/bd43c8e2-d728-47b8-bf4b-6936fc1ca749" />
 
 **Pets Screen:** Filters the list by "All Pets," "Healthy," "Vaccine Due," or "Lost."
 
-<img width="360" height="115" alt="image" src="https://github.com/user-attachments/assets/c6f952ff-c95d-4b79-b7ed-84b5098a3865" />
-
 **Records Screen:** Filters by "All," "Vaccines," or "Events."
 
-4. Nested/Hierarchical Drill-down
-The app uses standard List-to-Detail navigation:
+<img width="427" height="136" alt="image" src="https://github.com/user-attachments/assets/f8f81ad1-4f58-4ccb-a057-04febcc8b913" />
+<img width="390" height="136" alt="image" src="https://github.com/user-attachments/assets/bd43c8e2-d728-47b8-bf4b-6936fc1ca749" />
+<img width="370" height="136" alt="image" src="https://github.com/user-attachments/assets/c6f952ff-c95d-4b79-b7ed-84b5098a3865" />
 
+**4. Nested/Hierarchical Drill-down**
+
+The app uses standard List-to-Detail navigation:
 - On the Pets screen, each pet card has a chevron (>) indicating a drill-down into that specific pet's full profile.
 
-<img width="128" height="63" alt="image" src="https://github.com/user-attachments/assets/03f7e15e-d8e5-4585-8e5e-e24a0b58ad9f" />
+<img width="266" height="120" alt="image" src="https://github.com/user-attachments/assets/abf1916e-63cb-488c-bba8-b77daf87706b" />
+
 
 **5. Global Shortcuts (Utility Navigation)**
 At the top right of the Home screen, two specific icons provide "Fast-Track" navigation:
@@ -91,3 +91,5 @@ At the top right of the Home screen, two specific icons provide "Fast-Track" nav
 - NFC Icon: Instant access to the scanner (crucial for emergency context).
 
 - In app Notification Bell: Centralized access to all system and health alerts.
+
+<img width="128" height="63" alt="image" src="https://github.com/user-attachments/assets/03f7e15e-d8e5-4585-8e5e-e24a0b58ad9f" />
