@@ -97,8 +97,22 @@ The settings section includes icons that represent different configuration optio
 
 <img width="740" height="204" alt="Features and Tabs" src="https://github.com/user-attachments/assets/f9cbb29f-6951-4693-9560-93a39770d3b1" />
 
+Finally, navigation icons are used for the main sections of the application. These icons appear in the bottom navigation bar and represent the core functionalities of the app, including Home, Pets, Records, Calendar, Profile, NFC scanning, Lost mode, and Vaccine registry. Using recognizable icons for navigation allows users to move through the application efficiently and understand the purpose of each section at a glance.
 
 
+## Images and Illustrations
+
+<img width=1200 alt="illustrations" src="https://github.com/user-attachments/assets/0582a91c-cf65-4ebc-9526-8872501d49d8"/>
+
+The application uses a small set of illustrations in the welcome (onboarding) screens to visually introduce the main features of the app. These illustrations help users quickly understand the purpose of the application before they start using it.
+
+1. The first illustration represents the pet registration feature. It shows a friendly pet icon with a plus symbol, indicating that users can easily add and manage their pets within the app.
+
+2. The second illustration represents the vaccination tracking system. It visually shows a timeline with different vaccine statuses, helping users understand that the app allows them to monitor upcoming, completed, or overdue vaccinations.
+
+3. The third illustration represents the NFC tag feature. This illustration introduces the idea that pets can be identified using NFC technology, allowing other people to scan the tag and access important contact or medical information if the pet gets lost.
+
+These illustrations make the onboarding experience more visual and help communicate the core features of the application in a simple and intuitive way.
 
 ## UI Prototype
 
