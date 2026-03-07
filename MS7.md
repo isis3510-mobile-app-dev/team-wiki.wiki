@@ -135,6 +135,12 @@ These illustrations make the onboarding experience more visual and help communic
 
 ## UI Prototype
 
+In this section the links for the UI prototype and full mockup are presented. 
+
+[UI Prototype](https://www.figma.com/proto/EyJVA7mb1xJ7VLZHI3Nfx0/New-Mockup?node-id=1-2&p=f&t=rZr6nsRXutYnwH1k-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=238%3A1550&show-proto-sidebar=1)
+
+[Figma Design](https://www.figma.com/design/EyJVA7mb1xJ7VLZHI3Nfx0/New-Mockup?node-id=0-1&t=RiV6KbyN1BaVyULK-1)
+
 ## Navigational Patterns
 PetCare follows a modern, highly structured Android navigational framework. It prioritizes quick access to urgent health data while maintaining a flat hierarchy. Here are the primary navigational patterns our app has:
 
