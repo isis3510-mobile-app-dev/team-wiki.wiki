@@ -10,7 +10,7 @@
 
 ## Smart features and CAS value proposition
 
-*Note*: Not all the features are included in the current UI Mockup, as not all of them will be included in the MVP for presented for Sprint 2.
+*Note*: Not all the features are included in the current UI Mockup, as not all of them will be included in the MVP views presented for Sprint 2.
 
 ### Smart Features
 
