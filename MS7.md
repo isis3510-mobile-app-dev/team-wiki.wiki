@@ -98,31 +98,7 @@ The settings section includes icons that represent different configuration optio
 <img width="740" height="204" alt="Features and Tabs" src="https://github.com/user-attachments/assets/f9cbb29f-6951-4693-9560-93a39770d3b1" />
 
 
-Finally, navigation icons are used for the main sections of the application. These icons appear in the bottom navigation bar and represent the core functionalities of the app, including Home, Pets, Records, Calendar, Profile, NFC scanning, Lost mode, and Vaccine registry. Using recognizable icons for navigation allows users to move through the application efficiently and understand the purpose of each section at a glance.
 
-## Images and Illustrations
-
-Images and illustrations are used in the application to support visual communication and make the interface more engaging for the user. While icons are mainly used to represent actions or categories, illustrations help explain concepts, introduce features, and create a more friendly experience for pet owners interacting with the app.
-
-The illustrations follow a simple and clean visual style that matches the overall color palette of the application. Rounded shapes, soft gradients, and pet-related visuals reinforce the idea of care, safety, and wellbeing, which are core values of the application.
-
-Illustrations are mainly used in three contexts within the interface.
-
-<img width="1200" alt="illustrations" src="https://github.com/user-attachments/assets/9c02a873-55d4-4105-ae7c-9cc4e4502fa1" />
-
-**Onboarding and Welcome Screens**
-
-Illustrations appear in the first screens that users see when opening the application. These visuals help introduce the purpose of the app in a more approachable way. For example, pet illustrations are used to represent the process of registering a pet or managing its medical information. This helps create an emotional connection with the user and makes the onboarding process feel more friendly and intuitive.
-
-**Feature Explanation**
-
-Some illustrations are used to visually explain specific features of the application. For example, the NFC illustration helps users understand how the NFC tag system works and how it can be used to identify a lost pet or access important information quickly. Instead of relying only on text, the illustration communicates the idea in a more immediate and understandable way.
-
-**Health and Event Visualization**
-
-Illustrations are also used to represent health-related information, such as vaccination timelines or event status indicators. These visuals allow users to quickly understand the state of a vaccine or medical event (completed, pending, or overdue) without needing to read detailed descriptions.
-
-Overall, the use of illustrations helps make the application feel more approachable and easier to understand. By combining functional icons with supportive illustrations, the interface becomes clearer, more visually appealing, and better suited for everyday use by pet owners.
 
 ## UI Prototype
 
