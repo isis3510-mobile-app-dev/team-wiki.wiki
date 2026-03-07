@@ -50,7 +50,79 @@ The final level of hierarchy is for the regular text which uses Roboto Regular w
 
 ## Icons
 
+Icons are an essential part of the user interface because they allow users to quickly understand actions, categories, and system states without needing to read long text descriptions. In our application, icons help simplify navigation and make the interface more intuitive, especially when users need to access information quickly.
+
+The icon system follows a minimal and consistent visual style inspired by Material Design guidelines. All icons share similar characteristics such as rounded shapes, consistent stroke thickness, and a simple outline style. Maintaining this visual consistency helps users recognize patterns across the application and improves the overall usability of the interface. To keep the interface organized and easy to understand, the icons used in the application were grouped into different functional categories according to their purpose.
+
+**Brand Icons**
+
+<img width="226" height="113" alt="Logos" src="https://github.com/user-attachments/assets/91173e2c-e3f7-41a4-ae8a-bf5253842d69" />
+
+These icons represent the identity of the application. The primary logo appears in the onboarding and authentication screens, while a secondary version of the logo is used in contexts where a lighter visual element is more appropriate.
+
+**Communication Icons**
+
+<img width="284" height="90" alt="SocialMedia" src="https://github.com/user-attachments/assets/1bdf8ab6-dc49-4df9-b1e3-a4171225ff1e" />
+
+Some icons represent communication channels that allow users to interact with external services or contact pet owners. These include icons for Google authentication, SMS, phone calls, and sharing information. They are mainly used in situations where a lost pet needs to be reported or when contact information must be shared quickly.
+
+**Pet Information Icons**
+
+<img width="407" height="94" alt="PetRelated" src="https://github.com/user-attachments/assets/d22152c6-1411-4d5a-859e-0f5839da58fc" />
+
+This group of icons represents attributes related to pets, such as species (dog or cat), age, weight, and gender. These icons appear in the pet registration forms and pet profiles to visually support the information entered by the user and make it easier to identify different characteristics of each pet.
+
+**Status Icons**
+
+<img width="367" height="185" alt="Status" src="https://github.com/user-attachments/assets/17cef014-f761-4dda-bb17-f40c2844fbb6" />
+
+
+Status icons communicate the current state of different actions or health-related events. For example, green icons represent successful actions or completed tasks, yellow icons indicate warnings or pending actions, and blue icons represent scheduled events. Notification icons are also used to alert users about reminders or important updates related to their pets.
+
+**Event Type Icons**
+
+<img width="299" height="101" alt="EventType" src="https://github.com/user-attachments/assets/22081143-9488-4b3b-896f-8f981f0cdca4" />
+
+
+These icons represent different types of veterinary events within the application, such as vet check-ups, emergencies, or dental visits. They are mainly used in the calendar and event sections, helping users quickly recognize the type of appointment associated with each event.
+
+**Settings Icons**
+
+<img width="551" height="139" alt="Settings" src="https://github.com/user-attachments/assets/cf6ce36c-0b0b-44d5-9fc9-0d2ee8c58aaf" />
+
+
+The settings section includes icons that represent different configuration options, such as profile settings, email, phone, notifications, dark mode, offline mode, and sign out. These icons help organize the settings menu and allow users to quickly find the option they need.
+
+**Navigation Icons**
+
+<img width="740" height="204" alt="Features and Tabs" src="https://github.com/user-attachments/assets/f9cbb29f-6951-4693-9560-93a39770d3b1" />
+
+
+Finally, navigation icons are used for the main sections of the application. These icons appear in the bottom navigation bar and represent the core functionalities of the app, including Home, Pets, Records, Calendar, Profile, NFC scanning, Lost mode, and Vaccine registry. Using recognizable icons for navigation allows users to move through the application efficiently and understand the purpose of each section at a glance.
+
 ## Images and Illustrations
+
+Images and illustrations are used in the application to support visual communication and make the interface more engaging for the user. While icons are mainly used to represent actions or categories, illustrations help explain concepts, introduce features, and create a more friendly experience for pet owners interacting with the app.
+
+The illustrations follow a simple and clean visual style that matches the overall color palette of the application. Rounded shapes, soft gradients, and pet-related visuals reinforce the idea of care, safety, and wellbeing, which are core values of the application.
+
+Illustrations are mainly used in three contexts within the interface.
+
+<img width="1200" alt="illustrations" src="https://github.com/user-attachments/assets/9c02a873-55d4-4105-ae7c-9cc4e4502fa1" />
+
+**Onboarding and Welcome Screens**
+
+Illustrations appear in the first screens that users see when opening the application. These visuals help introduce the purpose of the app in a more approachable way. For example, pet illustrations are used to represent the process of registering a pet or managing its medical information. This helps create an emotional connection with the user and makes the onboarding process feel more friendly and intuitive.
+
+**Feature Explanation**
+
+Some illustrations are used to visually explain specific features of the application. For example, the NFC illustration helps users understand how the NFC tag system works and how it can be used to identify a lost pet or access important information quickly. Instead of relying only on text, the illustration communicates the idea in a more immediate and understandable way.
+
+**Health and Event Visualization**
+
+Illustrations are also used to represent health-related information, such as vaccination timelines or event status indicators. These visuals allow users to quickly understand the state of a vaccine or medical event (completed, pending, or overdue) without needing to read detailed descriptions.
+
+Overall, the use of illustrations helps make the application feel more approachable and easier to understand. By combining functional icons with supportive illustrations, the interface becomes clearer, more visually appealing, and better suited for everyday use by pet owners.
 
 ## UI Prototype
 
