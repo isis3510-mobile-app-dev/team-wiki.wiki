@@ -141,6 +141,8 @@ In this section the links for the UI prototype and full mockup are presented.
 
 [Figma Design](https://www.figma.com/design/EyJVA7mb1xJ7VLZHI3Nfx0/New-Mockup?node-id=0-1&t=RiV6KbyN1BaVyULK-1)
 
+The application includes 28 screens in which the core functionalities of the application are presented. Some of the features are yet to be developed as this mockup is meant to show all the views that will be implemented for Sprint 2. Some of the features that are included in this mockup are: sign in and sign up, add a pet, add vaccines, add events, scan and write NFC tags. These functionalities allow the application to be complete and functional to meet the main requirements and achieve a MVP. 
+
 ## Navigational Patterns
 PetCare follows a modern, highly structured Android navigational framework. It prioritizes quick access to urgent health data while maintaining a flat hierarchy. Here are the primary navigational patterns our app has:
 
