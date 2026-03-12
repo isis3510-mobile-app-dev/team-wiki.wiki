@@ -22,10 +22,9 @@ In case the time is greater than 2 months, there is a need to create systems (su
 If the answer is no, send a notification to remember to take the pet to your vet for a checkup and to get their vaccine booster.
 
 ### Type 3
-**1. What is the most used feature for saving a pet’s information?**
+**1. How many clicks does it take the user to register a new data entry in the medical registry?**
 
-This question tries to find out if the user tends to save their pet’s information more by typing it or by uploading documents.
-With this, the developers can make decisions about which option to prioritize. If the answer is typing information, complementary functions like voice dictation or improved forms can be added. Otherwise, image-to-text recognition or a similar function can be added.
+This question allows us to know how friendly the feature is, and if it's taking more than 4 clicks, we should evaluate the flow of the feature.
 
 
 ### Type 5
