@@ -17,12 +17,12 @@ If it is, the data payload must be compressed or the sync logic changed to an in
 It allows us to know if the app is being used regularly, and helps us profile the user and how often they use the app.
 In case the time is greater than 2 months, there is a need to create systems (such as a notification system) to encourage the user to use the app.
 
-**2. Is the current status of essential vaccinations based on the pet's age and species up to date?**
+**4. Is the current status of essential vaccinations based on the pet's age and species up to date?**
 
 If the answer is no, send a notification to remember to take the pet to your vet for a checkup and to get their vaccine booster.
 
 ### Type 3
-**1. How many clicks does it take the user to register a new data entry in the medical registry?**
+**2. How many clicks does it take the user to register a new data entry in the medical registry?**
 
 This question allows us to know how friendly the feature is, and if it's taking more than 4 clicks, we should evaluate the flow of the feature.
 
