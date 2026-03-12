@@ -14,7 +14,7 @@
 
 * [MicroSprint 4](MS4)
 
-# Sprint 2
+# [Sprint 2](Sprint2)
 
 * [MicroSprint 6](MS6)
 
