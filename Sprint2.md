@@ -40,7 +40,13 @@ This question allows us to know how friendly the feature is, and if it's taking 
 The ad zones located in those screens can have a higher fee for advertisers, so our revenue increases, and we can show personalized ads to each user depending on the screens they spend the most time on. We improve our revenue and user experience, this makes this question a Type 2 and Type 4 question.
 
 ## Analytics Pipeline
+<img width="2816" height="1536" alt="pipeline diagram" src="https://github.com/user-attachments/assets/3afd72d1-41a0-4903-9cc3-0ec8b6919659" />
 
+This data analytics pipeline utilizes a classic ETL (Extract, Transform, Load) approach to process raw data from your MongoDB database into actionable insights within Power BI. To ensure optimal application performance and prevent lag for end-users, the connection is established via a MongoDB ODBC driver pointing specifically to a read-only secondary node replica set. This foundational step seamlessly moves critical Logs/Performance, UserInteractions, and SessionData JSON documents from the operational database to the staging area without disrupting the primary application services.
+
+Once the data is ingested, Power BI's Power Query engine performs transformations to specifically address the business questions. Performance metrics are calculated by averaging timestamps to monitor the crucial 10ms NFC response goal and the 1.5s cloud synchronization limit (Type 1). Simultaneously, usability is assessed by counting user interaction events within medical registry sessions to verify if users complete the flow within the targeted four clicks (Type 3). Finally, screen time and monetization potential (Type 5) are determined by aggregating session durations per screen.
+
+The pipeline culminates in an interactive Power BI dashboard designed to provide immediate visual feedback for efficient decision-making. Gauges and line charts monitor system performance thresholds, providing alerts if the 10ms NFC goal is missed, while histograms track the complexity of user registration flows to ensure a friendly experience. Furthermore, prioritized bar charts highlight top screens by user engagement, directly guiding ad pricing strategies. This comprehensive analytics stack effectively transforms fragmented operational data into key performance indicators, supporting your goal of centralizing pet health information into a highly efficient, user-centric digital ecosystem.
 
 
 ## Architectural Design
