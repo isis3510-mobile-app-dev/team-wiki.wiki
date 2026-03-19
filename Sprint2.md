@@ -1,5 +1,11 @@
 # Sprint 2
 
+## Index
+- [Business Questions](#business-questions)
+- [Analytics Pipeline](#analytics-pipeline)
+- [Architectural Design](#architectural-design)
+- [Implemented Features](#implemented-features)
+
 ## Business Questions
 ### Type 1
 **1. Is the average time of retrieving the pet’s information via the NFC functionality greater than the goal of 10ms?**
@@ -38,3 +44,5 @@ The ad zones located in those screens can have a higher fee for advertisers, so 
 
 
 ## Architectural Design
+
+## Implemented Features
