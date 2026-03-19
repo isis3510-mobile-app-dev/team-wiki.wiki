@@ -40,7 +40,7 @@ This question allows us to know how friendly the feature is, and if it's taking 
 The ad zones located in those screens can have a higher fee for advertisers, so our revenue increases, and we can show personalized ads to each user depending on the screens they spend the most time on. We improve our revenue and user experience, this makes this question a Type 2 and Type 4 question.
 
 ## Analytics Pipeline
-<img width="2816" height="1536" alt="pipeline diagram" src="https://github.com/user-attachments/assets/3afd72d1-41a0-4903-9cc3-0ec8b6919659" />
+![](https://github.com/user-attachments/assets/3afd72d1-41a0-4903-9cc3-0ec8b6919659)
 
 This data analytics pipeline utilizes a classic ETL (Extract, Transform, Load) approach to process raw data from your MongoDB database into actionable insights within Power BI. To ensure optimal application performance and prevent lag for end-users, the connection is established via a MongoDB ODBC driver pointing specifically to a read-only secondary node replica set. This foundational step seamlessly moves critical Logs/Performance, UserInteractions, and SessionData JSON documents from the operational database to the staging area without disrupting the primary application services.
 
