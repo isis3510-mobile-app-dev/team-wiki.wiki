@@ -34,11 +34,11 @@ If the answer is no, send a notification to remember to take the pet to your vet
 This question allows us to know how friendly the feature is, and if it's taking more than 4 clicks, we should evaluate the flow of the feature.
 
 
-### Type 5
+### Type 4
 
 **1. What are the screens on which our users spend the most time?**
 
-The ad zones located in those screens can have a higher fee for advertisers, so our revenue increases, and we can show personalized ads to each user depending on the screens they spend the most time on. We improve our revenue and user experience, this makes this question a Type 2 and Type 4 question.
+Knowing in what screens our users spend the most time on, can be use to later on sell the space to advertisers at a higher fee. We can show personalized ads to each user depending on the screens they spend the most time on. As it is how do we benefit from data, this is a type 4 question. 
 
 ## Analytics Pipeline
 ![](https://github.com/user-attachments/assets/3afd72d1-41a0-4903-9cc3-0ec8b6919659)
@@ -54,7 +54,47 @@ The pipeline culminates in an interactive Power BI dashboard designed to provide
 
 ![Architecture](https://github.com/user-attachments/assets/430dcc0a-4954-4408-8477-2fd3a39a675f)
 
-The Architecture for this application
+The system is build across two main platforms, an Android client written in Kotlin/Dart and a Django backend served over REST, connected through Firebase for authentication and file storage. 
+
+**Architectural Style - Client–Server**
+
+The system is divided into two independent sides connected through a REST API. The Android client handles everything the user sees and touches. The Django server handles data storage, business rules, and security. Neither side needs to know how the other works internally, they only agree on the shape of the HTTP requests and JSON responses exchanged between them.
+
+This separation was chosen for two reasons. First, it keeps responsibilities clean: the client is responsible for user experience and the server is responsible for data integrity. Second, it makes the system easier to extend, a web client or a third mobile app could be added later by consuming the same API without changing a single line of backend code.
+
+**Design Patterns**
+
+_**MVVM**_
+
+The client follows the Model–View–ViewModel pattern throughout. Screens written in Jetpack Compose subscribe to a StateFlow exposed by a ViewModel. When the user performs an action, the screen sends an event down to the ViewModel, which updates its internal state. The new state flows back up and the screen re-renders automatically.
+This pattern was chosen because Jetpack Compose is a reactive framework, it is designed to redraw the UI in response to state changes, not to method calls. MVVM matches that model exactly. A secondary benefit is testability: ViewModels can be tested by asserting on their state without running a UI or a real server.
+
+_**MVT**_
+
+Django organises the backend into three layers. Models define the data schema and handle database interaction through the ORM. Views receive HTTP requests, call into the service layer, and return JSON responses. Templates, in a standard Django project, generate HTML, but in this API-only project they are replaced by serializers that convert model instances to dictionaries.
+
+A fourth layer, Services, was added between Views and Models. Views parse the incoming JSON, call a service function, and return the result. All business logic lives in the service layer: ownership checks, date normalisation, the smart vaccination algorithm. This means business rules can be unit-tested by calling service functions directly, without any HTTP setup.
+
+
+_**Repository**_
+
+ViewModels do not call the network directly. Instead, they call a Repository, which is an abstraction over the data source. Each Repository implements an interface (for example, INfcRepository), so the ViewModel only depends on the interface, not on the concrete Retrofit implementation.
+
+_**Singleton**_
+
+All repositories are created once and stored in RepositoryProvider, an object. Because objects are initialized exactly once per process, every ViewModel in the application shares the same repository instances and the same configured HTTP client.
+The alternative, creating a new repository every time a ViewModel needs one, would be wasteful because each repository carries a Retrofit client, an OkHttp connection pool, and an auth interceptor. Sharing one set of these across the app is both more efficient and ensures consistent behaviour.
+
+_**Observer**_
+
+Screen time is tracked by attaching a single listener to the NavController at login. The ScreenTimeTracker is notified automatically every time the user navigates to a new screen. It records when the user arrived, computes how long they stayed when they leave, and posts the result to the backend in a background coroutine.
+The Observer pattern was chosen here because the alternative, having each screen manually report itself, would scatter telemetry logic across dozens of Composables and make it easy to miss a screen or introduce inconsistencies. With one observer attached to navigation, no screen needs to know that it is being measured.
+
+_**Decorator**_
+
+Django view functions are wrapped with Python decorators that enforce authentication and authorisation. @firebase_required verifies the Firebase JWT token on the incoming request and loads the corresponding user. @is_pet_owner checks that the loaded user actually owns the pet referenced in the URL. If either check fails, the decorator returns an error immediately and the view function never runs.
+Stacking decorators means concerns are separated cleanly. The view function contains only its core logic. Auth and ownership are applied as layers around it and can be added, removed, or reordered without touching the view.
+
 
 
 ## Implemented Features
