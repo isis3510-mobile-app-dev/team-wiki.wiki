@@ -35,7 +35,7 @@ This question allows us to know how friendly the feature is, and if it's taking 
 
 ### Type 5
 
-**1. What are the screens on which our users spend the most time and are exposed to ads the longest?**
+**1. What are the screens on which our users spend the most time?**
 
 The ad zones located in those screens can have a higher fee for advertisers, so our revenue increases, and we can show personalized ads to each user depending on the screens they spend the most time on. We improve our revenue and user experience, this makes this question a Type 2 and Type 4 question.
 
