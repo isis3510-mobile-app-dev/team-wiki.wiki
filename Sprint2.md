@@ -52,9 +52,9 @@ The pipeline culminates in an interactive Power BI dashboard designed to provide
 
 ## Architectural Design
 
-![](https://github.com/user-attachments/assets/d69af76e-75fd-4b67-ae8a-25f0ee4e65ee)
+![Architecture](https://github.com/user-attachments/assets/430dcc0a-4954-4408-8477-2fd3a39a675f)
 
-The Architectur
+The Architecture for this application
 
 
 ## Implemented Features
