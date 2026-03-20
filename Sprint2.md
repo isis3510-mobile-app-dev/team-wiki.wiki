@@ -51,6 +51,9 @@ The pipeline culminates in an interactive Power BI dashboard designed to provide
 
 ## Architectural Design
 
+<img width="4096" height="2219" alt="image" src="https://github.com/user-attachments/assets/d69af76e-75fd-4b67-ae8a-25f0ee4e65ee" />
+
+
 ## Implemented Features
 Here is the final list of features implemented in both platforms in this sprint, classified according to the requirements:
 
