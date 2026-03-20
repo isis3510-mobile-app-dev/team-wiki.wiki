@@ -4,6 +4,7 @@
 - [Business Questions](#business-questions)
 - [Analytics Pipeline](#analytics-pipeline)
 - [Architectural Design](#architectural-design)
+    - [Database Schemas](#database-schemas)
 - [Implemented Features](#implemented-features)
 - [Ethics Reflection Video](#ethics-reflection)
 
@@ -95,6 +96,18 @@ _**Decorator**_
 Django view functions are wrapped with Python decorators that enforce authentication and authorisation. @firebase_required verifies the Firebase JWT token on the incoming request and loads the corresponding user. @is_pet_owner checks that the loaded user actually owns the pet referenced in the URL. If either check fails, the decorator returns an error immediately and the view function never runs.
 Stacking decorators means concerns are separated cleanly. The view function contains only its core logic. Auth and ownership are applied as layers around it and can be added, removed, or reordered without touching the view.
 
+### Database Schemas
+
+The database is a NoSQL document database hosted on a MongoDB cluster. It is divided into two main sections: the business entities models and the app telemetry and analytics models.
+
+#### Business Entities Models
+
+<img width="835" height="705" alt="image" src="https://github.com/user-attachments/assets/f38b0b5b-1d32-482d-838a-33a8f5286a64" />
+
+
+#### App Telemetry Models
+
+<img width="956" height="511" alt="image" src="https://github.com/user-attachments/assets/93463114-34f2-423e-bfea-b3a78ad9ff78" />
 
 
 ## Implemented Features
