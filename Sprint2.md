@@ -52,6 +52,7 @@ The pipeline culminates in an interactive Power BI dashboard designed to provide
 ## Architectural Design
 
 ## Implemented Features
+Here is the final list of features implemented in both platforms in this sprint, classified according to the requirements:
 
 ### a. Sensor-Based Functionalities
 
