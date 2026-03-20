@@ -5,6 +5,7 @@
 - [Analytics Pipeline](#analytics-pipeline)
 - [Architectural Design](#architectural-design)
 - [Implemented Features](#implemented-features)
+- [Ethics Reflection Video](#ethics-reflection)
 
 ## Business Questions
 ### Type 1
@@ -88,3 +89,7 @@ Here is the final list of features implemented in both platforms in this sprint,
 - Vaccination Record (CRUD): Full management of the vaccines. Users can add new vaccines, view the history, update batch numbers or dates, and delete erroneous entries.
 
 - Medical & Health Events (CRUD): A dedicated module to manage pet Events (such as surgeries, allergies, or specific symptoms). By allowing users to Create, Read, Update, and Delete these events, the app centralizes fragmented health information into a chronological timeline stored in MongoDB.
+
+## Ethics Reflection
+
+- [Video](https://youtu.be/39553P16rvY)
