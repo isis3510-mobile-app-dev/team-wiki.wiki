@@ -41,6 +41,7 @@ This question allows us to know how friendly the feature is, and if it's taking 
 
 Knowing in what screens our users spend the most time on, can be use to later on sell the space to advertisers at a higher fee. We can show personalized ads to each user depending on the screens they spend the most time on. As it is how do we benefit from data, this is a type 4 question. 
 
+
 ## Analytics Pipeline
 ![](https://github.com/user-attachments/assets/3afd72d1-41a0-4903-9cc3-0ec8b6919659)
 
@@ -50,7 +51,7 @@ Once the data is ingested, Power BI's Power Query engine performs transformation
 
 The pipeline culminates in an interactive Power BI dashboard designed to provide immediate visual feedback for efficient decision-making. Gauges and line charts monitor system performance thresholds, providing alerts if the 10ms NFC goal is missed, while histograms track the complexity of user registration flows to ensure a friendly experience. Furthermore, prioritized bar charts highlight top screens by user engagement, directly guiding ad pricing strategies. This comprehensive analytics stack effectively transforms fragmented operational data into key performance indicators, supporting your goal of centralizing pet health information into a highly efficient, user-centric digital ecosystem.
 
-
+[Kotlin Analytics Dashboard](https://uniandes-my.sharepoint.com/:u:/g/personal/l_murciac_uniandes_edu_co/IQBAk9_Q2v56Q4Anls2BddTcAa4xtiyv_bSd07_-9zWQnOk?e=dMGAmH)
 ## Architectural Design
 
 ![Architecture](https://github.com/user-attachments/assets/430dcc0a-4954-4408-8477-2fd3a39a675f)
