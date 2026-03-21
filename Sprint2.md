@@ -144,7 +144,7 @@ Here is the final list of features implemented in both platforms in this sprint,
 
 - [Video](https://youtu.be/39553P16rvY)
 
-## Kotlin and Flutter app realease 
+## Kotlin and Flutter App Release 
 
 - **Kotlin**:  https://github.com/isis3510-mobile-app-dev/KotlinApp/releases/tag/v1.0
 - **Flutter**: https://github.com/isis3510-mobile-app-dev/flutter_frontend/releases/tag/V1.0
