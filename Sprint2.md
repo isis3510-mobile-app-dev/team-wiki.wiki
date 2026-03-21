@@ -50,6 +50,7 @@ Once the data is ingested, Power BI's Power Query engine performs transformation
 
 The pipeline culminates in an interactive Power BI dashboard designed to provide immediate visual feedback for efficient decision-making. Gauges and line charts monitor system performance thresholds, providing alerts if the 10ms NFC goal is missed, while histograms track the complexity of user registration flows to ensure a friendly experience. Furthermore, prioritized bar charts highlight top screens by user engagement, directly guiding ad pricing strategies. This comprehensive analytics stack effectively transforms fragmented operational data into key performance indicators, supporting your goal of centralizing pet health information into a highly efficient, user-centric digital ecosystem.
 
+## Architectural Design
 ![Architecture](https://github.com/user-attachments/assets/430dcc0a-4954-4408-8477-2fd3a39a675f)
 
 The system is build across two main platforms, an Android client written in Kotlin/Dart and a Django backend served over REST, connected through Firebase for authentication and file storage. 
