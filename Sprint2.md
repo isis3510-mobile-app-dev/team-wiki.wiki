@@ -1,4 +1,3 @@
-# Sprint 2
 
 ## Index
 - [Business Questions](#business-questions)
@@ -50,9 +49,6 @@ This data analytics pipeline utilizes a classic ETL (Extract, Transform, Load) a
 Once the data is ingested, Power BI's Power Query engine performs transformations to specifically address the business questions. Performance metrics are calculated by averaging timestamps to monitor the crucial 10ms NFC response goal and the 1.5s cloud synchronization limit (Type 1). Simultaneously, usability is assessed by counting user interaction events within medical registry sessions to verify if users complete the flow within the targeted four clicks (Type 3). Finally, screen time and monetization potential (Type 5) are determined by aggregating session durations per screen.
 
 The pipeline culminates in an interactive Power BI dashboard designed to provide immediate visual feedback for efficient decision-making. Gauges and line charts monitor system performance thresholds, providing alerts if the 10ms NFC goal is missed, while histograms track the complexity of user registration flows to ensure a friendly experience. Furthermore, prioritized bar charts highlight top screens by user engagement, directly guiding ad pricing strategies. This comprehensive analytics stack effectively transforms fragmented operational data into key performance indicators, supporting your goal of centralizing pet health information into a highly efficient, user-centric digital ecosystem.
-
-[Kotlin Analytics Dashboard](https://uniandes-my.sharepoint.com/:u:/g/personal/l_murciac_uniandes_edu_co/IQBAk9_Q2v56Q4Anls2BddTcAa4xtiyv_bSd07_-9zWQnOk?e=dMGAmH)
-## Architectural Design
 
 ![Architecture](https://github.com/user-attachments/assets/430dcc0a-4954-4408-8477-2fd3a39a675f)
 
@@ -147,3 +143,12 @@ Here is the final list of features implemented in both platforms in this sprint,
 ## Ethics Reflection
 
 - [Video](https://youtu.be/39553P16rvY)
+
+## Kotlin and Flutter app realease 
+
+- **Kotlin**:  https://github.com/isis3510-mobile-app-dev/KotlinApp/releases/tag/v1.0
+- **Flutter**: https://github.com/isis3510-mobile-app-dev/flutter_frontend/releases/tag/V1.0
+
+## Analytics Dashboard
+- **Kotlin**: [Kotlin Analytics Dashboard](https://uniandes-my.sharepoint.com/:u:/g/personal/l_murciac_uniandes_edu_co/IQBAk9_Q2v56Q4Anls2BddTcAa4xtiyv_bSd07_-9zWQnOk?e=dMGAmH)
+- **Flutter**:
