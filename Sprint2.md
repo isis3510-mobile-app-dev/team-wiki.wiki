@@ -152,3 +152,7 @@ Here is the final list of features implemented in both platforms in this sprint,
 ## Analytics Dashboard
 - **Kotlin**: [Kotlin Analytics Dashboard](https://uniandes-my.sharepoint.com/:u:/g/personal/l_murciac_uniandes_edu_co/IQBAk9_Q2v56Q4Anls2BddTcAa4xtiyv_bSd07_-9zWQnOk?e=dMGAmH)
 - **Flutter**: [Flutter Analytics Dashboard](https://uniandes-my.sharepoint.com/:u:/g/personal/lm_munoz23_uniandes_edu_co/IQB0gBsrOPPURrzpzIPZfW0FAf5UKylc-Gwzup5yyxIdkzY?e=X4USrJ)
+
+## Backend 
+
+- **Backend**: https://github.com/isis3510-mobile-app-dev/backend
