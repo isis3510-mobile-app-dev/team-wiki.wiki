@@ -61,12 +61,13 @@ The system is divided into two independent sides connected through a REST API. T
 
 This separation was chosen for two reasons. First, it keeps responsibilities clean: the client is responsible for user experience and the server is responsible for data integrity. Second, it makes the system easier to extend, a web client or a third mobile app could be added later by consuming the same API without changing a single line of backend code.
 
-**Design Patterns**
 
-_**MVVM**_
+**Architectural Pattern - MVVM**
 
 The client follows the Model–View–ViewModel pattern throughout. Screens written in Jetpack Compose subscribe to a StateFlow exposed by a ViewModel. When the user performs an action, the screen sends an event down to the ViewModel, which updates its internal state. The new state flows back up and the screen re-renders automatically.
 This pattern was chosen because Jetpack Compose is a reactive framework, it is designed to redraw the UI in response to state changes, not to method calls. MVVM matches that model exactly. A secondary benefit is testability: ViewModels can be tested by asserting on their state without running a UI or a real server.
+
+**Design Patterns**
 
 _**MVT**_
 
