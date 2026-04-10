@@ -67,6 +67,10 @@ This separation was chosen for two reasons. First, it keeps responsibilities cle
 The client follows the Model–View–ViewModel pattern throughout. Screens written in Jetpack Compose subscribe to a StateFlow exposed by a ViewModel. When the user performs an action, the screen sends an event down to the ViewModel, which updates its internal state. The new state flows back up and the screen re-renders automatically.
 This pattern was chosen because Jetpack Compose is a reactive framework, it is designed to redraw the UI in response to state changes, not to method calls. MVVM matches that model exactly. A secondary benefit is testability: ViewModels can be tested by asserting on their state without running a UI or a real server.
 
+**Architectural Pattern - N-Tier**
+
+The flutter client also follows an N-Tier pattern itself, as it divides the application's functionality into different abstraction layers that are responsible of different tasks. When the client uses some feature it involves several layers that work together. The presentation layer handles the user interface and user interactions, while a separate core layer manages data models, business logic, and network communication. An additional application layer coordinates configuration and navigation across the app. This separation ensures that each layer operates independently, improving maintainability, scalability, and allowing changes in one layer (such as the UI) without significantly affecting others.
+
 **Design Patterns**
 
 _**MVT**_
