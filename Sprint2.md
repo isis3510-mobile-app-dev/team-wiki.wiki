@@ -71,6 +71,10 @@ This pattern was chosen because Jetpack Compose is a reactive framework, it is d
 
 The flutter client also follows an N-Tier pattern itself, as it divides the application's functionality into different abstraction layers that are responsible of different tasks. When the client uses some feature it involves several layers that work together. The presentation layer handles the user interface and user interactions, while a separate core layer manages data models, business logic, and network communication. An additional application layer coordinates configuration and navigation across the app. This separation ensures that each layer operates independently, improving maintainability, scalability, and allowing changes in one layer (such as the UI) without significantly affecting others.
 
+**Architectural Pattern - Service Layer**
+
+The Django backend extends the standard MVT structure with an explicit Service layer inserted between Views and Models. Views are responsible only for parsing the incoming request and returning a JSON response, while all business logic, like including ownership validation, date normalisation, and the smart vaccination algorithm, lives exclusively in functions under api/services/. This separation was chosen because it keeps HTTP concerns entirely decoupled from business rules, and because service functions such as analyze_pet_vaccines can be called directly in unit tests without spinning up a server or constructing a request object, keeping the test suite fast and focused.
+
 **Design Patterns**
 
 _**MVT**_
@@ -98,6 +102,10 @@ _**Decorator**_
 
 Django view functions are wrapped with Python decorators that enforce authentication and authorisation. @firebase_required verifies the Firebase JWT token on the incoming request and loads the corresponding user. @is_pet_owner checks that the loaded user actually owns the pet referenced in the URL. If either check fails, the decorator returns an error immediately and the view function never runs.
 Stacking decorators means concerns are separated cleanly. The view function contains only its core logic. Auth and ownership are applied as layers around it and can be added, removed, or reordered without touching the view.
+
+_**Factory Method**_
+
+The Flutter client centralises all page construction in a single factory method, Routes.onGenerateRoute in lib/app/routes.dart, which receives a RouteSettings object containing the target route name and arguments and returns the appropriate concrete Route, handling argument validation, type checking, and fallback logic internally through specialised private builders such as buildPetDetailRoute and buildAddPetRoute. The caller, MaterialApp, only knows it will receive a Route but it has no knowledge of which page is constructed or how its arguments are interpreted. This pattern was chosen because the alternative, constructing MaterialPageRoute instances inline at every call site, would scatter argument-parsing logic across the entire codebase and make it difficult to apply consistent transitions or change a page's construction rules without touching every screen that navigates to it.
 
 ### Database Schemas
 
