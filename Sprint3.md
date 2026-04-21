@@ -9,6 +9,7 @@
 
 ### Type 3
 - What percentage of created vaccines include all optional fields? 
+
 This question allows us to identify what fields are the most important for the user when creating a vaccine. If a lot of the optional fields are unused they may be unecessary and the vaccine creation process can be simplified, which can improve the functionality and lead to a better user experience. 
 
 ### Type 4
