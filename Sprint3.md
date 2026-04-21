@@ -1,5 +1,12 @@
 # Sprint 3
 
+## Eventual Connectivity
+
 ## Business Questions 
 
-## Eventual Connectivity
+## Multi-threading/ Concurrency
+
+## Local Storage
+
+## Functionalities 
+
