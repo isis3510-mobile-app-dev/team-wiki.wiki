@@ -1,5 +1,7 @@
 # Sprint 3
 
+* [Eventual Connectivity](#eventual-connectivity)
+
 ## Eventual Connectivity
 
 ## Business Questions 
