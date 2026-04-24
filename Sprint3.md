@@ -1,6 +1,15 @@
 # Sprint 3
 
 * [Eventual Connectivity](#eventual-connectivity)
+* [Business Questions](#business-questions)
+* [Functionalities and Design Details](#functionalities-and-design-details)
+    * [Functionalities](#functionalities)
+    * [Business Questions](#business-questions-implemented-for-sprint-3)
+    * [Multi-threading/ Concurrency](#multi-threading-concurrency)
+    * [Local Storage](#local-storage)
+    * [Eventual Connectivity](#eventual-connectivity)
+    * [Caching](#caching)
+
 
 ## Eventual Connectivity
 
@@ -44,29 +53,29 @@ It gives helpful information for targeting consumers for ads or services that ar
 
 Here is the final list of features implemented in both platforms in this sprint, classified according to the requirements:
 
-### a. Sensor-Based Functionalities
+#### a. Sensor-Based Functionalities
 
 - NFC Identity Management: Implementation of NFC Tag Anchoring and Reading. This uses the phone's Near Field Communication sensor to link a physical tag to a digital profile or instantly retrieve pet data from it.
 
 - Document Digitalization: Integration of the Camera/Storage sensors for the Document Upload feature. This allows users to scan or upload physical vaccination cards and medical certificates directly to the cloud.
 
-### b. Type 2 Question (Business/Behavioral)
+#### b. Type 2 Question (Business/Behavioral)
 
 - Veterinary Engagement Tracker: A proactive In-App Notification that answers the question: “How much time has passed since the last vet visit reported by the user?” This serves as a behavioral trigger to encourage regular check-ups and medical consistency.
 
-### c. Context-Aware Functionalities (CAS)
+#### c. Context-Aware Functionalities (CAS)
 
 - Visual Environment Adaptation (Dark Mode): The application monitors the system's UI context or ambient light levels to automatically toggle Dark Mode. This ensures the app is accessible and comfortable to use during night-time emergencies or in low-light environments.
 
-### d. Smart Features
+#### d. Smart Features
 
 - Vaccination Schedule Analyzer: A logic layer that analyzes medical history and care patterns. It automatically cross-references the pet's age and past records to identify overdue or missing vaccines, providing the user with a prioritized list of health allerts.
 
-### e. User Authentication
+#### e. User Authentication
 
 - Secure Access Control: Implementation of the complete Log-in and Sign-up (Account Creation) flow. This ensures that sensitive medical records and pet data are securely tethered to a verified user identity, maintaining data privacy and ownership.
 
-### f. External Services & Backend Connectivity
+#### f. External Services & Backend Connectivity
 
 - Pet Management System (CRUD): A complete set of endpoints to Create, Read, Update, and Delete pet profiles. This allows users to register new pets, update their basic info (weight, age, breed), and remove profiles if necessary, ensuring the digital record is always current.
 
