@@ -107,6 +107,8 @@ To meet the technical requirements, we implemented multi-threading asynchronous 
 
 **Flutter**
 
+The local storage strategies used in the flutter app were:
+
 - Local DB: The app uses a local SQLite database through sqflite to persist structured offline data. This is where the app stores records that need to behave like real application data, such as users, pets, events, vaccines, vaccination relations, and the sync queue used to retry pending operations when the device comes back online. It also keeps app metadata there, which helps the app remember internal state across sessions.
 
 - Shared Preferences: The app uses SharedPreferences for small pieces of simple key-value data that do not need a full database. In this project, it is mainly used to save user preferences such as the selected theme and whether notifications are enabled. It is also used to cache file path references for locally stored assets, so the app can quickly recover them without downloading or recreating the files every time. This is a lightweight solution for settings and shortcuts, not for large or complex data.
@@ -127,9 +129,13 @@ The local storage strategies used were:
 
 **Flutter**
 
+The eventual connectivy strategies used where:
+
 - Data fetching strategy (Expiration policy): On the first request, it fetches data from the server and stores the response in memory cache. After that, it serves the cached data as long as the TTL for that feature has not expired. Once the TTL is over, the next request refreshes the data from the server and updates the cache. If the network request fails, the app falls back to the last valid cached response, so the user still sees data instead of an error whenever a usable cache exists.
 - Cache then network: The app first checks the in-memory cache and serves that data while it is still valid according to the TTL. When the cache expires, it refreshes the data from the network and updates the cache. If the network request fails, the app falls back to the generic offline strategy, which is the local database.
 - Offline option for features: After authentication (that requires internet), all features remain available offline, using local storage, cached responses, and queued sync operations.
+
+**Kotlin**
 
 The eventual connectivy strategies used where:
 
