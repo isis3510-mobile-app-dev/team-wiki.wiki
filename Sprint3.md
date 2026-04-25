@@ -51,7 +51,7 @@ This question helps us identify which file format requires optimization to ensur
 ### Type 4
 - Which pet is more commonly registered in the app between dogs and cats?
 
-It gives helpful information for targeting consumers for ads or services that are specialized  in an specific specie. 
+It gives helpful information for targeting consumers for ads or services that are specialized  in an specific specie. By profiling the users by the most common pet, then we can gain valuable insights for ads services which will be tailored. 
 
 ## Functionalities and Design Details
 
@@ -117,6 +117,12 @@ To meet the technical requirements, we implemented multi-threading asynchronous 
 - I/O Strategy Execution: Developed strategies  for handling NFC synchronization and Home View data loading through asynchronous threads to prevent UI blocking.
 
 - Background and Task Management: Implemented multi-threading  for managing image attachments and utilized Work Manager for scheduled reminders, ensuring efficient background execution and resource management
+
+The following functions are covered using concurrency: 
+
+- Sync pets created offline:
+
+- Sync
 
 ### Local Storage
 
