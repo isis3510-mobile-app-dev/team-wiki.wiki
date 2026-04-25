@@ -127,15 +127,12 @@ The following functions are covered using concurrency:
 
 - Sync pets, and vaccines CRUD operations made  offline: for this functionality we used nested coroutines in which there is a thread to synchronize the pets and vaccines information that was changed when the application was offline. This thread controls that the user doesn't notice the change, but ensures that the data is properly uploaded to the database. the nested coroutines are used to make the proccess faster as some of the update processes can be made at the same time so the syncing process is as fast as possible. 
 
-- Sync events CRUD operations made  offline:
 
 - Sync user CRUD operations made  offline:for this functionality a coroutine with IO dispatcher was created. This coroutine is in charge of checking if there are any pending changes for the user made while the application was offline. If there are changes then it uses the thread to upload the changes to the database. For the user it is only allowed to change the user name and phone, the email update is not available as it requires a Firebase connection.
 
-- Notifications: 
+- Notifications: The notifications function uses a worker which periodically checks if there are new events or alerts that the user should be aware of. To do this, it uses a coroutine with a Input/Ouput dispatcher configured to fecth the updates of new alerts or events. 
 
-- Save files: 
-
-- Image compression:  
+- Save files: This functionality uses a coroutine in which if the user is online, it creates a request on main thread to upload to firebase. If it is offline, it uses a coroutine to save the files on local storage and cache so they are uploaded when the connection is restored. 
 
 - Home page refresh: 
 
