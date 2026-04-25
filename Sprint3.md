@@ -51,7 +51,7 @@ This question helps us identify which file format requires optimization to ensur
 
 - Does the average weekly frequency of “Weight Log” entries justify developing a “Exercise Tracker”?
 
-This question evaluates whether user engagement with the “Weight Log” feature is frequent and consistent enough to indicate a broader interest in health tracking behaviors. A high average weekly logging frequency would suggest that users are actively monitoring their physical condition, which in turn supports the introduction of a complementary “Exercise Tracker” feature.
+This question evaluates whether user engagement with the “Weight Log” feature is frequent and consistent enough to indicate a broader interest in health tracking behaviors. A high average weekly logging frequency would suggest that users are actively monitoring their physical condition, which in turn supports the introduction of a complementary “Exercise Tracker” feature. This question evaluates the possibility of adding a new exercise tracker feature, with this, the question is of type 3.
 
 ### Type 4
 - Which pet is more commonly registered in the app between dogs and cats?
