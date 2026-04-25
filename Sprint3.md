@@ -50,6 +50,7 @@ This question helps us identify which file format requires optimization to ensur
 
 ### Type 4
 - Which pet is more commonly registered in the app between dogs and cats?
+
 It gives helpful information for targeting consumers for ads or services that are specialized  in an specific specie. 
 
 ## Functionalities and Design Details
