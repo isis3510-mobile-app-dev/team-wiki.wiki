@@ -134,7 +134,7 @@ The following functions are covered using concurrency:
 
 - Save files: This functionality uses a coroutine in which if the user is online, it creates a request on main thread to upload to firebase. If it is offline, it uses a coroutine to save the files on local storage and cache so they are uploaded when the connection is restored. 
 
-- Home page refresh: 
+- Home page refresh: previously the home page took a lot of time to load, to fix this we used a coroutine which is in charge of fetching the information for the home page. After this, the main thread uses this information to load the screen which results in a reduced time of execution and combines 2 threads. One thread with and input output dispatcher which fetches the information and the main thread which loads everything. 
 
 ### Local Storage
 
