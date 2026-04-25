@@ -13,17 +13,20 @@
 
 ## Eventual Connectivity
 
-The application follows an online-first architecture with integrated strategies for eventual connectivity to ensure a reliable user experience in unstable network environments
+The application follows a local-first architecture with deferred synchronization, ensuring a reliable user experience in both stable and unstable network environments.
 
-We opted for a Pull-on-Demand strategy combined with Protected Views across all core modules (Pets, Vaccines, Events, NFC, and Profiles). This approach ensures data integrity by preventing synchronization conflicts. By allowing updates only when the device is online, we eliminate the complexity of resolving local-to-cloud merge conflicts while still providing read-only access to critical information through local RoomDB.
+We implement a Pull-on-Demand strategy combined with a Pending Operations Queue across all core modules (Pets, Vaccines, Events, NFC, and User Profiles). This approach allows users to perform CRUD operations offline while guaranteeing eventual consistency with the backend. All changes are first persisted locally in RoomDB and later synchronized when connectivity is restored, preventing data loss and minimizing conflicts.
+
+Additionally, Protected Views are selectively applied only when necessary (e.g., sensitive operations like email updates), while most features remain fully functional offline.
 
 
-|Scenario | Application Behavior|
--- | --|
-Stable Online Connection | The app enables full functionality, allowing users to perform all the tasks without interferences.
-Complete Offline State | The app enters Protected View mode for Pets, Vaccines, Events, NFC, and Profiles, allowing users to view cached data while disabling update features to maintain data consistency.
-Intermittent Connectivity | The system restricts document modifications to online-only status, ensuring that synchronization only occurs when a reliable connection is detected to prevent data corruption.
-User-Initiated Refresh | Using a pull strategy, the app attempts to synchronize the latest data from the analytic pipeline only when the user explicitly requests any task while online.
+Scenario | Application Behavior
+-- | --
+Stable Online Connection | The app enables full functionality across all modules. Users can perform CRUD operations on Pets, Vaccines, and Events; interact with NFC features; and read/update user data. All actions are immediately synchronized with the backend.
+Complete Offline State | The app operates in local-first mode. Users can perform CRUD operations on Pets, Vaccines, and Events, interact with NFC, and read/update user information (except email changes). All actions are stored locally and added to a pending operations queue for later synchronization.
+Intermittent Connectivity | The app dynamically switches between online and offline modes. Operations performed offline are queued, and once a stable connection is detected, the system automatically retries synchronization. Conflict risk is minimized through operation ordering and server reconciliation.
+User-Initiated Refresh | When the user triggers a refresh while online, the app performs a pull synchronization, fetching the latest backend data and reconciling it with local changes. Pending operations are processed before updating local state to ensure consistency.
+Sensitive Operation (Email Update) | Email changes require a strict online state. If offline, the feature is disabled or deferred, ensuring data integrity and proper backend validation.
 
 
 ## Business Questions 
@@ -47,6 +50,8 @@ This question allows us to identify what fields are the most important for the u
 This question helps us identify which file format requires optimization to ensure the long-term scalability of this feature.
 
 - Does the average weekly frequency of “Weight Log” entries justify developing a “Exercise Tracker”?
+
+This question evaluates whether user engagement with the “Weight Log” feature is frequent and consistent enough to indicate a broader interest in health tracking behaviors. A high average weekly logging frequency would suggest that users are actively monitoring their physical condition, which in turn supports the introduction of a complementary “Exercise Tracker” feature.
 
 ### Type 4
 - Which pet is more commonly registered in the app between dogs and cats?
@@ -210,3 +215,6 @@ The LRU Cache is used on:
 * Events cache:
 
 Picasso and Coil are used for:
+
+## Ethics Video
+[Ethics Video](https://uniandes-my.sharepoint.com/:v:/g/personal/ma_angulom1_uniandes_edu_co/IQAhLFCCJQNES4gStn4GeaX7ARTwK7UsrSGPFRPvEIwTJ-Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=PvAcxi)
