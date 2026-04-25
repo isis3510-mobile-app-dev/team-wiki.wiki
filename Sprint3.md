@@ -124,7 +124,15 @@ The following functions are covered using concurrency:
 
 - Sync events CRUD operations made  offline:
 
-- Sync user CRUD operations made  offline:for this functionality a coroutine with IO dispatcher was created. This coroutine is in charge of checking if there are any pending changes for the user made while the application was offline. If there are changes then it uses the thread to upload the changes to the database. For the user it is only allowed to change the user name and phone, the email update is not available as it requires a Firebase connection. 
+- Sync user CRUD operations made  offline:for this functionality a coroutine with IO dispatcher was created. This coroutine is in charge of checking if there are any pending changes for the user made while the application was offline. If there are changes then it uses the thread to upload the changes to the database. For the user it is only allowed to change the user name and phone, the email update is not available as it requires a Firebase connection.
+
+- Notifications: 
+
+- Save files: 
+
+- Image compression:  
+
+- Home page refresh: 
 
 ### Local Storage
 
@@ -147,6 +155,14 @@ The local storage strategies used were:
 - Persistent Reminders and State: Applied strategies for managing local storage  through RoomDB for tracking events and reminders, alongside DataStore and SharedPreferences to manage app-wide configurations and persistent states.
 
 - File Handling and Cached Insights: Fulfilled the requirement to implement strategies for managing local storage  by storing event and vaccine attachments as local files, leveraging Hive or Redis for efficient data access, and caching smart recommendations locally for immediate user feedback.
+
+More precisely these are the strategies used for local storage:
+
+- Relational database: used for pets, vaccines, users and events. This included the creation of entities, DAOs, a mapper to unifiy the data for the database, and use in the repositories to keep the data updated. 
+
+- Files: used for storing the photos created on offline mode. 
+
+- Shared preferences and DataStore: 
 
 
 ### Eventual Connectivity
