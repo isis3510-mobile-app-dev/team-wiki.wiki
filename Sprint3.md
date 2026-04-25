@@ -199,6 +199,9 @@ The caching strategies used were:
 
 - LRU Cache: We implemented an LRU Cache to manage application state and entity information. This strategy ensures that the most relevant data remains in memory while automatically evicting the least accessed items when reaching defined memory thresholds.
 
+
+- By integrating Picasso and Coil, we implemented automated strategies for image caching. These tools were configured to handle background image compression and dual-layer caching (disk and memory), significantly reducing data consumption and improving the visual loading speed of pet profiles and event attachments. 
+
 The LRU Cache is used on:
 * User cache: to allow for a faster retrieval of data the user main data including name, email and phone is stored on a LRU structure configured with timeout to avoid blocking other operations. When getUser() is called, the cache is checked first. If the user exists there, it’s returned immediately. If not, the app falls back to the database or API, then stores the result in the LRU cache for future access.
 
@@ -206,4 +209,4 @@ The LRU Cache is used on:
 
 * Events cache:
 
-- By integrating Picasso and Coil, we implemented automated strategies for image caching. These tools were configured to handle background image compression and dual-layer caching (disk and memory), significantly reducing data consumption and improving the visual loading speed of pet profiles and event attachments. 
+Picasso and Coil are used for:
