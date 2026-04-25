@@ -212,9 +212,9 @@ The LRU Cache is used on:
 
 * Vaccine catalog cache: this allows to retrieve the vaccine catalog quickly. As this information is crucial to add vaccines and doesn't change constantly it is a good strategy to have this information in cache as it is called everytime a vaccine is created. 
 
-* Events cache:
+* Events cache: this allows to retrieve the event quickly, to reduce latency in the connection. This allows for a better user experience as it decreases waiting times to read the event of a pet.
 
-Picasso and Coil are used for:
+Picasso and Coil are used for efficient image loading and caching within the application. Both libraries handle image downloading, memory and disk caching, and automatic image transformations such as resizing and compression. 
 
 ## Ethics Video
 [Ethics Video](https://uniandes-my.sharepoint.com/:v:/g/personal/ma_angulom1_uniandes_edu_co/IQAhLFCCJQNES4gStn4GeaX7ARTwK7UsrSGPFRPvEIwTJ-Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=PvAcxi)
