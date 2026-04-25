@@ -162,7 +162,7 @@ More precisely these are the strategies used for local storage:
 
 - Files: used for storing the photos created on offline mode. 
 
-- Shared preferences and DataStore: 
+- Shared preferences and DataStore: the preferences of the user regarding notifications and theme configuration are stored on shared preferences. This allows the application to keep this data on a key value format which makes it easier to access and use. 
 
 
 ### Eventual Connectivity
@@ -183,6 +183,7 @@ The eventual connectivy strategies used where:
 
 - On-Demand Fetching (Pull Strategy): To optimize data usage and ensure the user has control over synchronization, we utilized pull-based fetching strategies, where data is retrieved or refreshed upon explicit user demand.
 
+
 ### Caching
 
 **Flutter**
@@ -197,5 +198,12 @@ The caching strategies used were:
 The caching strategies used were:
 
 - LRU Cache: We implemented an LRU Cache to manage application state and entity information. This strategy ensures that the most relevant data remains in memory while automatically evicting the least accessed items when reaching defined memory thresholds.
+
+The LRU Cache is used on:
+* User cache: to allow for a faster retrieval of data the user main data including name, email and phone is stored on a LRU structure configured with timeout to avoid blocking other operations. When getUser() is called, the cache is checked first. If the user exists there, it’s returned immediately. If not, the app falls back to the database or API, then stores the result in the LRU cache for future access.
+
+* Vaccine catalog cache: this allows to retrieve the vaccine catalog quickly. As this information is crucial to add vaccines and doesn't change constantly it is a good strategy to have this information in cache as it is called everytime a vaccine is created. 
+
+* Events cache:
 
 - By integrating Picasso and Coil, we implemented automated strategies for image caching. These tools were configured to handle background image compression and dual-layer caching (disk and memory), significantly reducing data consumption and improving the visual loading speed of pet profiles and event attachments. 
