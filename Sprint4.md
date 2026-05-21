@@ -1,7 +1,7 @@
 # Sprint 4
 
 * [Value proposition](#Value-proposition)
-* [Micro-optimizations analysis](#business-questions)
+* [Micro-optimization analysis](#business-questions)
 * [Functionalities and Design Details](#functionalities-and-design-details)
     * [Functionalities](#functionalities)
     * [Business Questions](#business-questions-implemented-for-sprint-4)
