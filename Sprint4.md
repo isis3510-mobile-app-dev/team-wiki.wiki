@@ -20,10 +20,26 @@
 
 #### Scenario: Create Pet
 
+##### Before Micro-optimization
+
+- GPU Rendering Analysis:
+
+![](https://github.com/user-attachments/assets/1cddabb9-2378-4a69-9353-9e16fcb1d426)
+
 - Overdraw:
-![](https://github.com/user-attachments/assets/ba9d8780-1502-4aa5-8dfc-6a1288a48dce)
+
+![](https://github.com/user-attachments/assets/d31db52c-2163-4f04-9cc7-4604db34c417)
+
+- Memory Management
+
+_Heap Dump _
+
+![](https://github.com/user-attachments/assets/bff93965-ffc4-43d8-b7d0-7aedfb96beac)
 
 
+
+
+- Threading 
 
 
 ## Business Questions
