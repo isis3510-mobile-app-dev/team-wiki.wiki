@@ -1,7 +1,7 @@
 # Sprint 4
 
 * [Value proposition](#Value-proposition)
-* [Micro-optimization analysis](#business-questions)
+* [Micro-optimization analysis](#Micro-optimization)
 * [Functionalities and Design Details](#functionalities-and-design-details)
     * [Functionalities](#functionalities)
     * [Business Questions](#business-questions-implemented-for-sprint-4)
@@ -49,7 +49,7 @@ Garbage Collector
 ##### After Micro-optimization
 
 
-## Business Questions
+## Business Questions implemented for Sprint 4
 
 1. **Type 3:** What is the ratio of exercises recorded live against the exercises logged manually. If the ratio is too low, it means most users are logging exercises manually, and that could indicate the the live recording does not provide a good user experience. Thus, live recording must be improved so users use the feature during their pet's exercise.
 5. **Type 5:** What are the most frequently registered types of medications and administration routes on the app?
