@@ -16,6 +16,177 @@
 
 ### Flutter
 
+#### Scenario: Home and Pets Image Rendering
+
+For Flutter, we optimized the pet thumbnails shown in the Home and Pets screens. These images are visually small, but before the change they could still be decoded and cached as much larger images. That created unnecessary raster work when the user opened Home, moved to Pets, and scrolled the pet list.
+
+##### Flow Tested
+
+| Home | Pets |
+|---|---|
+| <img width="260" alt="01_before_emulator_home" src="https://github.com/user-attachments/assets/f66752a3-e923-44ed-9cec-771d2667acf8" /> | <img width="260" alt="02_before_emulator_pets" src="https://github.com/user-attachments/assets/cdf9176c-a13f-4e8d-9f88-a4744c04d11e" /> |
+
+The profiling issue appeared while rendering and scrolling these repeated pet cards. DevTools showed janky frames, high raster time, and repeated `Canvas.saveLayer()` calls.
+
+##### Before Micro-optimization
+
+The main problem was visible in Flutter DevTools Performance. The selected frame went over the 16 ms budget by a lot, especially in the raster phase.
+
+Performance timeline:
+
+<img width="900" alt="03_before_devtools_performance_timeline" src="https://github.com/user-attachments/assets/a74fe75e-3103-4ae3-9d9a-1791566e1604" />
+
+Frame analysis:
+
+<img width="900" alt="04_before_devtools_frame_analysis" src="https://github.com/user-attachments/assets/9348b68c-bc66-43d0-9769-e0f1944c6e7c" />
+
+| Metric | Before |
+|---|---:|
+| Selected Flutter frame | 1700 |
+| UI time | 23.7 ms |
+| Raster time | 65.8 ms |
+| Build phase | 17.4 ms |
+| Layout phase | 4.6 ms |
+| `Canvas.saveLayer()` calls | 27 |
+| DevTools warning | `Raster Jank Detected` |
+
+The memory view also showed avoidable pressure during the same scenario.
+
+| Metric | Before |
+|---|---:|
+| Dart heap | 21.1 MB |
+| `RenderPictureVectorGraphic` instances | 94 |
+| `VectorGraphic` instances | 85 |
+| `SvgPicture` instances | 89 |
+
+<details>
+<summary>Additional before evidence: Memory, GC, and CPU</summary>
+
+<br>
+
+Memory:
+
+<img width="900" alt="05_before_devtools_memory_live" src="https://github.com/user-attachments/assets/74ef99f0-c98b-4f1e-8ef7-93d80a3a81af" />
+
+Garbage collector:
+
+<img width="900" alt="06_before_devtools_memory_after_gc_heap" src="https://github.com/user-attachments/assets/ae079a75-b550-49d3-ad81-824b6dc7f854" />
+
+CPU profiler:
+
+<img width="900" alt="07_before_devtools_cpu_profiler_bottom_up" src="https://github.com/user-attachments/assets/115d2cd2-250b-4eef-a711-2aa279519bb5" />
+
+</details>
+
+##### Micro-optimization Implementation
+
+We implemented two small changes. The UI stayed the same; only the image rendering path changed.
+
+| Micro-optimization | File | What changed |
+|---|---|---|
+| Limit Home thumbnail decode/cache size | `lib/presentation/pages/home/widgets/pet_card.dart` | Added `_thumbnailCacheSize = 128`, used `maxWidth`, `maxHeight`, and `ResizeImage` |
+| Limit Pets thumbnail size and reduce compositing | `lib/presentation/pages/pets/widgets/pet_card.dart` | Added `_thumbnailCacheSize = 192`, used memory/disk cache limits, changed `Clip.antiAlias` to `Clip.hardEdge`, and disabled thumbnail fades |
+
+This matters because the Home thumbnail is only `65x65`, and the Pets thumbnail is only `96x96`. Decoding much larger images for those slots wastes memory and increases raster cost.
+
+<details>
+<summary>Code evidence</summary>
+
+<br>
+
+Home thumbnail change:
+
+<img width="900" alt="19_code_diff_home_pet_card" src="https://github.com/user-attachments/assets/4a6dd0d5-abef-49f7-af96-5d2fc7139086" />
+
+Pets thumbnail change:
+
+<img width="900" alt="20_code_diff_pets_pet_card" src="https://github.com/user-attachments/assets/d0eeac56-dc59-4f02-97b0-6ed14da8e325" />
+
+Lines to show in code screenshots:
+
+| File | Lines |
+|---|---|
+| `lib/presentation/pages/home/widgets/pet_card.dart` | `15`, `46-57` |
+| `lib/presentation/pages/pets/widgets/pet_card.dart` | `183`, `200`, `212-232` |
+
+</details>
+
+##### After Micro-optimization
+
+After the change, the visual flow stayed the same.
+
+| Home | Pets |
+|---|---|
+| <img width="260" alt="11_after_emulator_home" src="https://github.com/user-attachments/assets/28510ec8-bd4a-4979-a468-1aa9b15f61c4" /> | <img width="260" alt="12_after_emulator_pets" src="https://github.com/user-attachments/assets/dd25827e-73c1-44f5-9c1d-81815be7e3c6" /> |
+
+The important part is that the selected frame moved under the 16 ms frame budget on the warm interaction pass.
+
+Performance timeline:
+
+<img width="900" alt="14_after_devtools_performance_timeline" src="https://github.com/user-attachments/assets/063d3a8e-3dd5-40ad-91ff-a8055f24705b" />
+
+Frame analysis:
+
+<img width="900" alt="15_after_devtools_frame_analysis" src="https://github.com/user-attachments/assets/7cd6a8ff-532a-4138-b498-4a61c74b3674" />
+
+| Metric | After |
+|---|---:|
+| Selected Flutter frame | 704 |
+| UI time | 1.2 ms |
+| Raster time | 10.5 ms |
+| Build phase | 0.8 ms |
+| DevTools result | `No suggestions for this frame - no jank detected` |
+
+The first pass after resizing still had some work to do, but the `Canvas.saveLayer()` warning was reduced from `27` calls to `5`. On the warm pass, the selected frame had no jank warning.
+
+Memory also improved:
+
+| Metric | After |
+|---|---:|
+| Dart heap | 17.8 MB |
+| `RenderPictureVectorGraphic` instances | 43 |
+| `VectorGraphic` instances | 43 |
+| `SvgPicture` instances | 43 |
+
+<details>
+<summary>Additional after evidence: Memory, GC, and CPU</summary>
+
+<br>
+
+Memory:
+
+<img width="900" alt="16_after_devtools_memory_live" src="https://github.com/user-attachments/assets/3d1ca61f-a77c-45dc-a978-96a44cf4c546" />
+
+Garbage collector:
+
+<img width="900" alt="17_after_devtools_memory_after_gc_heap" src="https://github.com/user-attachments/assets/503baaab-6ce9-46ed-bd04-24af3d9a1310" />
+
+CPU profiler:
+
+<img width="900" alt="18_after_devtools_cpu_profiler_bottom_up" src="https://github.com/user-attachments/assets/4eda0c0f-c899-498c-9d5d-40fe445abaaa" />
+
+</details>
+
+##### Results Summary
+
+| Metric | Before | After |
+|---|---:|---:|
+| Selected frame UI time | 23.7 ms | 1.2 ms |
+| Selected frame raster time | 65.8 ms | 10.5 ms |
+| `Canvas.saveLayer()` warning | 27 calls | 5 calls on first pass / no jank on warm pass |
+| Dart heap | 21.1 MB | 17.8 MB |
+| `RenderPictureVectorGraphic` instances | 94 | 43 |
+| `VectorGraphic` instances | 85 | 43 |
+| `SvgPicture` instances | 89 | 43 |
+
+##### Justification
+
+This optimization is valid because the pet images are rendered as fixed-size thumbnails. Giving Flutter explicit thumbnail cache sizes avoids decoding images at a larger size than the UI needs.
+
+The change also reduces compositing work by using `Clip.hardEdge` for the thumbnail container and removing fade animations that are unnecessary for these small repeated images.
+
+Overall, the app renders the same UI with less raster work and lower memory pressure.
+
 ### Kotlin
 
 #### Scenario: Create Pet
