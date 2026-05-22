@@ -86,7 +86,7 @@ Here is the final list of features implemented in both platforms in this sprint,
 
 - **S4** Medication Management (CRUD): A dedicated module to manage pet medications and treatments. By allowing users to Create, Read, Update, and Delete medication records — including dosage, administration route and treatment duration, the app centralizes medication information and ensures that treatments are accurately tracked and easily accessible through a structured timeline stored in MongoDB.
 
-#### e. Other
+#### g. Other
 - **S4** Daily Medication Tracker: A daily monitoring feature that allows caregivers to track whether medications were administered on time. Users can log administrations through a simple daily interface. The tracker stores information locally for offline access and synchronizes automatically with the backend, helping maintain treatment consistency and improving adherence to prescribed medication schedules.
 
 ### Business Questions implemented for Sprint 4
