@@ -36,10 +36,17 @@ _Heap Dump _
 
 ![](https://github.com/user-attachments/assets/bff93965-ffc4-43d8-b7d0-7aedfb96beac)
 
+_Live Telemetry_
 
+![](https://github.com/user-attachments/assets/0a1b7a5b-7c79-4608-8d90-34373be41e72)
 
+Garbage Collector
+
+![](https://github.com/user-attachments/assets/c5fb7cd1-7658-4210-adcf-7588b9388400)
 
 - Threading 
+
+##### After Micro-optimization
 
 
 ## Business Questions
