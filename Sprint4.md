@@ -100,9 +100,9 @@ Here is the final list of features implemented in both platforms in this sprint,
 The Flutter team implemented concurrency mainly through asynchronous tasks, real-time listeners, and background processing when needed:
 
 - Future: Used to run tasks without blocking the app, such as loading data from the API, reading local storage, handling files, uploading attachments, using cache, and retrying pending sync operations.
-  - Used with async/await to keep the app responsive while loading pets, vaccines, events, profiles, and attachments.
+  - Used with async/await to keep the app responsive while loading pets, vaccines, events, medicines, profiles, and attachments.
   - Used with handlers to update the upload status when an attachment succeeds or fails.
-  - Used with Future.wait to load several pieces of information at the same time, especially in Home, Records, Calendar, Pets, Vaccines, Events, and Smart Alerts.
+  - Used with Future.wait to load several pieces of information at the same time, especially in Home, Records, Calendar, Pets, Vaccines, Events, Medicines, and Smart Alerts.
 
 - Stream: Used for real-time updates such as authentication status, ambient light changes, and connectivity changes.
 
@@ -137,7 +137,7 @@ The following functions are covered using concurrency:
 
 The local storage strategies used in the flutter app were:
 
-- Local DB: The app uses a local SQLite database through sqflite to persist structured offline data. This is where the app stores records that need to behave like real application data, such as users, pets, events, vaccines, vaccination relations, and the sync queue used to retry pending operations when the device comes back online. It also keeps app metadata there, which helps the app remember internal state across sessions.
+- Local DB: The app uses a local SQLite database through sqflite to persist structured offline data. This is where the app stores records that need to behave like real application data, such as users, pets, events, vaccines, vaccination relations, medicines, and the sync queue used to retry pending operations when the device comes back online. It also keeps app metadata there, which helps the app remember internal state across sessions.
 
 - Shared Preferences: The app uses SharedPreferences for small pieces of simple key-value data that do not need a full database. In this project, it is mainly used to save user preferences such as the selected theme and whether notifications are enabled. It is also used to cache file path references for locally stored assets, so the app can quickly recover them without downloading or recreating the files every time. This is a lightweight solution for settings and shortcuts, not for large or complex data.
 
