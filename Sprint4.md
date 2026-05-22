@@ -21,7 +21,7 @@
 #### Scenario: Create Pet
 
 - Overdraw:
-<img width="664" height="289" alt="image" src="https://github.com/user-attachments/assets/ba9d8780-1502-4aa5-8dfc-6a1288a48dce" />
+![](https://github.com/user-attachments/assets/ba9d8780-1502-4aa5-8dfc-6a1288a48dce)
 
 
 
