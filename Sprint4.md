@@ -451,7 +451,6 @@ The micro-optimization successfully reduced memory pressure by cutting down the 
 
 
 
-
 ## Functionalities and Design Details
 
 ### Functionalities 
