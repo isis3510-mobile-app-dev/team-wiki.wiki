@@ -449,7 +449,76 @@ Applying this chances generates the following effects in Memory Allocation.
 
 The micro-optimization successfully reduced memory pressure by cutting down the continuous creation of short-lived objects during rendering. By caching graphic primitives and precomputing labels, Paint allocations dropped from 433 to 299, Path allocations fell from 118 to 74, and redundant String allocations decreased from 23,456 to 21,499 (with StringBuilder instances dropping from 6,837 to 5,072). Crucially, while the first capture showed zero memory cleanup, the optimized app now actively recycles resources—registering 8,680 String deallocations and 1,344 StringBuilder deallocations. By significantly lowering the number of active allocations and allowing the system to clean up memory efficiently, we reduced CPU overhead and eliminated garbage collection spikes, ensuring a smooth, stutter-free frame rate during chart interactions.
 
+### Simpler Calendar Markers Micro-Optimization
 
+The user scenario is: "As a user I want to check the vaccines and events I have scheduled for a whole month". The user goes to the calendar view, then they filter dates for the whole month, and filter specifically by vaccine and event entities. You can see the example [here](https://uniandes-my.sharepoint.com/:v:/g/personal/d_tobonm2_uniandes_edu_co/IQBsgLqGZoyIS6Azm77LeRh0AeYmF9Cn4VgtmBrXQNd4sAE?e=ORTsiy).
+
+In ```CalendarScreen.kt``` we optimize one Compose expression so the merged calendar marker set is not recreated on every recomposition. This means that when I filter dates on the calendar view, memory allocations are reduced by saving marked dates on a rememberable object.
+
+Current code recomputes this on every Calendar recomposition, creating a new combined collection even when the event/vaccine/medicine dates did not change. Selecting dates, changing months, or switching filters recomposes the screen, and all date markers are recomputed:
+
+```
+kotlin
+
+markedDates = uiState.allEventDates + uiState.allVaccineDates + uiState.allMedicineDates,
+
+```
+
+Profiling with the option "Track Memory Consumption" these are the results BEFORE the micro-optimization:
+
+<details>
+<summary><b>Profiler Graphs</b></summary>
+
+<img width="1280" height="130" alt="image" src="https://github.com/user-attachments/assets/5b21754f-1101-4e9a-9f14-d069e35cb1cc" />
+
+<img width="1280" height="190" alt="image" src="https://github.com/user-attachments/assets/3e756839-8625-48d9-b15a-7e0d927b97cf" />
+
+<img width="1280" height="57" alt="image" src="https://github.com/user-attachments/assets/879d95af-ee9b-4cf8-ab38-c9670f9728fa" />
+
+<img width="1636" height="81" alt="image" src="https://github.com/user-attachments/assets/e6a9dcf6-ab0b-45d2-82b6-496816b3ed70" />
+
+</details>
+
+The code optimization:
+
+In ```app/src/main/java/com/example/petcare/ui/screens/calendar/CalendarScreen.kt```, after the existing ```medicinesForRange`` block around lines 81-88, the following lines were added:
+```
+kotlin
+
+val markedDates = remember(
+    uiState.allEventDates,
+    uiState.allVaccineDates,
+    uiState.allMedicineDates
+) {
+    uiState.allEventDates + uiState.allVaccineDates + uiState.allMedicineDates
+}
+
+```
+
+And the line:
+
+```
+kotlin
+
+markedDates = uiState.allEventDates + uiState.allVaccineDates + uiState.allMedicineDates,
+```
+was changed for:
+
+```
+kotlin
+markedDates     = markedDates,
+```
+
+After the change, allocations from the marker-set merge should drop during date taps, filter changes, and month changes because ```markedDates``` is only rebuilt when the underlying event/vaccine/medicine date sets change.
+
+Profiling with the option "Track Memory Consumption" these are the results BEFORE the micro-optimization:
+
+<details>
+<summary><b>Profiler Graphs</b></summary>
+
+lol
+
+</details>
 
 ## Functionalities and Design Details
 
