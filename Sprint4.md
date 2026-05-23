@@ -248,6 +248,8 @@ Here is the final list of features implemented in both platforms in this sprint,
 
 - **S3** Document Digitalization: Integration of the Camera/Storage sensors for the Document Upload feature. This allows users to scan or upload physical vaccination cards and medical certificates directly to the cloud.
 
+- **S2/S4** NFC Identity Management and Lost Pet Recovery: Implementation of NFC Tag Anchoring and Reading. This uses the phone's Near Field Communication sensor to link a physical tag to a digital pet profile or instantly retrieve pet data from it. In Sprint 4, this was extended to support lost pet recovery: when someone scans the NFC tag of a pet marked as lost, the app can update the pet’s latest known location and notify the owner.
+
 #### b. Type 2 Question (Business/Behavioral)
 
 - **S2** Veterinary Engagement Tracker: A proactive In-App Notification that answers the question: “How much time has passed since the last vet visit reported by the user?” This serves as a behavioral trigger to encourage regular check-ups and medical consistency.
@@ -276,8 +278,12 @@ Here is the final list of features implemented in both platforms in this sprint,
 
 - **S4** Medication Management (CRUD): A dedicated module to manage pet medications and treatments. By allowing users to Create, Read, Update, and Delete medication records — including dosage, administration route and treatment duration, the app centralizes medication information and ensures that treatments are accurately tracked and easily accessible through a structured timeline stored in MongoDB.
 
+- **S4** Lost Pet Reports and Public Recovery Endpoints: Backend connectivity was extended to support lost pet reports, public lost pet listings, lost pet details, owner-controlled status updates, and NFC-based sighting updates. This allows the app to keep the public recovery information synchronized with the pet profile while preserving owner control over marking pets as lost or found.
+
 #### g. Other
 - **S4** Daily Medication Tracker: A daily monitoring feature that allows caregivers to track whether medications were administered on time. Users can log administrations through a simple daily interface. The tracker stores information locally for offline access and synchronizes automatically with the backend, helping maintain treatment consistency and improving adherence to prescribed medication schedules.
+
+- **S4** Pet Recovery Network: A public lost pet registry for Bogotá that allows users to browse pets currently marked as lost and contact the owner through call or WhatsApp. The public list only shows non-sensitive information, such as pet name, species, breed, last seen area, and basic recovery details. Owners can mark their own pets as lost or found from their pet profile, add an optional recovery note, and include emergency contacts. When a lost pet’s NFC tag is scanned, the system can update the last known location and notify the owner, creating a safer and more reliable recovery flow.
 
 ### Business Questions implemented for Sprint 4
 **1. Type 2:** How much exercise time has my pet done in the last week and how does it compare to the weekly average?
@@ -309,6 +315,7 @@ The Flutter team implemented concurrency mainly through asynchronous tasks, real
   - Used with async/await to keep the app responsive while loading pets, vaccines, events, medicines, profiles, and attachments.
   - Used with handlers to update the upload status when an attachment succeeds or fails.
   - Used with Future.wait to load several pieces of information at the same time, especially in Home, Records, Calendar, Pets, Vaccines, Events, Medicines, and Smart Alerts.
+  - Pet Recovery Network: The lost pets list, lost pet detail, owner lost mode, and NFC scan recovery flow use asynchronous API calls with Future and async/await. This keeps the UI responsive while loading public lost pet data, updating owner-controlled lost/found status, sending NFC sighting updates, and refreshing the latest known location after backend confirmation.
 
 - Stream: Used for real-time updates such as authentication status, ambient light changes, and connectivity changes.
 
@@ -343,7 +350,7 @@ The following functions are covered using concurrency:
 
 The local storage strategies used in the flutter app were:
 
-- Local DB: The app uses a local SQLite database through sqflite to persist structured offline data. This is where the app stores records that need to behave like real application data, such as users, pets, events, vaccines, vaccination relations, medicines, exercise sessions and the sync queue used to retry pending operations when the device comes back online. It also keeps app metadata there, which helps the app remember internal state across sessions.
+- Local DB: The app uses a local SQLite database through sqflite to persist structured offline data. This is where the app stores records that need to behave like real application data, such as users, pets, events, vaccines, vaccination relations, medicines, exercise sessions, lost pets reports and the sync queue used to retry pending operations when the device comes back online. It also keeps app metadata there, which helps the app remember internal state across sessions.
 
 - Shared Preferences: The app uses SharedPreferences for small pieces of simple key-value data that do not need a full database. In this project, it is mainly used to save user preferences such as the selected theme and whether notifications are enabled. It is also used to cache file path references for locally stored assets, so the app can quickly recover them without downloading or recreating the files every time. This is a lightweight solution for settings and shortcuts, not for large or complex data.
 
