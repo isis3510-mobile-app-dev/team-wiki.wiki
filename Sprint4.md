@@ -540,7 +540,7 @@ The biggest improvement is on the allocations of the entries, as the marked date
 
 ####  Reducing Janky Frames and GPU Workload
 
-This microoptimization focuses on the rendering of the application when navigating the Lost Pets tab and the Lost Pet detail. This is the main focus as using the profiling tool for the system trace actions, we found out that there were some janky frames due to processes related to rendering problems. As can be seen on the following image, this process took too much time which led to missed deadlines for the frames and an increased CPU usage which peaked at 76%. 
+This micro-optimization focuses on the rendering of the application when navigating the Lost Pets tab and the Lost Pet detail. This is the main focus as using the profiling tool for the system trace actions, we found out that there were some janky frames due to processes related to rendering problems. As can be seen on the following image, this process took too much time which led to missed deadlines for the frames and an increased CPU usage which peaked at 76%. 
 
 
 ![](https://github.com/user-attachments/assets/a44f6ed5-e53e-4b68-8bec-3d89340f55ce)
@@ -737,7 +737,7 @@ Card(
 ```
 </details>
 
-Then to generate the optimization the code was rewritten as follows:
+The applied optimizations included replacing a card for a box with a shadow modifier, which is a low cost component, trying to flatten some of the layout by unnesting Boxes and columns which were not necessary, and removing duplicate background and clipping options. Then the code was rewritten as follows:
 
 <details>
 <summary><b>Optimized Source Code</b></summary>
@@ -925,13 +925,15 @@ kotlin
 ```
 </details>
 
-One of the most important changes was using a Box with Shadow elevation. When applying these changes, the following was the result of using the profiler once again:
+When applying these changes, the following was the result of using the profiler once again:
 
 ![](https://github.com/user-attachments/assets/65a3d4b8-28b9-4fed-acd1-93412fc9191f)
 
-It is worth noting that the janky frames are now gone for the same period of execution and the CPU usage was reduced by about 15%. When looking at the GPU rendering after applying these changes, we can observed that the rendering time also decreased reducing the amount of peaks that show and producing a behavior which almost always stays below the 16 ms threshold.
+It is worth noting that the janky frames are now gone for a similar period of execution, which is about 2 seconds longer. Additionally, the CPU usage was reduced by about 15% on the peak. When looking at the GPU rendering after applying these changes, we can observe that the rendering time also decreased reducing the amount of peaks that show and producing a behavior which almost always stays below the 16 ms threshold.
 
 ![](https://github.com/user-attachments/assets/68e63ffa-7667-4c43-84d0-9d9e3838f2fe)
+
+With these changes, the micro-optimization for rendering on the lost pets screen was completed successfully. 
 ## Functionalities and Design Details
 
 ### Functionalities 
