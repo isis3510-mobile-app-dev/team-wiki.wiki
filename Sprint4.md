@@ -422,4 +422,4 @@ The LRU Cache is used on:
 Picasso and Coil are used for efficient image loading and caching within the application. Both libraries handle image downloading, memory and disk caching, and automatic image transformations such as resizing and compression. 
 
 ## Ethics Video
-[Ethics Video]()
+[Ethics Video](https://uniandes-my.sharepoint.com/:v:/g/personal/ma_angulom1_uniandes_edu_co/IQDUH6VQXOtaSLfxkWpY7a1IAek-wg93oZ91QQgfLpTkyYQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=cKTlqY)
