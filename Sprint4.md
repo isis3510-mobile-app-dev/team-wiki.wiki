@@ -322,13 +322,14 @@ The following functions are covered using concurrency:
 
 - Home page refresh: previously the home page took a lot of time to load, to fix this we used a coroutine which is in charge of fetching the information for the home page. After this, the main thread uses this information to load the screen which results in a reduced time of execution and combines 2 threads. One thread with and input output dispatcher which fetches the information and the main thread which loads everything. 
 
-In addition to the multi-threading functionalities previously implemented on Sprint 3, for this Sprint we used them for:
-- Load documents as background tasks for medicine creation
-- Sync new medicines created
-- Use of a default dispatcher for calculating the distance that the user walked for the live logging on the exercise tracker and paint the trajectory on the map. 
-- Create a notification to time the exercise the user is doing. 
-- Sync pets that are reported as lost or found
-- Load the images of the lost pets using Async methods 
+In addition to the multi-threading functionalities implemented in Sprint 3, during this Sprint we expanded their use to support the following features:
+
+- Loading documents as background tasks for medicine creation
+- Synchronizing newly created medicines
+- Using a default dispatcher to calculate the distance walked by the user during live exercise tracking and to render the trajectory on the map
+- Creating notifications to track and time the user’s exercise sessions
+- Synchronizing pets reported as lost or found
+- Loading images of lost pets using asynchronous methods
 
 ### Local Storage
 
@@ -360,7 +361,7 @@ More precisely these are the strategies used for local storage:
 
 - Shared preferences and DataStore: the preferences of the user regarding notifications and theme configuration are stored on shared preferences. This allows the application to keep this data on a key value format which makes it easier to access and use. 
 
-In addition 
+Moreover, the new features implemented allowed us to use local storage strategies on this sprint for saving the information of Medications, Lost Pets and Exercise tracker functions on DB room. This allowed us to have a backup of information that is helpful for maintaining the functionalities of the app, even if it is offline. 
 
 ### Eventual Connectivity
 
@@ -380,6 +381,7 @@ The eventual connectivy strategies used where:
 
 - On-Demand Fetching (Pull Strategy): To optimize data usage and ensure the user has control over synchronization, we utilized pull-based fetching strategies, where data is retrieved or refreshed upon explicit user demand.
 
+The new views that are protected on this sprint include: medications, lost pets, report lost pet, exercise tracker. To ensure that the application is consistent, these features also use a on-demand fetching strategy. 
 
 ### Caching
 
@@ -407,6 +409,8 @@ The LRU Cache is used on:
 * Events cache: this allows to retrieve the event quickly, to reduce latency in the connection. This allows for a better user experience as it decreases waiting times to read the event of a pet.
 
 Picasso and Coil are used for efficient image loading and caching within the application. Both libraries handle image downloading, memory and disk caching, and automatic image transformations such as resizing and compression. 
+
+Additionally, we use caching strategies for medicines, lost pets and exercise tracking. This allows the user for a better experience as the data is faster and acts as a fallback when there is no internet connection. 
 
 ## Ethics Video
 [Ethics Video](https://uniandes-my.sharepoint.com/:v:/g/personal/ma_angulom1_uniandes_edu_co/IQDUH6VQXOtaSLfxkWpY7a1IAek-wg93oZ91QQgfLpTkyYQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=cKTlqY)
