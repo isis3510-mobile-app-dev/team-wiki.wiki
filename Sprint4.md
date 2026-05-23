@@ -9,6 +9,7 @@
     * [Local Storage](#local-storage)
     * [Eventual Connectivity](#eventual-connectivity)
     * [Caching](#caching)
+* [Ethics video](#Ethics-Video)
 
 ## Value Proposition
 
