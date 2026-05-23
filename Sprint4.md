@@ -235,6 +235,8 @@ Here is the final list of features implemented in both platforms in this sprint,
 
 - **S2** Veterinary Engagement Tracker: A proactive In-App Notification that answers the question: “How much time has passed since the last vet visit reported by the user?” This serves as a behavioral trigger to encourage regular check-ups and medical consistency.
 
+- **S4** Exercise Weekly Chart: A visual chart showing the total amount of exercise sessions the pet has done every day on the last week and the average value of these days.
+
 #### c. Context-Aware Functionalities (CAS)
 
 **S2** The application monitors the system’s UI context, user-defined schedules, or ambient light sensor levels to automatically toggle Dark Mode. Users can configure dark mode activation either by specific time ranges (for example, night hours) or dynamically through the device’s light sensor. This ensures the app remains accessible, comfortable, and easy to use during night-time emergencies or in low-light environments.
@@ -265,6 +267,8 @@ Here is the final list of features implemented in both platforms in this sprint,
 1. **Type 3:** What is the ratio of exercises recorded live against the exercises logged manually. If the ratio is too low, it means most users are logging exercises manually, and that could indicate the the live recording does not provide a good user experience. Thus, live recording must be improved so users use the feature during their pet's exercise.
 2. **Type 5:** How does receiving urgent vaccine alerts relate to whether users add or edit vaccination records?
 This question helps us understand whether smart health alerts are actually influencing user behavior. The app tracks when users view urgent vaccine alerts, such as missing, overdue, or expired vaccines, and compares that with whether they later add or edit vaccination records. This is useful because if users frequently view alerts but do not update their records, the alert design, wording, or action flow may need improvement. If users do update records after seeing alerts, it suggests that the smart alert system is effectively encouraging preventive health management.
+4. **Type 2:** How much exercise time has my pet done in the last week and how does it compare to the weekly average?
+This can be shown in the user interface as a bar chart showing the last 7 days and the weekly average and help the user keep a consistent exercise habit everyday.
 5. **Type 5:** What are the most frequently registered types of medications and administration routes on the app?
 - This question allows us to identify which medication-related functionalities are the most relevant for users and which ones may require improvements or expansion. For example, if most registered medications are oral treatments, we could prioritize features such as dosage calculators, or simplified oral-treatment workflows, while less-used functionalities could be redesigned or deprecated. Additionally, aggregated and anonymized medication trends could provide valuable insights for veterinary companies and pet pharmacies, helping them identify which types of medications are most commonly used and potentially prioritize production or distribution strategies. This is considered a Type* question because it combines Type 3 with Type 4.
 
@@ -313,7 +317,7 @@ The following functions are covered using concurrency:
 
 The local storage strategies used in the flutter app were:
 
-- Local DB: The app uses a local SQLite database through sqflite to persist structured offline data. This is where the app stores records that need to behave like real application data, such as users, pets, events, vaccines, vaccination relations, medicines, and the sync queue used to retry pending operations when the device comes back online. It also keeps app metadata there, which helps the app remember internal state across sessions.
+- Local DB: The app uses a local SQLite database through sqflite to persist structured offline data. This is where the app stores records that need to behave like real application data, such as users, pets, events, vaccines, vaccination relations, medicines, exercise sessions and the sync queue used to retry pending operations when the device comes back online. It also keeps app metadata there, which helps the app remember internal state across sessions.
 
 - Shared Preferences: The app uses SharedPreferences for small pieces of simple key-value data that do not need a full database. In this project, it is mainly used to save user preferences such as the selected theme and whether notifications are enabled. It is also used to cache file path references for locally stored assets, so the app can quickly recover them without downloading or recreating the files every time. This is a lightweight solution for settings and shortcuts, not for large or complex data.
 
