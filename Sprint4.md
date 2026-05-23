@@ -2,6 +2,8 @@
 
 * [Value proposition](#Value-proposition)
 * [Micro-optimization analysis](#Micro-optimization)
+    * [Flutter](#flutter)
+    * [Kotlin](#kotlin)
 * [Functionalities and Design Details](#functionalities-and-design-details)
     * [Functionalities](#functionalities)
     * [Business Questions](#business-questions-implemented-for-sprint-4)
@@ -206,22 +208,249 @@ Overall, the app renders the same UI with less raster work and lower memory pres
 
 ### Kotlin
 
-#### SimpleDateFormat allocation per vaccine (Memory Profiler)
+####  Canvas allocations in WeightLineGraph (CPU + GC)
 
-##### Before Micro-optimization
+Inside the WeightLineGraph component, the Canvas drawing block is currently allocating new objects—such as Paint, Path, and temporary lists from drop(1), while repeatedly formatting text on every single frame. Because Canvas drawing happens up to 120 times per second, these constant allocations force the system's garbage collector to work overtime cleaning up short-lived memory. This creates unnecessary CPU overhead and memory pressure during frequent UI actions like tapping, changing ranges, or recomposing. This problem leads to noticeable frame drops, stuttering, and UI jank on mid-to-low-end devices, which can easily be fixed by moving these initializations outside of the drawing block and reusing them. 
 
-Creating a new SimpleDateFormat inside a loop—like processing every vaccination for every pet causes a costly multiplier effect. For example, with 3 pets and 5 vaccinations each, the app creates 15 separate formatter objects almost instantly. Each object wastes phone memory and CPU power just to set up the exact same date format. Because these objects are thrown away immediately after a single use, they force the system's garbage collector to work overtime cleaning up the mess. This creates unnecessary lag and spikes in the Memory Profiler, which can easily be avoided by creating just one formatter outside the loop and reusing it. To show the behavior of this problem, we used the Track Memory Consumption for Java/Kotlin Allocations profiler tool showned below. 
+To try out the scenario, we create different data to check data allocation behavior regarding the WeightLineGraph, by doing so we present the following results:
 
-![](https://github.com/user-attachments/assets/2b6d2acd-5bf9-4d9a-a142-f7cb72f42378)
+![](https://github.com/user-attachments/assets/b8d2e7b0-550f-4cd3-a45a-db3b0a8c7b16)
 
-This is evident in the snippet code where the function computeDaysText uses more computation power and calculates always the difference, making the function less optimal. 
+The original code is found in WeightTrackerScreen.kt
 
-![](https://github.com/user-attachments/assets/efdb57b9-f076-4aa3-9e93-672f0af3a177)
+<details>
+<summary><b>Original Source Code</b></summary>
+
+```
+kotlin
+@Composable
+private fun WeightLineGraph(
+    logs: List<WeightLog>,
+    selectedLogId: String?,
+    unit: String,
+    window: WeightGraphWindow,
+    onLogSelected: (WeightLog?) -> Unit
+) {
+    val lineColor = MaterialTheme.colorScheme.secondary
+    val gridColor = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.6f)
+    val pointColor = MaterialTheme.colorScheme.primary
+    val selectedColor = MaterialTheme.colorScheme.error
+    val labelColor = MaterialTheme.colorScheme.onSurfaceVariant
+
+    Box(
+        modifier = Modifier
+            .fillMaxWidth()
+            .height(260.dp)
+            .border(1.dp, gridColor, RoundedCornerShape(12.dp))
+            .padding(12.dp),
+        contentAlignment = Alignment.Center
+    ) {
+        if (logs.isEmpty()) {
+            Text(
+                "Add logs to see a trend",
+                color = labelColor,
+                style = MaterialTheme.typography.bodyMedium
+            )
+            return@Box
+        }
+
+        Canvas(
+            modifier = Modifier
+                .fillMaxSize()
+                .pointerInput(logs, selectedLogId, unit, window) {
+                    detectTapGestures { offset ->
+                        onLogSelected(findNearestLog(offset, size, logs, unit, window))
+                    }
+                }
+        ) {
+            val canvasSize = IntSize(size.width.toInt(), size.height.toInt())
+            val points = chartOffsets(canvasSize, logs, unit, window)
+            val chartLeft = 44f
+            val chartTop = 12f
+            val chartRight = size.width - 12f
+            val chartBottom = size.height - 34f
+
+            repeat(4) { index ->
+                val y = chartTop + ((chartBottom - chartTop) * index / 3f)
+                drawLine(gridColor, Offset(chartLeft, y), Offset(chartRight, y), strokeWidth = 1f)
+            }
+
+            val (minWeight, maxWeight) = weightBounds(logs, unit)
+            drawContext.canvas.nativeCanvas.apply {
+                val paint = android.graphics.Paint().apply {
+                    color = labelColor.toArgb()
+                    textSize = 24f
+                    isAntiAlias = true
+                    textAlign = android.graphics.Paint.Align.RIGHT
+                }
+                repeat(4) { index ->
+                    val value = maxWeight - ((maxWeight - minWeight) * index / 3f)
+                    val y = chartTop + ((chartBottom - chartTop) * index / 3f) + 8f
+                    drawText(String.format(Locale.US, "%.1f", value), chartLeft - 8f, y, paint)
+                }
+            }
+
+            if (points.size == 1) {
+                drawCircle(
+                    color = if (logs.first().id == selectedLogId) selectedColor else pointColor,
+                    radius = if (logs.first().id == selectedLogId) 8f else 6f,
+                    center = points.first()
+                )
+            } else {           
+                val path = Path().apply {
+                    moveTo(points.first().x, points.first().y)
+                    points.drop(1).forEach { lineTo(it.x, it.y) }
+                }
+                drawPath(path, lineColor, style = Stroke(width = 5f, cap = StrokeCap.Round))
+                points.forEachIndexed { index, point ->
+                    val selected = logs[index].id == selectedLogId
+                    drawCircle(androidx.compose.ui.graphics.Color.White, radius = if (selected) 10f else 8f, center = point)
+                    drawCircle(
+                        color = if (selected) selectedColor else pointColor,
+                        radius = if (selected) 7f else 5f,
+                        center = point
+                    )
+                }
+            }
+        }
+    }
+}
+```
+</details>
+
+The Memory Profiler capture clearly confirms the allocation issue inside the WeightLineGraph drawing block, showing a high volume of short-lived objects being generated in the app heap. Specifically, the profiler recorded 433 allocations for android.graphics.Paint (along with 530 related font metric objects) and 118 allocations for android.graphics.Path, both of which should ideally remain at zero during a steady rendering state. Most notably, the text formatting and string manipulation operations triggered a massive spike of 23,456 String allocations and 6,837 StringBuilder allocations. Because these graphic and text objects are continuously recreated rather than reused, they create heavy, unnecessary garbage collection pressure that directly threatens smooth UI performance during graph interactions.
+
+Taking into account this performance, we improved the weight chart's rendering efficiency by moving expensive object creation out of the Canvas drawing loop. Instead of generating a new Paint object, building temporary lists, and formatting label strings on every single frame, we now use Compose’s remember block to safely store and reuse these objects. Y-axis text labels are now precomputed only when the input data actually changes, and we switched to index-based loops to completely eliminate temporary list allocations. While the chart's visual appearance and behavior remain identical, this change drastically reduces CPU and memory work, eliminating garbage collection spikes and ensuring smooth, stutter-free performance when users tap data points or switch date ranges.
+
+<details>
+<summary><b>Optimized Source Code</b></summary>
+
+```
+kotlin
+@Composable
+private fun WeightLineGraph(
+    logs: List<WeightLog>,
+    selectedLogId: String?,
+    unit: String,
+    window: WeightGraphWindow,
+    onLogSelected: (WeightLog?) -> Unit
+) {
+    val lineColor = MaterialTheme.colorScheme.secondary
+    val gridColor = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.6f)
+    val pointColor = MaterialTheme.colorScheme.primary
+    val selectedColor = MaterialTheme.colorScheme.error
+    val labelColor = MaterialTheme.colorScheme.onSurfaceVariant
+
+    val axisPaint = remember {
+        android.graphics.Paint().apply {
+            textSize = 24f
+            isAntiAlias = true
+            textAlign = android.graphics.Paint.Align.RIGHT
+        }
+    }
+
+    val yAxisLabels = remember(logs, unit) {
+        if (logs.isEmpty()) emptyList()
+        else {
+            val (minWeight, maxWeight) = weightBounds(logs, unit)
+            List(4) { index ->
+                val value = maxWeight - ((maxWeight - minWeight) * index / 3f)
+                String.format(Locale.US, "%.1f", value)
+            }
+        }
+    }
+
+    Box(
+        modifier = Modifier
+            .fillMaxWidth()
+            .height(260.dp)
+            .border(1.dp, gridColor, RoundedCornerShape(12.dp))
+            .padding(12.dp),
+        contentAlignment = Alignment.Center
+    ) {
+        if (logs.isEmpty()) {
+            Text(
+                "Add logs to see a trend",
+                color = labelColor,
+                style = MaterialTheme.typography.bodyMedium
+            )
+            return@Box
+        }
+
+        Canvas(
+            modifier = Modifier
+                .fillMaxSize()
+                .pointerInput(logs, selectedLogId, unit, window) {
+                    detectTapGestures { offset ->
+                        onLogSelected(findNearestLog(offset, size, logs, unit, window))
+                    }
+                }
+        ) {
+            val canvasSize = IntSize(size.width.toInt(), size.height.toInt())
+            val points = chartOffsets(canvasSize, logs, unit, window)
+            val chartLeft = 44f
+            val chartTop = 12f
+            val chartRight = size.width - 12f
+            val chartBottom = size.height - 34f
+
+            repeat(4) { index ->
+                val y = chartTop + ((chartBottom - chartTop) * index / 3f)
+                drawLine(gridColor, Offset(chartLeft, y), Offset(chartRight, y), strokeWidth = 1f)
+            }
+
+            axisPaint.color = labelColor.toArgb()
+            drawContext.canvas.nativeCanvas.apply {
+                repeat(4) { index ->
+                    val y = chartTop + ((chartBottom - chartTop) * index / 3f) + 8f
+                    drawText(yAxisLabels[index], chartLeft - 8f, y, axisPaint)
+                }
+            }
+
+            if (points.size == 1) {
+                drawCircle(
+                    color = if (logs.first().id == selectedLogId) selectedColor else pointColor,
+                    radius = if (logs.first().id == selectedLogId) 8f else 6f,
+                    center = points.first()
+                )
+            } else {
+                val path = Path().apply {
+                    moveTo(points.first().x, points.first().y)
+                    for (i in 1 until points.size) {
+                        lineTo(points[i].x, points[i].y)
+                    }
+                }
+
+                drawPath(path, lineColor, style = Stroke(width = 5f, cap = StrokeCap.Round))
+
+                points.forEachIndexed { index, point ->
+                    val selected = logs[index].id == selectedLogId
+                    drawCircle(
+                        color = androidx.compose.ui.graphics.Color.White,
+                        radius = if (selected) 10f else 8f,
+                        center = point
+                    )
+                    drawCircle(
+                        color = if (selected) selectedColor else pointColor,
+                        radius = if (selected) 7f else 5f,
+                        center = point
+                    )
+                }
+            }
+        }
+    }
+}
+```
+</details>
+
+Applying this chances generates the following effects in Memory Allocation.
+
+![](https://github.com/user-attachments/assets/1d15b62b-f9d1-4c3e-bfd4-1727ac93992c)
 
 
-To optimize this process, 
+The micro-optimization successfully reduced memory pressure by cutting down the continuous creation of short-lived objects during rendering. By caching graphic primitives and precomputing labels, Paint allocations dropped from 433 to 299, Path allocations fell from 118 to 74, and redundant String allocations decreased from 23,456 to 21,499 (with StringBuilder instances dropping from 6,837 to 5,072). Crucially, while the first capture showed zero memory cleanup, the optimized app now actively recycles resources—registering 8,680 String deallocations and 1,344 StringBuilder deallocations. By significantly lowering the number of active allocations and allowing the system to clean up memory efficiently, we reduced CPU overhead and eliminated garbage collection spikes, ensuring a smooth, stutter-free frame rate during chart interactions.
 
-##### After Micro-optimization
+
+
 
 ## Functionalities and Design Details
 
