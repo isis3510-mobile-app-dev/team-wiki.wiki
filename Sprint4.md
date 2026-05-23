@@ -322,6 +322,14 @@ The following functions are covered using concurrency:
 
 - Home page refresh: previously the home page took a lot of time to load, to fix this we used a coroutine which is in charge of fetching the information for the home page. After this, the main thread uses this information to load the screen which results in a reduced time of execution and combines 2 threads. One thread with and input output dispatcher which fetches the information and the main thread which loads everything. 
 
+In addition to the multi-threading functionalities previously implemented on Sprint 3, for this Sprint we used them for:
+- Load documents as background tasks for medicine creation
+- Sync new medicines created
+- Use of a default dispatcher for calculating the distance that the user walked for the live logging on the exercise tracker and paint the trajectory on the map. 
+- Create a notification to time the exercise the user is doing. 
+- Sync pets that are reported as lost or found
+- Load the images of the lost pets using Async methods 
+
 ### Local Storage
 
 **Flutter**
@@ -352,6 +360,7 @@ More precisely these are the strategies used for local storage:
 
 - Shared preferences and DataStore: the preferences of the user regarding notifications and theme configuration are stored on shared preferences. This allows the application to keep this data on a key value format which makes it easier to access and use. 
 
+In addition 
 
 ### Eventual Connectivity
 
