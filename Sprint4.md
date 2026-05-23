@@ -210,7 +210,16 @@ Overall, the app renders the same UI with less raster work and lower memory pres
 
 ##### Before Micro-optimization
 
+Creating a new SimpleDateFormat inside a loop—like processing every vaccination for every pet causes a costly multiplier effect. For example, with 3 pets and 5 vaccinations each, the app creates 15 separate formatter objects almost instantly. Each object wastes phone memory and CPU power just to set up the exact same date format. Because these objects are thrown away immediately after a single use, they force the system's garbage collector to work overtime cleaning up the mess. This creates unnecessary lag and spikes in the Memory Profiler, which can easily be avoided by creating just one formatter outside the loop and reusing it. To show the behavior of this problem, we used the Track Memory Consumption for Java/Kotlin Allocations profiler tool showned below. 
+
 ![](https://github.com/user-attachments/assets/2b6d2acd-5bf9-4d9a-a142-f7cb72f42378)
+
+This is evident in the snippet code where the function computeDaysText uses more computation power and calculates always the difference, making the function less optimal. 
+
+![](https://github.com/user-attachments/assets/efdb57b9-f076-4aa3-9e93-672f0af3a177)
+
+
+To optimize this process, 
 
 ##### After Micro-optimization
 
