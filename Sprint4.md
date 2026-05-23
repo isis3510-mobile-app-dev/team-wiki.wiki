@@ -526,14 +526,16 @@ Total memory usage decreased from 447.8 MB to 384.6 MB, a 14% decrease on overal
 
 The following is a table describing the improvements observed on the graphs:
 
-| Metric | Data Structure | Before | After | Porcentual decrease (metric improvement) |
-|---|---:|---:|
-| LinkedHashMap entries allocations |  
-| LinkedHashMap entries size | 
-| LinkedHashMaps allocations |
-| LinkedHashMaps size | 
-| ArrayList allocations | 
-| ArrayList size | 
+| Metric | Before | After | Porcentual decrease (metric improvement) |
+|---|---|---|---|
+| LinkedHashMap entries allocations | 528 | 60 | 88.64% |
+| LinkedHashMap entries size (kb) | 16,896 | 1,920 | 88.64% |
+| LinkedHashMaps allocations | 51 | 28 | 45.10% |
+| LinkedHashMaps size (kb) | 2,856 | 1,568 | 45.10% |
+| ArrayList allocations | 1,945 | 1,349 | 30.64% |
+| ArrayList size (kb) | 48,680 | 32,376 | 30.64% |
+
+The biggest improvement is on the allocations of the entries, as the marked dates are the ones that change the most and are the entries on the LinkedHashMaps. We can conclude the micro-optimization was successful. 
 
 ## Functionalities and Design Details
 
