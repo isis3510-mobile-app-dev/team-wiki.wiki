@@ -283,13 +283,19 @@ Here is the final list of features implemented in both platforms in this sprint,
 **1. Type 2:** How much exercise time has my pet done in the last week and how does it compare to the weekly average?
 - This can be shown in the user interface as a bar chart showing the last 7 days and the weekly average and help the user keep a consistent exercise habit everyday.
 
-**2. Type 3:** What is the ratio of exercises recorded live against the exercises logged manually. 
+**2. Type 2:** Is the current state of medicine intake up to date, taking into account the medicine intake frequency? 
+- If the medicine has not been completed by the end of the day, send notification to user. This allows for more app engagement and gives benefits to the user as it reminds them of supplying the medication to their pets. 
+
+**3. Type 3:** What is the ratio of exercises recorded live against the exercises logged manually. 
 - If the ratio is too low, it means most users are logging exercises manually, and that could indicate the the live recording does not provide a good user experience. Thus, live recording must be improved so users use the feature during their pet's exercise.
 
-**3. Type 5:** How does receiving urgent vaccine alerts relate to whether users add or edit vaccination records?
+**4. Type 3:** How many pets are found between 12 hours of being reported as lost? 
+- If the percentage of pets found is high then the function of publishing lost pets should be preserved and expanded. If not, then the function should be revised to implement notifications and allow for publishing sightings of the pet. 
+
+**5. Type 5:** How does receiving urgent vaccine alerts relate to whether users add or edit vaccination records?
 - This question helps us understand whether smart health alerts are actually influencing user behavior. The app tracks when users view urgent vaccine alerts, such as missing, overdue, or expired vaccines, and compares that with whether they later add or edit vaccination records. This is useful because if users frequently view alerts but do not update their records, the alert design, wording, or action flow may need improvement. If users do update records after seeing alerts, it suggests that the smart alert system is effectively encouraging preventive health management.
 
-**4. Type 5:** What are the most frequently registered types of medications and administration routes on the app?
+**6. Type 5:** What are the most frequently registered types of medications and administration routes on the app?
 - This question allows us to identify which medication-related functionalities are the most relevant for users and which ones may require improvements or expansion. For example, if most registered medications are oral treatments, we could prioritize features such as dosage calculators, or simplified oral-treatment workflows, while less-used functionalities could be redesigned or deprecated. Additionally, aggregated and anonymized medication trends could provide valuable insights for veterinary companies and pet pharmacies, helping them identify which types of medications are most commonly used and potentially prioritize production or distribution strategies. This is considered a Type* question because it combines Type 3 with Type 4.
 
 
