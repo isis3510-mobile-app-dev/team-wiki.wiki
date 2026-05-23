@@ -558,12 +558,186 @@ Previously the code was:
 
 ```
 kotlin
+Card(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(16.dp),
+        shape = RoundedCornerShape(16.dp),
+        elevation = CardDefaults.cardElevation(6.dp),
+        colors = CardDefaults.cardColors(
+            containerColor = MaterialTheme.colorScheme.surface,
+        )
+    ) {
+        Column {
+            Box {
 
+                AsyncImage(
+                    model = photoUrl ?: com.example.petcare.R.drawable.pet,
+                    contentDescription = null,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(180.dp)
+                        .clip(RoundedCornerShape(12.dp)),
+                    contentScale = ContentScale.Crop
+                )
+       
+                Box(
+                    modifier = Modifier
+                        .padding(8.dp)
+                        .background(Color.White, shape = RoundedCornerShape(50))
+                        .padding(horizontal = 16.dp, vertical = 3.dp)
+                        .align(Alignment.TopStart)
+                ) {
+                    Text(
+                        text = "Lost",
+                        color = Color.Red,
+                        fontWeight = FontWeight.Bold
+                    )
+                }
+
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    modifier = Modifier
+                        .padding(8.dp)
+                        .background(Color.Black.copy(alpha = 0.4f), shape = RoundedCornerShape(50))
+                        .padding(horizontal = 18.dp, vertical = 3.dp)
+                        .align(Alignment.TopEnd)
+                ) {
+                    Icon(
+                        imageVector = Icons.Default.AccessTime,
+                        contentDescription = null,
+                        tint = Color.White,
+                        modifier = Modifier.size(16.dp)
+                    )
+                    Spacer(modifier = Modifier.width(4.dp))
+                    Text(text = timeAgo, color = Color.White)
+                }
+            }
+
+            Column(modifier = Modifier.padding(12.dp)) {
+                Box(
+                    modifier = Modifier
+                        .background(MaterialTheme.colorScheme.primary, shape = RoundedCornerShape(50))
+                        .padding(horizontal = 12.dp, vertical = 4.dp)
+                ) {
+                    Text(
+                        text = petType,
+                        color = MaterialTheme.colorScheme.secondary,
+                        fontFamily = RobotoMedium,
+                        fontSize = 10.sp,
+                        fontWeight = FontWeight.Bold
+                    )
+                }
+
+                Spacer(modifier = Modifier.height(8.dp))
+
+                Text(
+                    text = petName,
+                    fontWeight = FontWeight.Bold,
+                    fontSize = 18.sp
+                )
+
+                Spacer(modifier = Modifier.height(8.dp))
+
+            
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = 4.dp)
+                        .background(
+                            color = MaterialTheme.colorScheme.primary.copy(alpha = 0.5f),
+                            shape = RoundedCornerShape(50)
+                        )
+                        .padding(horizontal = 12.dp, vertical = 8.dp)
+                ) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.Start,
+                        modifier = Modifier.fillMaxWidth()
+                    ) {
+                        Icon(
+                            imageVector = Icons.Outlined.LocationOn,
+                            contentDescription = null,
+                            tint = MaterialTheme.colorScheme.secondary
+                        )
+                        Spacer(modifier = Modifier.width(4.dp))
+                        Text(text = "Last Seen: $lastSeenLocation",
+                            fontWeight = FontWeight.Bold,
+                            color = MaterialTheme.colorScheme.tertiary,
+                            fontSize = 10.sp,
+                            fontFamily = RobotoMedium
+                        )
+                    }
+                }
+                Spacer(modifier = Modifier.height(12.dp))
+
+                HorizontalDivider(Modifier, DividerDefaults.Thickness, color = Color.LightGray)
+
+                Spacer(modifier = Modifier.height(12.dp))
+
+                
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+
+                        val initials = ownerName
+                            .split(" ")
+                            .mapNotNull { it.firstOrNull()?.uppercase() }
+                            .take(2)
+                            .joinToString("")
+
+                        Box(
+                            modifier = Modifier
+                                .size(40.dp)
+                                .clip(CircleShape)
+                                .background(MaterialTheme.colorScheme.secondary),
+                            contentAlignment = Alignment.Center
+                        ) {
+                            Text(
+                                text = initials,
+                                color = MaterialTheme.colorScheme.primary,
+                                fontWeight = FontWeight.Bold
+                            )
+                        }
+
+                        Spacer(modifier = Modifier.width(8.dp))
+
+                        Column {
+                            Text(text = ownerName, fontWeight = FontWeight.Bold)
+                            Text(text = "Owner", color = Color.Gray, fontSize = 12.sp)
+                        }
+                    }
+
+                    Button(
+                        onClick = onCallClick,
+                        enabled = isCallEnabled,
+                        colors = ButtonDefaults.buttonColors(
+                            containerColor = if (isCallEnabled)
+                                MaterialTheme.colorScheme.secondary
+                            else
+                                Color.Gray
+                        )
+                    ) {
+                        Icon(
+                            imageVector = Icons.Default.Call,
+                            contentDescription = "Call"
+                        )
+                        Spacer(modifier = Modifier.width(3.dp))
+                        Text("Call")
+                    }
+                }
+            }
+        }
+    }
+}
 
 ```
 </details>
 
-
+Then to generate the optimization the code was rewritten as follows:
 
 <details>
 <summary><b>Optimized Source Code</b></summary>
@@ -571,17 +745,193 @@ kotlin
 ```
 kotlin
 
- 
+ Box(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(16.dp)
+            .shadow(elevation = 6.dp, shape = RoundedCornerShape(16.dp), clip = false)
+            .clip(RoundedCornerShape(16.dp))
+    ) {
+        Column {
+
+            Box(modifier = Modifier.fillMaxWidth().height(180.dp)) {
+
+                AsyncImage(
+                    model = photoUrl ?: com.example.petcare.R.drawable.pet,
+                    contentDescription = null,
+                    modifier = Modifier
+                        .fillMaxSize()
+                        .clip(RoundedCornerShape(12.dp)),
+                    contentScale = ContentScale.Crop
+                )
+
+                Box(
+                    modifier = Modifier
+                        .padding(8.dp)
+                        .background(Color.White, shape = RoundedCornerShape(50))
+                        .padding(horizontal = 16.dp, vertical = 3.dp)
+                        .align(Alignment.TopStart)
+                ) {
+                    Text(
+                        text = "Lost",
+                        color = Color.Red,
+                        fontWeight = FontWeight.Bold
+                    )
+                }
+
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    modifier = Modifier
+                        .padding(8.dp)
+                        .background(Color.Black.copy(alpha = 0.4f), shape = RoundedCornerShape(50))
+                        .padding(horizontal = 18.dp, vertical = 3.dp)
+                        .align(Alignment.TopEnd)
+                ) {
+                    Icon(
+                        imageVector = Icons.Default.AccessTime,
+                        contentDescription = null,
+                        tint = Color.White,
+                        modifier = Modifier.size(16.dp)
+                    )
+                    Spacer(modifier = Modifier.width(4.dp))
+                    Text(text = timeAgo, color = Color.White)
+                }
+            }
+
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .background(MaterialTheme.colorScheme.surface)
+                    .padding(12.dp)
+            ) {
+
+                Box(
+                    modifier = Modifier
+                        .background(MaterialTheme.colorScheme.primary, shape = RoundedCornerShape(50))
+                        .padding(horizontal = 12.dp, vertical = 4.dp)
+                ) {
+                    Text(
+                        text = petType,
+                        color = MaterialTheme.colorScheme.secondary,
+                        fontFamily = RobotoMedium,
+                        fontSize = 10.sp,
+                        fontWeight = FontWeight.Bold
+                    )
+                }
+
+                Spacer(modifier = Modifier.height(8.dp))
+
+                Text(
+                    text = petName,
+                    fontWeight = FontWeight.Bold,
+                    fontSize = 18.sp
+                )
+
+                Spacer(modifier = Modifier.height(8.dp))
+
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = 4.dp)
+                        .background(
+                            color = MaterialTheme.colorScheme.primary.copy(alpha = 0.5f),
+                            shape = RoundedCornerShape(50)
+                        )
+                        .padding(horizontal = 12.dp, vertical = 8.dp)
+                ) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.Start,
+                        modifier = Modifier.fillMaxWidth()
+                    ) {
+                        Icon(
+                            imageVector = Icons.Outlined.LocationOn,
+                            contentDescription = null,
+                            tint = MaterialTheme.colorScheme.secondary
+                        )
+                        Spacer(modifier = Modifier.width(4.dp))
+                        Text(text = "Last Seen: $lastSeenLocation",
+                            fontWeight = FontWeight.Bold,
+                            color = MaterialTheme.colorScheme.tertiary,
+                            fontSize = 10.sp,
+                            fontFamily = RobotoMedium
+                        )
+                    }
+                }
+
+                Spacer(modifier = Modifier.height(12.dp))
+
+                HorizontalDivider(Modifier, DividerDefaults.Thickness, color = Color.LightGray)
+
+                Spacer(modifier = Modifier.height(12.dp))
+
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+
+                        val initials = ownerName
+                            .split(" ")
+                            .mapNotNull { it.firstOrNull()?.uppercase() }
+                            .take(2)
+                            .joinToString("")
+
+                        Box(
+                            modifier = Modifier
+                                .size(40.dp)
+                                .clip(CircleShape)
+                                .background(MaterialTheme.colorScheme.secondary),
+                            contentAlignment = Alignment.Center
+                        ) {
+                            Text(
+                                text = initials,
+                                color = MaterialTheme.colorScheme.primary,
+                                fontWeight = FontWeight.Bold
+                            )
+                        }
+
+                        Spacer(modifier = Modifier.width(8.dp))
+
+                        Column {
+                            Text(text = ownerName, fontWeight = FontWeight.Bold)
+                            Text(text = "Owner", color = Color.Gray, fontSize = 12.sp)
+                        }
+                    }
+
+                    Button(
+                        onClick = onCallClick,
+                        enabled = isCallEnabled,
+                        colors = ButtonDefaults.buttonColors(
+                            containerColor = if (isCallEnabled)
+                                MaterialTheme.colorScheme.secondary
+                            else
+                                Color.Gray
+                        )
+                    ) {
+                        Icon(
+                            imageVector = Icons.Default.Call,
+                            contentDescription = "Call"
+                        )
+                        Spacer(modifier = Modifier.width(3.dp))
+                        Text("Call")
+                    }
+                }
+            }
+        }
+    }
+}
 ```
 </details>
 
+One of the most important changes was using a Box with Shadow elevation. When applying these changes, the following was the result of using the profiler once again:
 
 ![](https://github.com/user-attachments/assets/65a3d4b8-28b9-4fed-acd1-93412fc9191f)
 
+It is worth noting that the janky frames are now gone for the same period of execution and the CPU usage was reduced by about 15%. When looking at the GPU rendering after applying these changes, we can observed that the rendering time also decreased reducing the amount of peaks that show and producing a behavior which almost always stays below the 16 ms threshold.
 
-The micro-optimization .
-
-
+![](https://github.com/user-attachments/assets/68e63ffa-7667-4c43-84d0-9d9e3838f2fe)
 ## Functionalities and Design Details
 
 ### Functionalities 
