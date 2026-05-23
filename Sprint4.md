@@ -206,33 +206,11 @@ Overall, the app renders the same UI with less raster work and lower memory pres
 
 ### Kotlin
 
-#### Scenario: Create Pet
+#### SimpleDateFormat allocation per vaccine (Memory Profiler)
 
 ##### Before Micro-optimization
 
-- GPU Rendering Analysis:
-
-![](https://github.com/user-attachments/assets/1cddabb9-2378-4a69-9353-9e16fcb1d426)
-
-- Overdraw:
-
-![](https://github.com/user-attachments/assets/d31db52c-2163-4f04-9cc7-4604db34c417)
-
-- Memory Management
-
-_Heap Dump _
-
-![](https://github.com/user-attachments/assets/bff93965-ffc4-43d8-b7d0-7aedfb96beac)
-
-_Live Telemetry_
-
-![](https://github.com/user-attachments/assets/0a1b7a5b-7c79-4608-8d90-34373be41e72)
-
-Garbage Collector
-
-![](https://github.com/user-attachments/assets/c5fb7cd1-7658-4210-adcf-7588b9388400)
-
-- Threading 
+![](https://github.com/user-attachments/assets/2b6d2acd-5bf9-4d9a-a142-f7cb72f42378)
 
 ##### After Micro-optimization
 
