@@ -13,6 +13,22 @@
 
 ## Value Proposition
 
+Our application provides a smart and centralized digital health ecosystem for pets, designed to help pet owners manage medical records, medications, vaccinations, exercise routines, and emergency identification in a single platform. The app combines NFC technology, intelligent health analysis, behavioral monitoring, and centralized online pet management, allowing owners to securely access their pets’ information from anywhere in the world. This improves preventive care, treatment adherence, and pet safety.
+
+### Justification
+
+The implemented features directly support this value proposition by addressing common problems faced by pet owners, such as fragmented medical information, forgotten medications or vaccines, and difficulties identifying lost pets.
+
+The NFC Identity Management feature provides immediate access to essential pet information in emergency situations, increasing the probability of safely recovering lost pets. Additionally, the application allows users to report lost pets and share their last known location, enabling other people to identify the pet through the NFC tag and quickly contact the owner. This creates a stronger emergency and recovery ecosystem that improves pet safety.
+
+Meanwhile, the Vaccination Schedule Analyzer and smart alerts promote preventive healthcare by identifying overdue or missing vaccines and encouraging users to keep records updated.
+
+The Medication Management module and Daily Medication Tracker improve treatment adherence by helping owners consistently administer medications and maintain organized health timelines. Additionally, exercise tracking and behavioral analytics help owners monitor healthy routines and allow the development team to improve features based on real usage data.
+
+The collected data also supports business value by enabling insights into user behavior, medication trends, and engagement with smart notifications. These insights can improve personalization, optimize the user experience, and create opportunities for partnerships with veterinary clinics, pet pharmacies, and pet-related companies.
+
+Finally, the freemium revenue model supports accessibility and growth by allowing users to access essential pet-care functionalities for free, while premium subscriptions unlock advanced features such as multiple owners, smart personalized notifications, unlimited document storage, and an ad-free experience.
+
 ## Micro-optimization
 
 ### Flutter
