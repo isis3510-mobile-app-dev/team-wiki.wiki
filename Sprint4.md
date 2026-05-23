@@ -239,7 +239,7 @@ Here is the final list of features implemented in both platforms in this sprint,
 
 #### c. Context-Aware Functionalities (CAS)
 
-**S2** The application monitors the system’s UI context, user-defined schedules, or ambient light sensor levels to automatically toggle Dark Mode. Users can configure dark mode activation either by specific time ranges (for example, night hours) or dynamically through the device’s light sensor. This ensures the app remains accessible, comfortable, and easy to use during night-time emergencies or in low-light environments.
+- **S2** The application monitors the system’s UI context, user-defined schedules, or ambient light sensor levels to automatically toggle Dark Mode. Users can configure dark mode activation either by specific time ranges (for example, night hours) or dynamically through the device’s light sensor. This ensures the app remains accessible, comfortable, and easy to use during night-time emergencies or in low-light environments.
 
 #### d. Smart Features
 
