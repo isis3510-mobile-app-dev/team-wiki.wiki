@@ -469,19 +469,17 @@ Profiling with the option "Track Memory Consumption" these are the results BEFOR
 <details>
 <summary><b>Profiler Graphs</b></summary>
 
-<img width="1280" height="130" alt="image" src="https://github.com/user-attachments/assets/5b21754f-1101-4e9a-9f14-d069e35cb1cc" />
+![](https://github.com/user-attachments/assets/5b21754f-1101-4e9a-9f14-d069e35cb1cc)
 
-<img width="1280" height="190" alt="image" src="https://github.com/user-attachments/assets/3e756839-8625-48d9-b15a-7e0d927b97cf" />
+![](https://github.com/user-attachments/assets/3e756839-8625-48d9-b15a-7e0d927b97cf)
 
-<img width="1280" height="57" alt="image" src="https://github.com/user-attachments/assets/879d95af-ee9b-4cf8-ab38-c9670f9728fa" />
-
-<img width="1636" height="81" alt="image" src="https://github.com/user-attachments/assets/e6a9dcf6-ab0b-45d2-82b6-496816b3ed70" />
+![](https://github.com/user-attachments/assets/879d95af-ee9b-4cf8-ab38-c9670f9728fa)
 
 </details>
 
 The code optimization:
 
-In ```app/src/main/java/com/example/petcare/ui/screens/calendar/CalendarScreen.kt```, after the existing ```medicinesForRange`` block around lines 81-88, the following lines were added:
+In ```app/src/main/java/com/example/petcare/ui/screens/calendar/CalendarScreen.kt```, after the existing ```medicinesForRange``` block around lines 81-88, the following lines were added:
 ```
 kotlin
 
@@ -506,19 +504,36 @@ was changed for:
 
 ```
 kotlin
-markedDates     = markedDates,
+markedDates = markedDates,
 ```
 
 After the change, allocations from the marker-set merge should drop during date taps, filter changes, and month changes because ```markedDates``` is only rebuilt when the underlying event/vaccine/medicine date sets change.
 
-Profiling with the option "Track Memory Consumption" these are the results BEFORE the micro-optimization:
+Profiling with the option "Track Memory Consumption" these are the results AFTER the micro-optimization:
 
 <details>
 <summary><b>Profiler Graphs</b></summary>
 
-lol
+![](https://github.com/user-attachments/assets/b1b6256d-152e-49d3-afbe-9db196ec5d6e)
+
+![](https://github.com/user-attachments/assets/8cc51cdd-276e-4cdb-b94b-67e81458f84d)
+
+![](https://github.com/user-attachments/assets/82eb2d4b-99f7-45bd-accc-48d3aa13a667)
 
 </details>
+
+Total memory usage decreased from 447.8 MB to 384.6 MB, a 14% decrease on overall memory usage during the scenario, which was caused mainly by a Java and Native heap usage, the sections related to the objects that stored the marked dates: LinkedHasMaps and ArrayMaps.
+
+The following is a table describing the improvements observed on the graphs:
+
+| Metric | Data Structure | Before | After | Porcentual decrease (metric improvement) |
+|---|---:|---:|
+| LinkedHashMap entries allocations |  
+| LinkedHashMap entries size | 
+| LinkedHashMaps allocations |
+| LinkedHashMaps size | 
+| ArrayList allocations | 
+| ArrayList size | 
 
 ## Functionalities and Design Details
 
