@@ -537,6 +537,51 @@ The following is a table describing the improvements observed on the graphs:
 
 The biggest improvement is on the allocations of the entries, as the marked dates are the ones that change the most and are the entries on the LinkedHashMaps. We can conclude the micro-optimization was successful. 
 
+
+####  Reducing Janky Frames and GPU Workload
+
+This microoptimization focuses on the rendering of the application when navigating the Lost Pets tab and the Lost Pet detail. This is the main focus as using the profiling tool for the system trace actions, we found out that there were some janky frames due to processes related to rendering problems. As can be seen on the following image, this process took too much time which led to missed deadlines for the frames and an increased CPU usage which peaked at 76%. 
+
+
+![](https://github.com/user-attachments/assets/a44f6ed5-e53e-4b68-8bec-3d89340f55ce)
+
+The main source of conflict for this was found on the screens for the lost pet screen and lost pet detail as they took too much time to render and consumed a lot of GPU resources. The following image shows the GPU rendering for these screens where there are certain peaks over the 16ms threshold, which is not ideal. 
+
+![](https://github.com/user-attachments/assets/3ddf6b0d-cc3e-4abb-bceb-4864d796fb70)
+
+Upon reviewing the code, we found out that the rendering of the cards elements, the background color for the card area, and the use of of lazy columns in parents box allowed for a change in the UI which allowed for better performance. 
+
+Previously the code was: 
+
+<details>
+<summary><b>Original Source Code</b></summary>
+
+```
+kotlin
+
+
+```
+</details>
+
+
+
+<details>
+<summary><b>Optimized Source Code</b></summary>
+
+```
+kotlin
+
+ 
+```
+</details>
+
+
+![](https://github.com/user-attachments/assets/65a3d4b8-28b9-4fed-acd1-93412fc9191f)
+
+
+The micro-optimization .
+
+
 ## Functionalities and Design Details
 
 ### Functionalities 
